@@ -15,7 +15,7 @@ parameters:
         - phpstan-bootstrap.php
 
     ignoreErrors:
-        -  
+        -
             identifier: phpDoc.parseError
         - '#Call to an undefined method .+Criteria::.+\(\).#'
         - '#Call to an undefined method .+DataSetStepBrokerAwareInterface::setDataSetWriter\(\).#'
@@ -25,6 +25,8 @@ parameters:
         - '#PHPDoc tag .+with type string is not subtype of native type mixed.#'
 
     reportUnmatchedIgnoredErrors: false
+
+    checkMissingOverrideMethodAttribute: true
 
     dynamicConstantNames:
         - APPLICATION
