@@ -18,6 +18,7 @@ class MerchantRelationshipGuiDependencyProvider extends SprykerMerchantRelations
     /**
      * @return array<\Spryker\Zed\MerchantRelationshipGuiExtension\Dependency\Plugin\MerchantRelationshipCreateFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getMerchantRelationshipCreateFormExpanderPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class MerchantRelationshipGuiDependencyProvider extends SprykerMerchantRelations
     /**
      * @return array<\Spryker\Zed\MerchantRelationshipGuiExtension\Dependency\Plugin\MerchantRelationshipEditFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getMerchantRelationshipEditFormExpanderPlugins(): array
     {
         return [

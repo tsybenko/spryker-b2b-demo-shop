@@ -28,6 +28,7 @@ class ProductStorageDependencyProvider extends SprykerProductStorageDependencyPr
     /**
      * @return array<\Spryker\Client\ProductStorage\Dependency\Plugin\ProductViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductViewExpanderPlugins(): array
     {
         /** @var array<\Spryker\Client\ProductStorage\Dependency\Plugin\ProductViewExpanderPluginInterface> $plugins */
@@ -48,6 +49,7 @@ class ProductStorageDependencyProvider extends SprykerProductStorageDependencyPr
     /**
      * @return array<\Spryker\Client\ProductStorageExtension\Dependency\Plugin\ProductAbstractRestrictionPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractRestrictionPlugins(): array
     {
         return [
@@ -58,6 +60,7 @@ class ProductStorageDependencyProvider extends SprykerProductStorageDependencyPr
     /**
      * @return array<\Spryker\Client\ProductStorageExtension\Dependency\Plugin\ProductConcreteRestrictionPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteRestrictionPlugins(): array
     {
         return [
@@ -68,6 +71,7 @@ class ProductStorageDependencyProvider extends SprykerProductStorageDependencyPr
     /**
      * @return array<\Spryker\Client\ProductStorageExtension\Dependency\Plugin\ProductAbstractRestrictionFilterPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractRestrictionFilterPlugins(): array
     {
         return [
@@ -78,6 +82,7 @@ class ProductStorageDependencyProvider extends SprykerProductStorageDependencyPr
     /**
      * @return array<\Spryker\Client\ProductStorageExtension\Dependency\Plugin\ProductConcreteRestrictionFilterPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteRestrictionFilterPlugins(): array
     {
         return [

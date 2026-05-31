@@ -32,6 +32,7 @@ class GlueStorefrontApiApplicationAuthorizationConnectorConfig extends SprykerGl
      *
      * @return array<string, mixed>
      */
+    #[\Override]
     public function getProtectedPaths(): array
     {
         return [

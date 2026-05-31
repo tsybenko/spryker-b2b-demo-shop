@@ -55,6 +55,7 @@ class CheckoutRestApiConfig extends SprykerCheckoutRestApiConfig
     /**
      * @return array<array<string>>
      */
+    #[\Override]
     public function getPaymentProviderMethodToStateMachineMapping(): array
     {
         return [
@@ -65,16 +66,19 @@ class CheckoutRestApiConfig extends SprykerCheckoutRestApiConfig
         ];
     }
 
+    #[\Override]
     public function isShipmentMethodsMappedToAttributes(): bool
     {
         return false;
     }
 
+    #[\Override]
     public function isPaymentProvidersMappedToAttributes(): bool
     {
         return false;
     }
 
+    #[\Override]
     public function isAddressesMappedToAttributes(): bool
     {
         return false;

@@ -17,6 +17,7 @@ class ProductConfigurationConfig extends SprykerProductConfigurationConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getConfigurationFieldsNotAllowedForEncoding(): array
     {
         return [

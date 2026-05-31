@@ -18,6 +18,7 @@ class ZedNavigationDependencyProvider extends SprykerZedNavigationDependencyProv
     /**
      * @return array<\Spryker\Zed\ZedNavigationExtension\Dependency\Plugin\NavigationItemCollectionFilterPluginInterface>
      */
+    #[\Override]
     protected function getNavigationItemCollectionFilterPlugins(): array
     {
         return [

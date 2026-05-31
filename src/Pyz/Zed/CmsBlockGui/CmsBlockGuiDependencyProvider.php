@@ -22,6 +22,7 @@ class CmsBlockGuiDependencyProvider extends CmsBlockGuiCmsBlockGuiDependencyProv
     /**
      * @return array<\Spryker\Zed\CmsBlockGui\Communication\Plugin\CmsBlockFormPluginInterface>
      */
+    #[\Override]
     protected function getCmsBlockFormPlugins(): array
     {
         $plugins = parent::getCmsBlockFormPlugins();
@@ -35,6 +36,7 @@ class CmsBlockGuiDependencyProvider extends CmsBlockGuiCmsBlockGuiDependencyProv
     /**
      * @return array<\Spryker\Zed\CmsBlockGui\Communication\Plugin\CmsBlockViewPluginInterface>
      */
+    #[\Override]
     protected function getCmsBlockViewPlugins(): array
     {
         return array_merge(parent::getCmsBlockViewPlugins(), [
@@ -42,6 +44,7 @@ class CmsBlockGuiDependencyProvider extends CmsBlockGuiCmsBlockGuiDependencyProv
         ]);
     }
 
+    #[\Override]
     protected function getStoreRelationFormTypePlugin(): FormTypeInterface
     {
         return new StoreRelationToggleFormTypePlugin();
@@ -50,6 +53,7 @@ class CmsBlockGuiDependencyProvider extends CmsBlockGuiCmsBlockGuiDependencyProv
     /**
      * @return array<\Spryker\Zed\CmsBlockGuiExtension\Dependency\Plugin\CmsBlockGlossaryAfterFindPluginInterface>
      */
+    #[\Override]
     protected function getCmsBlockGlossaryAfterFindPlugins(): array
     {
         return [
@@ -60,6 +64,7 @@ class CmsBlockGuiDependencyProvider extends CmsBlockGuiCmsBlockGuiDependencyProv
     /**
      * @return array<\Spryker\Zed\CmsBlockGuiExtension\Dependency\Plugin\CmsBlockGlossaryBeforeSavePluginInterface>
      */
+    #[\Override]
     protected function getCmsBlockGlossaryBeforeSavePlugins(): array
     {
         return [

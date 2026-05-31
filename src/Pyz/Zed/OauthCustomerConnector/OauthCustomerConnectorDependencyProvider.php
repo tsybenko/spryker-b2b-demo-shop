@@ -21,6 +21,7 @@ class OauthCustomerConnectorDependencyProvider extends SprykerOauthCustomerConne
     /**
      * @return array<\Spryker\Zed\OauthCustomerConnectorExtension\Dependency\Plugin\OauthCustomerIdentifierExpanderPluginInterface>
      */
+    #[\Override]
     protected function getOauthCustomerIdentifierExpanderPlugins(): array
     {
         return [

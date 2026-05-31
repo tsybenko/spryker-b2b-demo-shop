@@ -13,6 +13,7 @@ use Spryker\Zed\Oms\OmsConfig as SprykerOmsConfig;
 
 class OmsConfig extends SprykerOmsConfig
 {
+    #[\Override]
     public function getFallbackDisplayNamePrefix(): string
     {
         return 'oms.state.';

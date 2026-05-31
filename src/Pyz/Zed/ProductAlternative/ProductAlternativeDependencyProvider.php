@@ -20,6 +20,7 @@ class ProductAlternativeDependencyProvider extends SprykerProductAlternativeDepe
     /**
      * @return array<\Spryker\Zed\ProductAlternativeExtension\Dependency\Plugin\PostProductAlternativeCreatePluginInterface>
      */
+    #[\Override]
     protected function getPostProductAlternativeCreatePlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class ProductAlternativeDependencyProvider extends SprykerProductAlternativeDepe
     /**
      * @return array<\Spryker\Zed\ProductAlternativeExtension\Dependency\Plugin\PostProductAlternativeDeletePluginInterface>
      */
+    #[\Override]
     protected function getPostProductAlternativeDeletePlugins(): array
     {
         return [
@@ -40,6 +42,7 @@ class ProductAlternativeDependencyProvider extends SprykerProductAlternativeDepe
     /**
      * @return array<\Spryker\Zed\ProductAlternativeExtension\Dependency\Plugin\AlternativeProductApplicablePluginInterface>
      */
+    #[\Override]
     protected function getAlternativeProductApplicablePlugins(): array
     {
         return [

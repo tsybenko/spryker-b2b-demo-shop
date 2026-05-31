@@ -18,6 +18,7 @@ class ProductUrlCartConnectorDependencyProvider extends AbstractBundleDependency
 
     public const FACADE_LOCALE = 'FACADE_LOCALE';
 
+    #[\Override]
     public function provideBusinessLayerDependencies(Container $container): Container
     {
         $container = parent::provideBusinessLayerDependencies($container);

@@ -25,6 +25,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Client\Customer\Dependency\Plugin\CustomerSessionGetPluginInterface>
      */
+    #[\Override]
     protected function getCustomerSessionGetPlugins(): array
     {
         return [
@@ -35,6 +36,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Client\Customer\Dependency\Plugin\CustomerSessionSetPluginInterface>
      */
+    #[\Override]
     protected function getCustomerSessionSetPlugins(): array
     {
         return [
@@ -47,6 +49,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Client\Customer\Dependency\Plugin\DefaultAddressChangePluginInterface>
      */
+    #[\Override]
     protected function getDefaultAddressChangePlugins(): array
     {
         return [
@@ -57,6 +60,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Client\CustomerExtension\Dependency\Plugin\CustomerSecuredPatternRulePluginInterface>
      */
+    #[\Override]
     protected function getCustomerSecuredPatternRulePlugins(): array
     {
         return [
@@ -65,6 +69,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
         ];
     }
 
+    #[\Override]
     protected function getAccessTokenAuthenticationHandlerPlugin(): AccessTokenAuthenticationHandlerPluginInterface
     {
         return new CompanyUserAccessTokenAuthenticationHandlerPlugin();

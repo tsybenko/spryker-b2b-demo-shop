@@ -13,6 +13,7 @@ use Spryker\Shared\Quote\QuoteConfig as SprykerQuoteConfig;
 
 class QuoteConfig extends SprykerQuoteConfig
 {
+    #[\Override]
     public function getStorageStrategy(): string
     {
         return static::STORAGE_STRATEGY_DATABASE;

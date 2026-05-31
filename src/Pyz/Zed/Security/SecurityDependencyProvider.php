@@ -22,6 +22,7 @@ class SecurityDependencyProvider extends SprykerSecurityDependencyProvider
     /**
      * @return array<\Spryker\Shared\SecurityExtension\Dependency\Plugin\SecurityPluginInterface>
      */
+    #[\Override]
     protected function getSecurityPlugins(): array
     {
         return [

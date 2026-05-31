@@ -35,11 +35,13 @@ class ProductSetIdsWidget extends AbstractWidget
         $this->addProductSetListParameter($productSetIds);
     }
 
+    #[\Override]
     public static function getName(): string
     {
         return 'ProductSetIdsWidget';
     }
 
+    #[\Override]
     public static function getTemplate(): string
     {
         return '@ProductSetWidget/views/product-set-ids/product-set-ids.twig';

@@ -18,6 +18,7 @@ class CurrencyDependencyProvider extends SprykerCurrencyDependencyProvider
     /**
      * @return array<\Spryker\Client\CurrencyExtension\Dependency\CurrencyPostChangePluginInterface>
      */
+    #[\Override]
     protected function getCurrencyPostChangePlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class CurrencyDependencyProvider extends SprykerCurrencyDependencyProvider
     /**
      * @return list<\Spryker\Client\CurrencyExtension\Dependency\Plugin\CurrentCurrencyIsoCodePreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCurrentCurrencyIsoCodePreCheckPlugins(): array
     {
         return [

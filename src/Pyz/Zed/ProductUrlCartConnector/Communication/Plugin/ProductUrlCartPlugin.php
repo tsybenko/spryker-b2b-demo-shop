@@ -20,6 +20,7 @@ use Spryker\Zed\Kernel\Communication\AbstractPlugin;
  */
 class ProductUrlCartPlugin extends AbstractPlugin implements ItemExpanderPluginInterface
 {
+    #[\Override]
     public function expandItems(CartChangeTransfer $cartChangeTransfer): CartChangeTransfer
     {
         $this->getFacade()->expandItems($cartChangeTransfer);

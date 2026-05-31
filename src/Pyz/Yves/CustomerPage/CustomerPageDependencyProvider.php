@@ -26,6 +26,7 @@ class CustomerPageDependencyProvider extends SprykerShopCustomerPageDependencyPr
 {
     public const CLIENT_PYZ_SESSION = 'CLIENT_PYZ_SESSION';
 
+    #[\Override]
     public function provideDependencies(Container $container): Container
     {
         $container = parent::provideDependencies($container);
@@ -38,6 +39,7 @@ class CustomerPageDependencyProvider extends SprykerShopCustomerPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CustomerPageExtension\Dependency\Plugin\PreRegistrationCustomerTransferExpanderPluginInterface>
      */
+    #[\Override]
     protected function getPreRegistrationCustomerTransferExpanderPlugins(): array
     {
         return [
@@ -48,6 +50,7 @@ class CustomerPageDependencyProvider extends SprykerShopCustomerPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CustomerPageExtension\Dependency\Plugin\CustomerRedirectStrategyPluginInterface>
      */
+    #[\Override]
     protected function getAfterLoginCustomerRedirectPlugins(): array
     {
         return [
@@ -59,6 +62,7 @@ class CustomerPageDependencyProvider extends SprykerShopCustomerPageDependencyPr
     /**
      * @return list<\SprykerShop\Yves\CustomerPageExtension\Dependency\Plugin\AfterCustomerAuthenticationSuccessPluginInterface>
      */
+    #[\Override]
     protected function getAfterCustomerAuthenticationSuccessPlugins(): array
     {
         return [
@@ -80,6 +84,7 @@ class CustomerPageDependencyProvider extends SprykerShopCustomerPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CustomerPageExtension\Dependency\Plugin\OrderSearchFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getOrderSearchFormExpanderPlugins(): array
     {
         return [
@@ -90,6 +95,7 @@ class CustomerPageDependencyProvider extends SprykerShopCustomerPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CustomerPageExtension\Dependency\Plugin\OrderSearchFormHandlerPluginInterface>
      */
+    #[\Override]
     protected function getOrderSearchFormHandlerPlugins(): array
     {
         return [
@@ -100,6 +106,7 @@ class CustomerPageDependencyProvider extends SprykerShopCustomerPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CustomerPageExtension\Dependency\Plugin\PreAuthUserCheckPluginInterface>
      */
+    #[\Override]
     protected function getPreAuthUserCheckPlugins(): array
     {
         return [
@@ -110,6 +117,7 @@ class CustomerPageDependencyProvider extends SprykerShopCustomerPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CustomerPageExtension\Dependency\Plugin\AuthenticationHandlerPluginInterface>
      */
+    #[\Override]
     protected function getCustomerAuthenticationHandlerPlugins(): array
     {
         return [

@@ -18,6 +18,7 @@ class ResourceSharePageDependencyProvider extends SprykerResourceSharePageDepend
     /**
      * @return array<\SprykerShop\Yves\ResourceSharePageExtension\Dependency\Plugin\ResourceShareRouterStrategyPluginInterface>
      */
+    #[\Override]
     protected function getResourceShareRouterStrategyPlugins(): array
     {
         return [

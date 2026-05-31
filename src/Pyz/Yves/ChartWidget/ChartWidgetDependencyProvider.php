@@ -17,6 +17,7 @@ class ChartWidgetDependencyProvider extends SprykerShopChartDependencyProvider
     /**
      * @return array<\Spryker\Shared\Chart\Dependency\Plugin\ChartPluginInterface>
      */
+    #[\Override]
     protected function getChartPlugins(): array
     {
         return [

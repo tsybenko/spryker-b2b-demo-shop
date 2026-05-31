@@ -29,11 +29,13 @@ class MenuItemCompanyWidget extends AbstractWidget
         $this->addHasCompanyAccessParameter();
     }
 
+    #[\Override]
     public static function getName(): string
     {
         return 'MenuItemCompanyWidget';
     }
 
+    #[\Override]
     public static function getTemplate(): string
     {
         return '@CompanyWidget/views/shop-ui/menu-item-company-widget.twig';

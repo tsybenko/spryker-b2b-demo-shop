@@ -20,11 +20,13 @@ use Spryker\Zed\Kernel\Communication\AbstractPlugin;
  */
 class CombinedProductAbstractStorePropelWriterPlugin extends AbstractPlugin implements DataSetWriterPluginInterface
 {
+    #[\Override]
     public function write(DataSetInterface $dataSet): void
     {
         $this->getFacade()->writeCombinedProductAbstractStoreDataSet($dataSet);
     }
 
+    #[\Override]
     public function flush(): void
     {
         $this->getFacade()->flushCombinedProductAbstractStoreDataImporter();

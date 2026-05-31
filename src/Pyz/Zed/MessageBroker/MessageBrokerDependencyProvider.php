@@ -36,6 +36,7 @@ class MessageBrokerDependencyProvider extends SprykerMessageBrokerDependencyProv
     /**
      * @return array<\Spryker\Zed\MessageBrokerExtension\Dependency\Plugin\MessageSenderPluginInterface>
      */
+    #[\Override]
     public function getMessageSenderPlugins(): array
     {
         return [
@@ -46,6 +47,7 @@ class MessageBrokerDependencyProvider extends SprykerMessageBrokerDependencyProv
     /**
      * @return array<\Spryker\Zed\MessageBrokerExtension\Dependency\Plugin\MessageReceiverPluginInterface>
      */
+    #[\Override]
     public function getMessageReceiverPlugins(): array
     {
         return [
@@ -56,6 +58,7 @@ class MessageBrokerDependencyProvider extends SprykerMessageBrokerDependencyProv
     /**
      * @return array<\Spryker\Zed\MessageBrokerExtension\Dependency\Plugin\MessageHandlerPluginInterface>
      */
+    #[\Override]
     public function getMessageHandlerPlugins(): array
     {
         return [
@@ -75,6 +78,7 @@ class MessageBrokerDependencyProvider extends SprykerMessageBrokerDependencyProv
     /**
      * @return array<\Spryker\Zed\MessageBrokerExtension\Dependency\Plugin\MessageAttributeProviderPluginInterface>
      */
+    #[\Override]
     public function getMessageAttributeProviderPlugins(): array
     {
         return [
@@ -90,6 +94,7 @@ class MessageBrokerDependencyProvider extends SprykerMessageBrokerDependencyProv
     /**
      * @return array<\Symfony\Component\Messenger\Middleware\MiddlewareInterface>
      */
+    #[\Override]
     public function getMiddlewarePlugins(): array
     {
         return [
@@ -100,6 +105,7 @@ class MessageBrokerDependencyProvider extends SprykerMessageBrokerDependencyProv
     /**
      * @return array<\Spryker\Zed\MessageBrokerExtension\Dependency\Plugin\FilterMessageChannelPluginInterface>
      */
+    #[\Override]
     public function getFilterMessageChannelPlugins(): array
     {
         return [

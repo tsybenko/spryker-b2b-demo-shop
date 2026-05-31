@@ -19,6 +19,7 @@ class SalesReturnSearchDependencyProvider extends SprykerSalesReturnSearchDepend
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function getReturnReasonSearchResultFormatterPlugins(): array
     {
         return [
@@ -29,6 +30,7 @@ class SalesReturnSearchDependencyProvider extends SprykerSalesReturnSearchDepend
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getReturnReasonSearchQueryExpanderPlugins(): array
     {
         return [

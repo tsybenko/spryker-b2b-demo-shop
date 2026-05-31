@@ -15,11 +15,13 @@ use Spryker\Zed\ProductCategoryFilterStorage\ProductCategoryFilterStorageConfig 
 
 class ProductCategoryFilterStorageConfig extends SprykerProductCategoryFilterStorageConfig
 {
+    #[\Override]
     public function getProductCategoryFilterSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

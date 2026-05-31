@@ -22,6 +22,7 @@ class StorageRouterDependencyProvider extends SprykerShopStorageRouterDependency
     /**
      * @return array<\SprykerShop\Yves\StorageRouterExtension\Dependency\Plugin\ResourceCreatorPluginInterface>
      */
+    #[\Override]
     protected function getResourceCreatorPlugins(): array
     {
         return [
@@ -36,6 +37,7 @@ class StorageRouterDependencyProvider extends SprykerShopStorageRouterDependency
     /**
      * @return array<\SprykerShop\Yves\StorageRouterExtension\Dependency\Plugin\StorageRouterEnhancerPluginInterface>
      */
+    #[\Override]
     protected function getStorageRouterEnhancerPlugins(): array
     {
         return [

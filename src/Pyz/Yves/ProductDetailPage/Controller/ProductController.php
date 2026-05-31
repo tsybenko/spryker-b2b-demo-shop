@@ -32,6 +32,7 @@ class ProductController extends SprykerShopProductController
      *
      * @return array<string, mixed>
      */
+    #[\Override]
     protected function executeDetailAction(array $productData, Request $request): array
     {
         $selectedAttributes = $this->getSelectedAttributesWithoutPostfix($productData, $request);

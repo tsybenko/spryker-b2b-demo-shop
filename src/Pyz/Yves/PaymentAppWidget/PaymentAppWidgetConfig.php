@@ -30,6 +30,7 @@ class PaymentAppWidgetConfig extends SprykerPaymentAppWidgetConfig
         QuoteTransfer::PRE_ORDER_PAYMENT_DATA,
     ];
 
+    #[\Override]
     public function getExpressCheckoutStartPageRouteName(): string
     {
         return CheckoutPageRouteProviderPlugin::ROUTE_NAME_CHECKOUT_INDEX;

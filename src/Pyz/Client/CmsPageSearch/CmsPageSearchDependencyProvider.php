@@ -37,6 +37,7 @@ class CmsPageSearchDependencyProvider extends SprykerCmsPageSearchDependencyProv
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>|array<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function createCmsPageSearchQueryExpanderPlugins(): array
     {
         return [
@@ -54,6 +55,7 @@ class CmsPageSearchDependencyProvider extends SprykerCmsPageSearchDependencyProv
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface>|array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function createCmsPageSearchResultFormatterPlugins(): array
     {
         return [
@@ -66,6 +68,7 @@ class CmsPageSearchDependencyProvider extends SprykerCmsPageSearchDependencyProv
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>|array<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function createCmsPageSearchCountQueryExpanderPlugins(): array
     {
         return [
@@ -79,6 +82,7 @@ class CmsPageSearchDependencyProvider extends SprykerCmsPageSearchDependencyProv
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCmsPageHttpSearchQueryExpanderPlugins(): array
     {
         return [
@@ -90,6 +94,7 @@ class CmsPageSearchDependencyProvider extends SprykerCmsPageSearchDependencyProv
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function getCmsPageHttpSearchResultFormatterPlugins(): array
     {
         return [
@@ -103,6 +108,7 @@ class CmsPageSearchDependencyProvider extends SprykerCmsPageSearchDependencyProv
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryInterface>
      */
+    #[\Override]
     protected function getCmsPageSearchQueryPlugins(): array
     {
         /** @var array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryInterface> $plugins */
@@ -120,6 +126,7 @@ class CmsPageSearchDependencyProvider extends SprykerCmsPageSearchDependencyProv
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchResultCountPluginInterface>
      */
+    #[\Override]
     protected function getCmsPageSearchResultCountPlugins(): array
     {
         return [

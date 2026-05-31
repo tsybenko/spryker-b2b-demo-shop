@@ -27,6 +27,7 @@ class PriceProductDependencyProvider extends SprykerPriceProductDependencyProvid
      *
      * @return array<\Spryker\Zed\PriceProductExtension\Dependency\Plugin\PriceDimensionQueryCriteriaPluginInterface>
      */
+    #[\Override]
     protected function getPriceDimensionQueryCriteriaPlugins(): array
     {
         return array_merge(parent::getPriceDimensionQueryCriteriaPlugins(), [
@@ -39,6 +40,7 @@ class PriceProductDependencyProvider extends SprykerPriceProductDependencyProvid
      *
      * @return array<\Spryker\Zed\PriceProductExtension\Dependency\Plugin\PriceDimensionAbstractSaverPluginInterface>
      */
+    #[\Override]
     protected function getPriceDimensionAbstractSaverPlugins(): array
     {
         return [
@@ -51,6 +53,7 @@ class PriceProductDependencyProvider extends SprykerPriceProductDependencyProvid
      *
      * @return array<\Spryker\Zed\PriceProductExtension\Dependency\Plugin\PriceDimensionConcreteSaverPluginInterface>
      */
+    #[\Override]
     protected function getPriceDimensionConcreteSaverPlugins(): array
     {
         return [
@@ -61,6 +64,7 @@ class PriceProductDependencyProvider extends SprykerPriceProductDependencyProvid
     /**
      * @return array<\Spryker\Service\PriceProductExtension\Dependency\Plugin\PriceProductDimensionExpanderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getPriceProductDimensionExpanderStrategyPlugins(): array
     {
         return [
@@ -71,6 +75,7 @@ class PriceProductDependencyProvider extends SprykerPriceProductDependencyProvid
     /**
      * @return array<\Spryker\Zed\PriceProductExtension\Dependency\Plugin\PriceProductReaderPricesExtractorPluginInterface>
      */
+    #[\Override]
     protected function getPriceProductPricesExtractorPlugins(): array
     {
         return [

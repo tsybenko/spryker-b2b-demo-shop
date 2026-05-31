@@ -17,6 +17,7 @@ class CompanyBusinessUnitsRestApiDependencyProvider extends SprykerCompanyBusine
     /**
      * @return array<\Spryker\Glue\CompanyBusinessUnitsRestApiExtension\Dependency\Plugin\CompanyBusinessUnitMapperPluginInterface>
      */
+    #[\Override]
     protected function getCompanyBusinessUnitMapperPlugins(): array
     {
         return [

@@ -15,21 +15,25 @@ use Spryker\Zed\ProductLabelStorage\ProductLabelStorageConfig as SprykerProductL
 
 class ProductLabelStorageConfig extends SprykerProductLabelStorageConfig
 {
+    #[\Override]
     public function getProductAbstractLabelSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductLabelDictionarySynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductAbstractLabelEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getProductLabelDictionaryEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

@@ -27,6 +27,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Glue\CartsRestApiExtension\Dependency\Plugin\CustomerExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCustomerExpanderPlugins(): array
     {
         return [
@@ -37,6 +38,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Glue\CartsRestApiExtension\Dependency\Plugin\RestCartItemsAttributesMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestCartItemsAttributesMapperPlugins(): array
     {
         return [
@@ -49,6 +51,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Glue\CartsRestApiExtension\Dependency\Plugin\CartItemExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCartItemExpanderPlugins(): array
     {
         return [
@@ -62,6 +65,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Glue\CartsRestApiExtension\Dependency\Plugin\CartItemFilterPluginInterface>
      */
+    #[\Override]
     protected function getCartItemFilterPlugins(): array
     {
         return [
@@ -72,6 +76,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Glue\CartsRestApiExtension\Dependency\Plugin\RestCartAttributesMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestCartAttributesMapperPlugins(): array
     {
         return [

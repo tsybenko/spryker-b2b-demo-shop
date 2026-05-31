@@ -17,6 +17,7 @@ class UserPasswordResetDependencyProvider extends SprykerUserPasswordResetDepend
     /**
      * @return array<\Spryker\Zed\UserPasswordResetExtension\Dependency\Plugin\UserPasswordResetRequestStrategyPluginInterface>
      */
+    #[\Override]
     public function getUserPasswordResetRequestStrategyPlugins(): array
     {
         return [

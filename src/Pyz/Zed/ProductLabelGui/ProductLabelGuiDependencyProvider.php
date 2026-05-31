@@ -15,6 +15,7 @@ use Spryker\Zed\Store\Communication\Plugin\Form\StoreRelationToggleFormTypePlugi
 
 class ProductLabelGuiDependencyProvider extends SprykerProductLabelGuiDependencyProvider
 {
+    #[\Override]
     protected function getStoreRelationFormTypePlugin(): FormTypeInterface
     {
         return new StoreRelationToggleFormTypePlugin();

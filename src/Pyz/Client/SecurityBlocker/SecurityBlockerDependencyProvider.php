@@ -22,6 +22,7 @@ class SecurityBlockerDependencyProvider extends SprykerSecurityBlockerDependency
     /**
      * @return list<\Spryker\Client\SecurityBlockerExtension\Dependency\Plugin\SecurityBlockerConfigurationSettingsExpanderPluginInterface>
      */
+    #[\Override]
     protected function getSecurityBlockerConfigurationSettingsExpanderPlugins(): array
     {
         return [

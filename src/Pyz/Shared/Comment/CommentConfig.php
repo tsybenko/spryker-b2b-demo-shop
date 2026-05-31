@@ -16,6 +16,7 @@ class CommentConfig extends SprykerCommentConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getAvailableCommentTags(): array
     {
         return [

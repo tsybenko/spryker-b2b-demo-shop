@@ -17,6 +17,7 @@ class EntityTagsRestApiConfig extends SprykerEntityTagsRestApiConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getEntityTagRequiredResources(): array
     {
         return array_merge(

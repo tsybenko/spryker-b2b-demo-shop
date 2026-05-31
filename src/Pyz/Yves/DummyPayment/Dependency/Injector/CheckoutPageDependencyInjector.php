@@ -17,6 +17,7 @@ use Spryker\Yves\StepEngine\Dependency\Plugin\Form\SubFormPluginCollection;
 
 class CheckoutPageDependencyInjector extends SprykerCheckoutPageDependencyInjector
 {
+    #[\Override]
     protected function injectPaymentSubForms(Container $container): Container
     {
         $container->extend(CheckoutDependencyProvider::PAYMENT_SUB_FORMS, function (SubFormPluginCollection $paymentSubForms) {

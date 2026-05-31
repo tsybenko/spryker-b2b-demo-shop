@@ -14,6 +14,7 @@ use Spryker\Zed\Kernel\Container;
 
 class CustomerAccessGuiDependencyProvider extends SprykerCustomerAccessGuiDependencyProvider
 {
+    #[\Override]
     protected function addCustomerAccessFacade(Container $container): Container
     {
         $container->set(static::FACADE_CUSTOMER_ACCESS, function (Container $container) {

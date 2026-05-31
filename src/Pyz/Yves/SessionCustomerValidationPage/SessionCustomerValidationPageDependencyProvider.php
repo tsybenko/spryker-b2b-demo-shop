@@ -18,11 +18,13 @@ use SprykerShop\Yves\SessionCustomerValidationPageExtension\Dependency\Plugin\Cu
 
 class SessionCustomerValidationPageDependencyProvider extends SprykerSessionCustomerValidationPageDependencyProvider
 {
+    #[\Override]
     protected function getCustomerSessionSaverPlugin(): CustomerSessionSaverPluginInterface
     {
         return new RedisCustomerSessionSaverPlugin();
     }
 
+    #[\Override]
     protected function getCustomerSessionValidatorPlugin(): CustomerSessionValidatorPluginInterface
     {
         return new RedisCustomerSessionValidatorPlugin();
@@ -31,6 +33,7 @@ class SessionCustomerValidationPageDependencyProvider extends SprykerSessionCust
     /**
      * @return array<\SprykerShop\Yves\SessionCustomerValidationPageExtension\Dependency\Plugin\CustomerSessionValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCustomerSessionValidatorPlugins(): array
     {
         return [

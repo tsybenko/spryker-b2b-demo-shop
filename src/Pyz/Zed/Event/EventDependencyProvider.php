@@ -63,6 +63,7 @@ use Spryker\Zed\UrlStorage\Communication\Plugin\Event\Subscriber\UrlStorageEvent
 
 class EventDependencyProvider extends SprykerEventDependencyProvider
 {
+    #[\Override]
     public function getEventSubscriberCollection(): EventSubscriberCollectionInterface
     {
         $eventSubscriberCollection = parent::getEventSubscriberCollection();

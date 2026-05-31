@@ -27,6 +27,7 @@ class SetupConfig extends SprykerSetupConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getSetupInstallCommandNames(): array
     {
         return [

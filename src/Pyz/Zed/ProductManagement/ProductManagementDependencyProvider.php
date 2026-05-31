@@ -36,6 +36,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagement\Communication\Plugin\ProductAbstractViewPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractViewPlugins(): array
     {
         return [
@@ -43,11 +44,13 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
         ];
     }
 
+    #[\Override]
     protected function getStoreRelationFormTypePlugin(): FormTypeInterface
     {
         return new StoreRelationToggleFormTypePlugin();
     }
 
+    #[\Override]
     protected function createMoneyFormTypePlugin(Container $container): FormTypeInterface // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return new MoneyFormTypePlugin();
@@ -56,6 +59,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductConcreteFormEditTabsExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteFormEditTabsExpanderPlugins(): array
     {
         return [
@@ -68,6 +72,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductConcreteEditFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteEditFormExpanderPlugins(): array
     {
         return [
@@ -79,6 +84,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductConcreteFormEditDataProviderExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteFormEditDataProviderExpanderPlugins(): array
     {
         return [
@@ -90,6 +96,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductFormTransferMapperExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductFormTransferMapperExpanderPlugins(): array
     {
         return [
@@ -101,6 +108,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductAbstractFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractFormExpanderPlugins(): array
     {
         return [
@@ -111,6 +119,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductConcreteFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteFormExpanderPlugins(): array
     {
         return [
@@ -121,6 +130,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductAbstractFormEditTabsExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractFormEditTabsExpanderPlugins(): array
     {
         return [
@@ -131,6 +141,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductAbstractEditViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractEditViewExpanderPlugins(): array
     {
         return [
@@ -141,6 +152,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductConcreteEditViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteEditViewExpanderPlugins(): array
     {
         return [
@@ -151,6 +163,7 @@ class ProductManagementDependencyProvider extends SprykerProductManagementDepend
     /**
      * @return array<\Spryker\Zed\ProductManagementExtension\Dependency\Plugin\ProductTableDataBulkExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductTableDataBulkExpanderPlugins(): array
     {
         return [

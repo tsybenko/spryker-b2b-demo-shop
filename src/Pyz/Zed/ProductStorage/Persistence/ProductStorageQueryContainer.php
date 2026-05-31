@@ -26,6 +26,7 @@ class ProductStorageQueryContainer extends SprykerProductStorageQueryContainer
      *
      * @param array<int> $productAbstractIds
      */
+    #[\Override]
     public function queryProductAbstractByIds(array $productAbstractIds): SpyProductAbstractLocalizedAttributesQuery
     {
         /** @var \Orm\Zed\Product\Persistence\SpyProductAbstractLocalizedAttributesQuery $query */

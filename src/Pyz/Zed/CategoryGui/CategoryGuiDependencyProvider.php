@@ -23,6 +23,7 @@ use Spryker\Zed\StoreGui\Communication\Plugin\Form\StoreRelationDropdownFormType
  */
 class CategoryGuiDependencyProvider extends SpykerCategoryGuiDependencyProvider
 {
+    #[\Override]
     protected function getStoreRelationFormTypePlugin(): FormTypeInterface
     {
         return new StoreRelationDropdownFormTypePlugin();
@@ -31,6 +32,7 @@ class CategoryGuiDependencyProvider extends SpykerCategoryGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryGuiExtension\Dependency\Plugin\CategoryFormTabExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCategoryFormTabExpanderPlugins(): array
     {
         return [
@@ -41,6 +43,7 @@ class CategoryGuiDependencyProvider extends SpykerCategoryGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryGuiExtension\Dependency\Plugin\CategoryFormPluginInterface>
      */
+    #[\Override]
     protected function getCategoryFormPlugins(): array
     {
         return [
@@ -52,6 +55,7 @@ class CategoryGuiDependencyProvider extends SpykerCategoryGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryGuiExtension\Dependency\Plugin\CategoryRelationReadPluginInterface>
      */
+    #[\Override]
     protected function getCategoryRelationReadPlugins(): array
     {
         return [

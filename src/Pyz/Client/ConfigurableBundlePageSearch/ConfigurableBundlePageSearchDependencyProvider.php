@@ -20,6 +20,7 @@ class ConfigurableBundlePageSearchDependencyProvider extends SprykerConfigurable
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function getConfigurableBundleTemplatePageSearchResultFormatterPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class ConfigurableBundlePageSearchDependencyProvider extends SprykerConfigurable
     /**
      * @return array<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface>|array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getConfigurableBundleTemplatePageSearchQueryExpanderPlugins(): array
     {
         return [

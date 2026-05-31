@@ -17,6 +17,7 @@ class ProductPricesRestApiDependencyProvider extends SprykerProductPricesRestApi
     /**
      * @return array<\Spryker\Glue\ProductPricesRestApiExtension\Dependency\Plugin\RestProductPricesAttributesMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestProductPricesAttributesMapperPlugins(): array
     {
         return [

@@ -19,16 +19,19 @@ use Spryker\Service\Flysystem\Plugin\FileSystem\FileSystemWriterPlugin;
 
 class FileSystemDependencyProvider extends SprykerFileSystemDependencyProvider
 {
+    #[\Override]
     protected function getFileSystemReaderPlugin(): FileSystemReaderPluginInterface
     {
         return new FileSystemReaderPlugin();
     }
 
+    #[\Override]
     protected function getFileSystemStreamPlugin(): FileSystemStreamPluginInterface
     {
         return new FileSystemStreamPlugin();
     }
 
+    #[\Override]
     protected function getFileSystemWriterPlugin(): FileSystemWriterPluginInterface
     {
         return new FileSystemWriterPlugin();

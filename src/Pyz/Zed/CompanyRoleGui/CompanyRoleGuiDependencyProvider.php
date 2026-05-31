@@ -17,6 +17,7 @@ class CompanyRoleGuiDependencyProvider extends SprykerCompanyRoleGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\CompanyRoleGuiExtension\Communication\Plugin\CompanyRoleCreateFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyRoleCreateFormExpanderPlugins(): array
     {
         return [

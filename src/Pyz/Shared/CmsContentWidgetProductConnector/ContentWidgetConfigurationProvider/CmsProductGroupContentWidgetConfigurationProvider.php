@@ -18,6 +18,7 @@ class CmsProductGroupContentWidgetConfigurationProvider extends SprykerCmsProduc
     /**
      * @return array<string, string>
      */
+    #[\Override]
     public function getAvailableTemplates(): array
     {
         $availableTemplates = parent::getAvailableTemplates();

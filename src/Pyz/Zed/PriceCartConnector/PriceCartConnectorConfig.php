@@ -19,6 +19,7 @@ class PriceCartConnectorConfig extends SprykerPriceCartConnectorConfig
     /**
      * @return list<string>
      */
+    #[\Override]
     public function getItemFieldsForIdentifier(): array
     {
         return array_merge(parent::getItemFieldsForIdentifier(), [

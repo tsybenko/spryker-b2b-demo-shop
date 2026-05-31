@@ -20,6 +20,7 @@ class AvailabilityDependencyProvider extends SprykerAvailabilityDependencyProvid
     /**
      * @return array<\Spryker\Zed\AvailabilityExtension\Dependency\Plugin\BatchAvailabilityStrategyPluginInterface>
      */
+    #[\Override]
     protected function getBatchAvailabilityStrategyPlugins(): array
     {
         return [
@@ -37,6 +38,7 @@ class AvailabilityDependencyProvider extends SprykerAvailabilityDependencyProvid
     /**
      * @return array<\Spryker\Zed\AvailabilityExtension\Dependency\Plugin\AvailabilityStrategyPluginInterface>
      */
+    #[\Override]
     protected function getAvailabilityStrategyPlugins(): array
     {
         return [
@@ -47,6 +49,7 @@ class AvailabilityDependencyProvider extends SprykerAvailabilityDependencyProvid
     /**
      * @return array<\Spryker\Zed\AvailabilityExtension\Dependency\Plugin\CartItemQuantityCounterStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCartItemQuantityCounterStrategyPlugins(): array
     {
         return [

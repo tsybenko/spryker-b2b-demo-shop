@@ -30,6 +30,7 @@ class CustomerAccessForm extends SprykerCustomerAccessForm
 
     protected const FIELD_CONTENT_TYPE_ACCESS_NON_MANAGEABLE = 'contentTypeAccessNonManageable';
 
+    #[\Override]
     public function configureOptions(OptionsResolver $resolver): void
     {
         $resolver->setRequired(static::OPTION_CONTENT_TYPE_ACCESS_MANAGEABLE);
@@ -41,6 +42,7 @@ class CustomerAccessForm extends SprykerCustomerAccessForm
      * @param \Symfony\Component\Form\FormBuilderInterface $builder
      * @param array<string> $options
      */
+    #[\Override]
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $this->addContentTypeAccessManageable($builder, $options);

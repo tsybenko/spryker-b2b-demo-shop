@@ -21,6 +21,7 @@ class SearchElasticsearchDependencyProvider extends SprykerSearchElasticsearchDe
      *
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchConfigBuilderPluginInterface>
      */
+    #[\Override]
     protected function getSearchConfigBuilderPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -33,6 +34,7 @@ class SearchElasticsearchDependencyProvider extends SprykerSearchElasticsearchDe
      *
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchConfigExpanderPluginInterface>
      */
+    #[\Override]
     protected function getSearchConfigExpanderPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [

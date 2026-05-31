@@ -25,6 +25,7 @@ class ProductConfig extends SprykerProductConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getProductAbstractUpdateMessageBrokerPublisherSubscribedEvents(): array
     {
         return array_merge(parent::getProductAbstractUpdateMessageBrokerPublisherSubscribedEvents(), [
@@ -55,6 +56,7 @@ class ProductConfig extends SprykerProductConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getProductUpdateMessageBrokerPublisherSubscribedEvents(): array
     {
         return array_merge(parent::getProductUpdateMessageBrokerPublisherSubscribedEvents(), [
@@ -77,6 +79,7 @@ class ProductConfig extends SprykerProductConfig
         ]);
     }
 
+    #[\Override]
     public function isFullLocaleNamesInUrlEnabled(): bool
     {
         return true;

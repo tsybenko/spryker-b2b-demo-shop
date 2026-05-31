@@ -41,6 +41,7 @@ class EventDispatcherDependencyProvider extends SprykerEventDispatcherDependency
     /**
      * @return array<\Spryker\Shared\EventDispatcherExtension\Dependency\Plugin\EventDispatcherPluginInterface>
      */
+    #[\Override]
     protected function getEventDispatcherPlugins(): array
     {
         $plugins = [
@@ -79,6 +80,7 @@ class EventDispatcherDependencyProvider extends SprykerEventDispatcherDependency
     /**
      * @return array<\Spryker\Shared\EventDispatcherExtension\Dependency\Plugin\EventDispatcherPluginInterface>
      */
+    #[\Override]
     protected function getBackofficeEventDispatcherPlugins(): array
     {
         $plugins = [
@@ -116,6 +118,7 @@ class EventDispatcherDependencyProvider extends SprykerEventDispatcherDependency
     /**
      * @return array<\Spryker\Shared\EventDispatcherExtension\Dependency\Plugin\EventDispatcherPluginInterface>
      */
+    #[\Override]
     protected function getBackendGatewayEventDispatcherPlugins(): array
     {
         return [
@@ -131,6 +134,7 @@ class EventDispatcherDependencyProvider extends SprykerEventDispatcherDependency
     /**
      * @return array<\Spryker\Shared\EventDispatcherExtension\Dependency\Plugin\EventDispatcherPluginInterface>
      */
+    #[\Override]
     protected function getBackendApiEventDispatcherPlugins(): array
     {
         return [

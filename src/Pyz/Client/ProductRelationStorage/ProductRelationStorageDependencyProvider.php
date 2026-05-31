@@ -18,6 +18,7 @@ class ProductRelationStorageDependencyProvider extends SprykerProductRelationSto
     /**
      * @return array<\Spryker\Client\ProductStorage\Dependency\Plugin\ProductViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getRelatedProductExpanderPlugins(): array
     {
         return [

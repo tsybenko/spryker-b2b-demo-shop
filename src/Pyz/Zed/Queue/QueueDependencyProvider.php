@@ -65,6 +65,7 @@ class QueueDependencyProvider extends SprykerDependencyProvider
      *
      * @return array<\Spryker\Zed\Queue\Dependency\Plugin\QueueMessageProcessorPluginInterface>
      */
+    #[\Override]
     protected function getProcessorMessagePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -122,6 +123,7 @@ class QueueDependencyProvider extends SprykerDependencyProvider
     /**
      * @return array<\Spryker\Zed\QueueExtension\Dependency\Plugin\QueueMessageCheckerPluginInterface>
      */
+    #[\Override]
     protected function getQueueMessageCheckerPlugins(): array
     {
         return array_merge(

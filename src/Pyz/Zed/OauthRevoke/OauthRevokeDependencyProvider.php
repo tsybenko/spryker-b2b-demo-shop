@@ -17,6 +17,7 @@ class OauthRevokeDependencyProvider extends SprykerRevokeOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthRevokeExtension\Dependency\Plugin\OauthUserIdentifierFilterPluginInterface>
      */
+    #[\Override]
     protected function getOauthUserIdentifierFilterPlugins(): array
     {
         return [

@@ -15,16 +15,19 @@ use Spryker\Zed\ConfigurableBundlePageSearch\ConfigurableBundlePageSearchConfig 
 
 class ConfigurableBundlePageSearchConfig extends SprykerConfigurableBundlePageSearch
 {
+    #[\Override]
     public function getConfigurableBundlePageSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getConfigurableBundlePageEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getConfigurableBundleTemplateImageEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

@@ -25,6 +25,7 @@ class ProductManagementAttributeWriter extends PublishAwareStep implements DataI
 {
     public const BULK_SIZE = 100;
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $productManagementAttributeEntity = SpyProductManagementAttributeQuery::create()

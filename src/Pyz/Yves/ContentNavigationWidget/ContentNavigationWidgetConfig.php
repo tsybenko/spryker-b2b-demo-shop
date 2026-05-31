@@ -43,6 +43,7 @@ class ContentNavigationWidgetConfig extends SprykerShopContentNavigationWidgetCo
      *
      * @return array<string>
      */
+    #[\Override]
     public function getAvailableTemplateList(): array
     {
         $availableTemplates = parent::getAvailableTemplateList();

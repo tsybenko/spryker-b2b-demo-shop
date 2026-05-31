@@ -18,6 +18,7 @@ class NavigationsRestApiConfig extends SprykerNavigationsRestApiConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getNavigationTypeToUrlResourceIdFieldMapping(): array
     {
         return [

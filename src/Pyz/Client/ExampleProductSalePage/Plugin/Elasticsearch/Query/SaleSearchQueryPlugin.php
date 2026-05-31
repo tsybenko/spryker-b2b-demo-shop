@@ -45,6 +45,7 @@ class SaleSearchQueryPlugin extends AbstractPlugin implements QueryInterface, Se
      *
      * @return \Elastica\Query
      */
+    #[\Override]
     public function getSearchQuery(): Query
     {
         return $this->query;
@@ -58,6 +59,7 @@ class SaleSearchQueryPlugin extends AbstractPlugin implements QueryInterface, Se
      *
      * @return \Generated\Shared\Transfer\SearchContextTransfer
      */
+    #[\Override]
     public function getSearchContext(): SearchContextTransfer
     {
         if (!$this->hasSearchContext()) {
@@ -77,6 +79,7 @@ class SaleSearchQueryPlugin extends AbstractPlugin implements QueryInterface, Se
      *
      * @return void
      */
+    #[\Override]
     public function setSearchContext(SearchContextTransfer $searchContextTransfer): void
     {
         $this->searchContextTransfer = $searchContextTransfer;

@@ -18,26 +18,31 @@ use Spryker\Zed\PriceProductMerchantRelationshipStorage\PriceProductMerchantRela
  */
 class PriceProductMerchantRelationshipStorageConfig extends SprykerPriceProductMerchantRelationshipStorageConfig
 {
+    #[\Override]
     public function getPriceProductConcreteMerchantRelationSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getPriceProductAbstractMerchantRelationSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getMerchantRelationEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getPriceProductConcreteMerchantRelationEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getPriceProductAbstractMerchantRelationEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

@@ -31,6 +31,7 @@ class CompanyUserRestrictionHandlerPlugin extends SprykerCompanyUserRestrictionH
      *
      * @return void
      */
+    #[\Override]
     public function handle(ControllerEvent $event): void
     {
         $eventController = $event->getController();

@@ -38,6 +38,7 @@ class StoreDependencyProvider extends SprykerStoreDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StorePreCreateValidationPluginInterface>
      */
+    #[\Override]
     protected function getStorePreCreateValidationPlugins(): array
     {
         return [
@@ -50,6 +51,7 @@ class StoreDependencyProvider extends SprykerStoreDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StorePreUpdateValidationPluginInterface>
      */
+    #[\Override]
     protected function getStorePreUpdateValidationPlugins(): array
     {
         return [
@@ -62,6 +64,7 @@ class StoreDependencyProvider extends SprykerStoreDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StorePostCreatePluginInterface>
      */
+    #[\Override]
     protected function getStorePostCreatePlugins(): array
     {
         return [
@@ -77,6 +80,7 @@ class StoreDependencyProvider extends SprykerStoreDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StorePostUpdatePluginInterface>
      */
+    #[\Override]
     protected function getStorePostUpdatePlugins(): array
     {
         return [
@@ -91,6 +95,7 @@ class StoreDependencyProvider extends SprykerStoreDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreExtension\Dependency\Plugin\StoreCollectionExpanderPluginInterface>
      */
+    #[\Override]
     protected function getStoreCollectionExpanderPlugins(): array
     {
         return [

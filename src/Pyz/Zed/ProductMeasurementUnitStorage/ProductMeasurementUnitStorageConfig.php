@@ -15,16 +15,19 @@ use Spryker\Zed\ProductMeasurementUnitStorage\ProductMeasurementUnitStorageConfi
 
 class ProductMeasurementUnitStorageConfig extends SprykerProductMeasurementUnitStorageConfig
 {
+    #[\Override]
     public function getProductMeasurementUnitSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductMeasurementUnitEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getProductConcreteMeasurementUnitEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

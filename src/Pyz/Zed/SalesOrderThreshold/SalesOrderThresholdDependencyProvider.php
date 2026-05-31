@@ -23,6 +23,7 @@ class SalesOrderThresholdDependencyProvider extends SprykerSalesOrderThresholdDe
     /**
      * @return array<\Spryker\Zed\SalesOrderThresholdExtension\Dependency\Plugin\SalesOrderThresholdDataSourceStrategyPluginInterface>
      */
+    #[\Override]
     protected function getSalesOrderThresholdDataSourceStrategies(): array
     {
         return [
@@ -34,6 +35,7 @@ class SalesOrderThresholdDependencyProvider extends SprykerSalesOrderThresholdDe
     /**
      * @return array<\Spryker\Zed\SalesOrderThresholdExtension\Dependency\Plugin\SalesOrderThresholdStrategyPluginInterface>
      */
+    #[\Override]
     protected function getSalesOrderThresholdStrategyPlugins(): array
     {
         return [

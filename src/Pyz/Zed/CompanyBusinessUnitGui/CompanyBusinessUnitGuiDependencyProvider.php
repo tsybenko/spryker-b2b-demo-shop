@@ -17,6 +17,7 @@ class CompanyBusinessUnitGuiDependencyProvider extends SprykerCompanyBusinessUni
     /**
      * @return array<\Spryker\Zed\CompanyBusinessUnitGuiExtension\Communication\Plugin\CompanyBusinessUnitFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyBusinessUnitEditFormExpanderPlugins(): array
     {
         return [

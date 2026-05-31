@@ -19,6 +19,7 @@ class CmsSlotBlockConfig extends SprykerCmsSlotBlockConfig
     /**
      * @return array<array<string>>
      */
+    #[\Override]
     public function getTemplateConditionsAssignment(): array
     {
         return [

@@ -75,6 +75,7 @@ class ProductSetWriterStep extends PublishAwareStep implements DataImportStepInt
         $this->productRepository = $productRepository;
     }
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $productSetEntity = $this->findOrCreateProductSet($dataSet);

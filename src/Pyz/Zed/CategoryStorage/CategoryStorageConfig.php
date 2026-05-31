@@ -15,21 +15,25 @@ use Spryker\Zed\CategoryStorage\CategoryStorageConfig as SprykerCategoryStorageC
 
 class CategoryStorageConfig extends SprykerCategoryStorageConfig
 {
+    #[\Override]
     public function getCategoryTreeSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getCategoryNodeSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getCategoryNodeEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getCategoryTreeEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

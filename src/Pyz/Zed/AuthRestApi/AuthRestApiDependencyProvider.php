@@ -17,6 +17,7 @@ class AuthRestApiDependencyProvider extends SprykerAuthRestApiDependencyProvider
     /**
      * @return array<\Spryker\Zed\AuthRestApiExtension\Dependency\Plugin\PostAuthPluginInterface>
      */
+    #[\Override]
     protected function getPostAuthPlugins(): array
     {
         return [

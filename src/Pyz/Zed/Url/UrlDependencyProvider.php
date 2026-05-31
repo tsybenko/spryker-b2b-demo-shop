@@ -17,6 +17,7 @@ class UrlDependencyProvider extends SprykerUrlDependencyProvider
     /**
      * @return array<\Spryker\Zed\Url\Dependency\Plugin\UrlDeletePluginInterface>
      */
+    #[\Override]
     protected function getUrlBeforeDeletePlugins(): array
     {
         return [

@@ -15,6 +15,7 @@ use Spryker\Zed\CartNoteProductBundleConnector\Communication\Plugin\BundleProduc
 
 class CartNoteDependencyProvider extends SprykerCartNoteDependencyProvider
 {
+    #[\Override]
     protected function getQuoteItemsFinderPlugin(): QuoteItemFinderPluginInterface
     {
         return new BundleProductQuoteItemFinderPlugin();

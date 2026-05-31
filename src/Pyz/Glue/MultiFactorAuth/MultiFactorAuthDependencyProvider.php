@@ -18,6 +18,7 @@ class MultiFactorAuthDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Shared\MultiFactorAuthExtension\Dependency\Plugin\MultiFactorAuthPluginInterface>
      */
+    #[\Override]
     protected function getCustomerMultiFactorAuthPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class MultiFactorAuthDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Shared\MultiFactorAuthExtension\Dependency\Plugin\MultiFactorAuthPluginInterface>
      */
+    #[\Override]
     protected function getUserMultiFactorAuthPlugins(): array
     {
         return [

@@ -49,6 +49,7 @@ class ProductOptionWriterStep extends PublishAwareStep implements DataImportStep
 
     public const KEY_TAX_SET_NAME = 'tax_set_name';
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $productOptionGroupEntity = SpyProductOptionGroupQuery::create()

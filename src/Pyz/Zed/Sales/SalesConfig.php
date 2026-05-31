@@ -25,6 +25,7 @@ class SalesConfig extends SprykerSalesConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getSalesDetailExternalBlocksUrls(): array
     {
         $projectExternalBlocks = [
@@ -46,21 +47,25 @@ class SalesConfig extends SprykerSalesConfig
     /**
      * @api
      */
+    #[\Override]
     public function isHydrateOrderHistoryToItems(): bool
     {
         return false;
     }
 
+    #[\Override]
     public function isOldDeterminationForOrderItemProcessEnabled(): bool
     {
         return false;
     }
 
+    #[\Override]
     public function useUniqueRandomIdOrderReferenceGenerator(): bool
     {
         return true;
     }
 
+    #[\Override]
     public function getItemHashColumn(): string
     {
         return 'OrderItemReference';

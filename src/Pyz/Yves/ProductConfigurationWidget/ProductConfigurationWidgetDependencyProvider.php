@@ -17,6 +17,7 @@ class ProductConfigurationWidgetDependencyProvider extends SprykerProductConfigu
     /**
      * @return array<\SprykerShop\Yves\ProductConfigurationWidgetExtension\Dependency\Plugin\ProductConfigurationRenderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getProductConfigurationRenderStrategyPlugins(): array
     {
         return [

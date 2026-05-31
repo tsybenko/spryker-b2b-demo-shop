@@ -24,6 +24,7 @@ class SecurityBlockerPageConfig extends SprykerSecurityBlockerPageConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isLocaleInCustomerLoginCheckPath(): bool
     {
         return true;
@@ -38,6 +39,7 @@ class SecurityBlockerPageConfig extends SprykerSecurityBlockerPageConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isLocaleInAgentLoginCheckPath(): bool
     {
         return true;

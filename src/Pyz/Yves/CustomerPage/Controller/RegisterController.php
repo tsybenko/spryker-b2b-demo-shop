@@ -24,6 +24,7 @@ class RegisterController extends SprykerRegisterController
      */
     protected const INVITATION_SESSION_ID = 'COMPANY_USER_INVITATION';
 
+    #[\Override]
     public function indexAction(Request $request): View|RedirectResponse
     {
         $response = $this->executeIndexAction($request);

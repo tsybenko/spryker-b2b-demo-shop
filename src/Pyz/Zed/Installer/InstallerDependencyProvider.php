@@ -38,6 +38,7 @@ class InstallerDependencyProvider extends SprykerInstallerDependencyProvider
     /**
      * @return array<\Spryker\Zed\Installer\Dependency\Plugin\InstallerPluginInterface|\Spryker\Zed\InstallerExtension\Dependency\Plugin\InstallerPluginInterface>
      */
+    #[\Override]
     public function getInstallerPlugins(): array
     {
         return [

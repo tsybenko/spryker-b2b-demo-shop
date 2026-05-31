@@ -15,26 +15,31 @@ use Spryker\Zed\ProductListStorage\ProductListStorageConfig as SprykerProductLis
 
 class ProductListStorageConfig extends SprykerProductListStorageConfig
 {
+    #[\Override]
     public function getProductAbstractProductListSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductConcreteProductListSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductAbstractProductListEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getProductConcreteProductListEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getProductListEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

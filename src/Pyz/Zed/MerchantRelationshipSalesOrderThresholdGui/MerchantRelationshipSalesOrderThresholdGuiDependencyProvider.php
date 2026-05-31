@@ -21,6 +21,7 @@ class MerchantRelationshipSalesOrderThresholdGuiDependencyProvider extends Spryk
     /**
      * @return array<\Spryker\Zed\MerchantRelationshipSalesOrderThresholdGuiExtension\Dependency\Plugin\SalesOrderThresholdFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getSalesOrderThresholdFormExpanderPlugins(): array
     {
         return [

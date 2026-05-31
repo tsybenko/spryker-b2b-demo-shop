@@ -55,6 +55,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartReorderValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderValidatorPlugins(): array
     {
         return [
@@ -65,6 +66,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartReorderRequestValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderRequestValidatorPlugins(): array
     {
         return [
@@ -75,6 +77,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartReorderQuoteProviderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderQuoteProviderStrategyPlugins(): array
     {
         return [
@@ -86,6 +89,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartReorderValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderValidatorPluginsForOrderAmendment(): array
     {
         return [
@@ -98,6 +102,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartPreReorderPluginInterface>
      */
+    #[\Override]
     protected function getCartPreReorderPlugins(): array
     {
         return [
@@ -125,6 +130,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartReorderItemHydratorPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderItemHydratorPlugins(): array
     {
         return [
@@ -142,6 +148,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartPostReorderPluginInterface>
      */
+    #[\Override]
     protected function getCartPostReorderPlugins(): array
     {
         return [
@@ -154,6 +161,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartReorderPreAddToCartPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderPreAddToCartPlugins(): array
     {
         return [
@@ -166,6 +174,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartReorderPreAddToCartPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderPreAddToCartPluginsForOrderAmendment(): array
     {
         return [
@@ -176,6 +185,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartReorderExtension\Dependency\Plugin\CartReorderOrderItemFilterPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderOrderItemFilterPlugins(): array
     {
         return [

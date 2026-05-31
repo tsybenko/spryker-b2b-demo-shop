@@ -15,11 +15,13 @@ use Spryker\Zed\CompanyUserStorage\CompanyUserStorageConfig as SprykerCompanyUse
 
 class CompanyUserStorageConfig extends SprykerCompanyUserStorageConfig
 {
+    #[\Override]
     public function getCompanyUserSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

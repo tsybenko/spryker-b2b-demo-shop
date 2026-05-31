@@ -20,6 +20,7 @@ class OauthWarehouseConfig extends SprykerOauthWarehouseConfig
      *
      * @return list<string>
      */
+    #[\Override]
     public function getAllowedUserScopes(): array
     {
         return [

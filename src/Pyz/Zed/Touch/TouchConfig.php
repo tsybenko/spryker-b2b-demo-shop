@@ -13,6 +13,7 @@ use Spryker\Zed\Touch\TouchConfig as SprykerTouchConfig;
 
 class TouchConfig extends SprykerTouchConfig
 {
+    #[\Override]
     public function isTouchEnabled(): bool
     {
         return false;

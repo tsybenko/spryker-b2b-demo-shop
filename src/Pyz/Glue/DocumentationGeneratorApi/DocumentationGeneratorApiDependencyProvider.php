@@ -43,6 +43,7 @@ class DocumentationGeneratorApiDependencyProvider extends SprykerDocumentationGe
     /**
      * @return array<\Spryker\Glue\DocumentationGeneratorApiExtension\Dependency\Plugin\ApiApplicationProviderPluginInterface>
      */
+    #[\Override]
     protected function getApiApplicationProviderPlugins(): array
     {
         return [
@@ -54,6 +55,7 @@ class DocumentationGeneratorApiDependencyProvider extends SprykerDocumentationGe
     /**
      * @return array<\Spryker\Glue\DocumentationGeneratorApiExtension\Dependency\Plugin\SchemaFormatterPluginInterface>
      */
+    #[\Override]
     protected function getSchemaFormatterPlugins(): array
     {
         return [
@@ -63,6 +65,7 @@ class DocumentationGeneratorApiDependencyProvider extends SprykerDocumentationGe
         ];
     }
 
+    #[\Override]
     protected function getContextExpanderPlugins(ContextExpanderCollectionInterface $contextExpanderCollection): ContextExpanderCollectionInterface
     {
         $apiApplications = [];
@@ -89,6 +92,7 @@ class DocumentationGeneratorApiDependencyProvider extends SprykerDocumentationGe
         return $contextExpanderCollection;
     }
 
+    #[\Override]
     protected function getContentGeneratorStrategyPlugin(): ContentGeneratorStrategyPluginInterface
     {
         return new DocumentationGeneratorOpenApiContentGeneratorStrategyPlugin();
@@ -97,6 +101,7 @@ class DocumentationGeneratorApiDependencyProvider extends SprykerDocumentationGe
     /**
      * @return array<\Spryker\Glue\DocumentationGeneratorApiExtension\Dependency\Plugin\DocumentationInvalidationVoterPluginInterface>
      */
+    #[\Override]
     protected function getInvalidationVoterPlugins(): array
     {
         return [

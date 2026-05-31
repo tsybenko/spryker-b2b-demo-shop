@@ -17,6 +17,7 @@ class NewsletterConfig extends SprykerNewsletterConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getNewsletterTypes(): array
     {
         return [

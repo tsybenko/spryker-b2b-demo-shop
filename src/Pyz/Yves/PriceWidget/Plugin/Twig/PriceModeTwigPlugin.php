@@ -32,6 +32,7 @@ class PriceModeTwigPlugin extends AbstractPlugin implements TwigPluginInterface
      *
      * @return \Twig\Environment
      */
+    #[\Override]
     public function extend(Environment $twig, ContainerInterface $container): Environment // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         $twig = $this->addPriceModeFunction($twig);

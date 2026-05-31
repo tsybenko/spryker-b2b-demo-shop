@@ -17,6 +17,7 @@ class ProductAttributeConfig extends SprykerProductAttributeConfig
     /**
      * @return array<string, string>
      */
+    #[\Override]
     public function getAttributeAvailableTypes(): array
     {
         return array_merge(

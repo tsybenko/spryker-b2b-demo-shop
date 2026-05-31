@@ -19,6 +19,7 @@ class CmsSlotBlockDependencyProvider extends SprykerCmsSlotBlockDependencyProvid
     /**
      * @return array<\Spryker\Client\CmsSlotBlockExtension\Dependency\Plugin\CmsSlotBlockVisibilityResolverPluginInterface>
      */
+    #[\Override]
     protected function getCmsSlotBlockVisibilityResolverPlugins(): array
     {
         return [

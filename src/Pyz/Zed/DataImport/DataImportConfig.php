@@ -97,6 +97,7 @@ class DataImportConfig extends SprykerDataImportConfig
 
     protected const READ_COLLECTION_BATCH_SIZE = 500;
 
+    #[\Override]
     public function getDefaultYamlConfigPath(): ?string
     {
         $regionDir = defined('APPLICATION_REGION') ? APPLICATION_REGION : 'EU';
@@ -107,6 +108,7 @@ class DataImportConfig extends SprykerDataImportConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getFullImportTypes(): array
     {
         $customImportTypes = [

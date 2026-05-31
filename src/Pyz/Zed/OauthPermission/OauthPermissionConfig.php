@@ -17,6 +17,7 @@ class OauthPermissionConfig extends SprykerOauthPermissionConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getOauthUserIdentifierFilterKeys(): array
     {
         return [

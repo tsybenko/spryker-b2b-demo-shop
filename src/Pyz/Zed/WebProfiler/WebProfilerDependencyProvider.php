@@ -28,6 +28,7 @@ class WebProfilerDependencyProvider extends SprykerWebProfilerDependencyProvider
     /**
      * @return array<\Spryker\Shared\WebProfilerExtension\Dependency\Plugin\WebProfilerDataCollectorPluginInterface>
      */
+    #[\Override]
     public function getDataCollectorPlugins(): array
     {
         $plugins = [

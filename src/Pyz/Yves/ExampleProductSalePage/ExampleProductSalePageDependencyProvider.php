@@ -28,6 +28,7 @@ class ExampleProductSalePageDependencyProvider extends AbstractBundleDependencyP
 
     public const SERVICE_UTIL_NUMBER = 'SERVICE_UTIL_NUMBER';
 
+    #[\Override]
     public function provideDependencies(Container $container): Container
     {
         $container = parent::provideDependencies($container);

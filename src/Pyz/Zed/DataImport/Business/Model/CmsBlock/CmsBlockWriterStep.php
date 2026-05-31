@@ -53,6 +53,7 @@ class CmsBlockWriterStep extends PublishAwareStep implements DataImportStepInter
 
     public const KEY_PLACEHOLDER_IMAGE_URL = 'placeholder.imageUrl';
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $templateEntity = $this->findOrCreateCmsBlockTemplate($dataSet);

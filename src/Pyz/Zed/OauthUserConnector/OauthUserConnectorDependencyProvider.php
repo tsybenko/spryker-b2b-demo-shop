@@ -17,6 +17,7 @@ class OauthUserConnectorDependencyProvider extends SprykerOauthUserConnectorDepe
     /**
      * @return list<\Spryker\Zed\OauthUserConnectorExtension\Dependency\Plugin\UserTypeOauthScopeAuthorizationCheckerPluginInterface>
      */
+    #[\Override]
     protected function getUserTypeOauthScopeAuthorizationCheckerPlugins(): array
     {
         return [

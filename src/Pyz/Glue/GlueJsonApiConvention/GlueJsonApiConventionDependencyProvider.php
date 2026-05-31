@@ -19,6 +19,7 @@ class GlueJsonApiConventionDependencyProvider extends SprykerGlueJsonApiConventi
     /**
      * @return array<\Spryker\Glue\GlueJsonApiConventionExtension\Dependency\Plugin\RelationshipProviderPluginInterface>
      */
+    #[\Override]
     public function getRelationshipProviderPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class GlueJsonApiConventionDependencyProvider extends SprykerGlueJsonApiConventi
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RequestValidatorPluginInterface>
      */
+    #[\Override]
     protected function getRequestValidatorPlugins(): array
     {
         return [

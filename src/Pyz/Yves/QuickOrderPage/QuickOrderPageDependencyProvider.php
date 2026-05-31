@@ -22,6 +22,7 @@ class QuickOrderPageDependencyProvider extends SprykerQuickOrderPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\QuickOrderPageExtension\Dependency\Plugin\QuickOrderItemExpanderPluginInterface>
      */
+    #[\Override]
     protected function getQuickOrderItemTransferExpanderPlugins(): array
     {
         return [
@@ -32,6 +33,7 @@ class QuickOrderPageDependencyProvider extends SprykerQuickOrderPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\QuickOrderPageExtension\Dependency\Plugin\QuickOrderFormHandlerStrategyPluginInterface>
      */
+    #[\Override]
     protected function getQuickOrderFormHandlerStrategyPlugins(): array
     {
         return [
@@ -42,6 +44,7 @@ class QuickOrderPageDependencyProvider extends SprykerQuickOrderPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\QuickOrderPageExtension\Dependency\Plugin\QuickOrderFormColumnPluginInterface>
      */
+    #[\Override]
     protected function getQuickOrderFormColumnPlugins(): array
     {
         return [
@@ -52,6 +55,7 @@ class QuickOrderPageDependencyProvider extends SprykerQuickOrderPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\QuickOrderPageExtension\Dependency\Plugin\QuickOrderUploadedFileParserStrategyPluginInterface>
      */
+    #[\Override]
     protected function getQuickOrderUploadedFileParserPlugins(): array
     {
         return [
@@ -62,6 +66,7 @@ class QuickOrderPageDependencyProvider extends SprykerQuickOrderPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\QuickOrderPageExtension\Dependency\Plugin\QuickOrderFileTemplateStrategyPluginInterface>
      */
+    #[\Override]
     protected function getQuickOrderFileTemplatePlugins(): array
     {
         return [
@@ -72,6 +77,7 @@ class QuickOrderPageDependencyProvider extends SprykerQuickOrderPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\QuickOrderPageExtension\Dependency\Plugin\QuickOrderUploadedFileValidatorStrategyPluginInterface>
      */
+    #[\Override]
     protected function getQuickOrderUploadedFileValidatorPlugins(): array
     {
         return [

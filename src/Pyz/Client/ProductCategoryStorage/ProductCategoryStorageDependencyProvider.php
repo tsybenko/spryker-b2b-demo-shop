@@ -17,6 +17,7 @@ class ProductCategoryStorageDependencyProvider extends SprykerProductCategorySto
     /**
      * @return list<\Spryker\Client\ProductCategoryStorageExtension\Dependency\Plugin\ProductAbstractCategoryStorageCollectionExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractCategoryStorageCollectionExpanderPlugins(): array
     {
         return [

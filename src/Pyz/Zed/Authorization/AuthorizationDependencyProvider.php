@@ -19,6 +19,7 @@ class AuthorizationDependencyProvider extends SprykerAuthorizationDependencyProv
     /**
      * @return array<\Spryker\Shared\AuthorizationExtension\Dependency\Plugin\AuthorizationStrategyPluginInterface>
      */
+    #[\Override]
     protected function getAuthorizationStrategyPlugins(): array
     {
         return [

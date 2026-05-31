@@ -25,6 +25,7 @@ class StockDependencyProvider extends SprykerStockDependencyProvider
      *
      * @return array<\Spryker\Zed\StockExtension\Dependency\Plugin\StockUpdateHandlerPluginInterface>
      */
+    #[\Override]
     protected function getStockUpdateHandlerPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -37,6 +38,7 @@ class StockDependencyProvider extends SprykerStockDependencyProvider
     /**
      * @return array<\Spryker\Zed\StockExtension\Dependency\Plugin\StockCollectionExpanderPluginInterface>
      */
+    #[\Override]
     protected function getStockCollectionExpanderPlugins(): array
     {
         return [
@@ -47,6 +49,7 @@ class StockDependencyProvider extends SprykerStockDependencyProvider
     /**
      * @return array<\Spryker\Zed\StockExtension\Dependency\Plugin\StockPostCreatePluginInterface>
      */
+    #[\Override]
     protected function getStockPostCreatePlugins(): array
     {
         return [
@@ -57,6 +60,7 @@ class StockDependencyProvider extends SprykerStockDependencyProvider
     /**
      * @return array<\Spryker\Zed\StockExtension\Dependency\Plugin\StockPostUpdatePluginInterface>
      */
+    #[\Override]
     protected function getStockPostUpdatePlugins(): array
     {
         return [

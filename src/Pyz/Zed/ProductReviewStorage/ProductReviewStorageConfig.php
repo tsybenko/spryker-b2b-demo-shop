@@ -15,11 +15,13 @@ use Spryker\Zed\ProductReviewStorage\ProductReviewStorageConfig as SprykerProduc
 
 class ProductReviewStorageConfig extends SprykerProductReviewStorageConfig
 {
+    #[\Override]
     public function getProductAbstractReviewSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

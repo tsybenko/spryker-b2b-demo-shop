@@ -19,6 +19,7 @@ class CustomerAccessConfig extends SprykerCustomerAccessConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getContentTypes(): array
     {
         return [
@@ -35,6 +36,7 @@ class CustomerAccessConfig extends SprykerCustomerAccessConfig
      *
      * @return array<bool>
      */
+    #[\Override]
     public function getContentAccessByType(): array
     {
         return [

@@ -20,6 +20,7 @@ class CompanyBusinessUnitDependencyProvider extends SprykerCompanyBusinessUnitDe
     /**
      * @return array<\Spryker\Zed\CompanyBusinessUnitExtension\Dependency\Plugin\CompanyBusinessUnitPostSavePluginInterface>
      */
+    #[\Override]
     protected function getCompanyBusinessUnitPostSavePlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class CompanyBusinessUnitDependencyProvider extends SprykerCompanyBusinessUnitDe
     /**
      * @return array<\Spryker\Zed\CompanyBusinessUnitExtension\Dependency\Plugin\CompanyBusinessUnitExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyBusinessUnitExpanderPlugins(): array
     {
         return [
@@ -40,6 +42,7 @@ class CompanyBusinessUnitDependencyProvider extends SprykerCompanyBusinessUnitDe
     /**
      * @return array<\Spryker\Zed\CompanyBusinessUnitExtension\Dependency\Plugin\CompanyBusinessUnitPreDeletePluginInterface>
      */
+    #[\Override]
     protected function getCompanyBusinessUnitPreDeletePlugins(): array
     {
         return [

@@ -17,6 +17,7 @@ class SalesProductConfigurationGuiDependencyProvider extends SprykerSalesProduct
     /**
      * @return array<\Spryker\Zed\SalesProductConfigurationGuiExtension\Dependency\Plugin\ProductConfigurationRenderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getProductConfigurationRenderStrategyPlugins(): array
     {
         return [

@@ -20,6 +20,7 @@ class CommentDependencyProvider extends SprykerCommentDependencyProvider
     /**
      * @return array<\Spryker\Zed\CommentExtension\Dependency\Plugin\CommentValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCommentValidatorPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class CommentDependencyProvider extends SprykerCommentDependencyProvider
     /**
      * @return list<\Spryker\Zed\CommentExtension\Dependency\Plugin\CommentAuthorValidatorStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCommentAuthorValidatorStrategyPlugins(): array
     {
         return [
@@ -41,6 +43,7 @@ class CommentDependencyProvider extends SprykerCommentDependencyProvider
     /**
      * @return list<\Spryker\Zed\CommentExtension\Dependency\Plugin\CommentExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCommentExpanderPlugins(): array
     {
         return [

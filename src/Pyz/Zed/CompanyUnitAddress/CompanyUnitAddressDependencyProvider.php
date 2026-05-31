@@ -17,6 +17,7 @@ class CompanyUnitAddressDependencyProvider extends SprykerCompanyUnitAddressDepe
     /**
      * @return array<\Spryker\Zed\CompanyUnitAddressExtension\Dependency\Plugin\CompanyUnitAddressPostSavePluginInterface>
      */
+    #[\Override]
     protected function getCompanyUnitAddressPostSavePlugins(): array
     {
         return [

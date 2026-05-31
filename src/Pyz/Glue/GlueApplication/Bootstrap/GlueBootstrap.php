@@ -18,6 +18,7 @@ class GlueBootstrap extends SprykerGlueBootstrap
     /**
      * @param array<string> $glueApplicationBootstrapPluginClassNames
      */
+    #[\Override]
     public function boot(array $glueApplicationBootstrapPluginClassNames = []): ApplicationInterface // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return parent::boot([FallbackStorefrontApiGlueApplicationBootstrapPlugin::class]);

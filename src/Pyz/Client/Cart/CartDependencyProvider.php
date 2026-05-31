@@ -24,6 +24,7 @@ use Spryker\Client\ProductPackagingUnit\Plugin\CartExtension\ProductPackagingUni
 
 class CartDependencyProvider extends SprykerCartDependencyProvider
 {
+    #[\Override]
     protected function getItemCountPlugin(): ItemCountPluginInterface
     {
         return new ProductBundleItemCountQuantityPlugin();
@@ -32,6 +33,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
     /**
      * @return array<\Spryker\Client\CartExtension\Dependency\Plugin\QuoteStorageStrategyPluginInterface>
      */
+    #[\Override]
     protected function getQuoteStorageStrategyPlugins(): array
     {
         $quoteStorageStrategyPlugins = parent::getQuoteStorageStrategyPlugins();
@@ -40,6 +42,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
         return $quoteStorageStrategyPlugins;
     }
 
+    #[\Override]
     protected function getQuoteItemFinderPlugin(): QuoteItemFinderPluginInterface
     {
         return new BundleProductQuoteItemFinderPlugin();
@@ -48,6 +51,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
     /**
      * @return array<\Spryker\Client\CartExtension\Dependency\Plugin\CartChangeRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getAddItemsRequestExpanderPlugins(): array
     {
         return [
@@ -62,6 +66,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
     /**
      * @return array<\Spryker\Client\CartExtension\Dependency\Plugin\CartChangeRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getRemoveItemsRequestExpanderPlugins(): array
     {
         return [

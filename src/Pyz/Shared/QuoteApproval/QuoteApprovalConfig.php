@@ -17,6 +17,7 @@ class QuoteApprovalConfig extends SprykerQuoteApprovalConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getRequiredQuoteFieldsForApprovalProcess(): array
     {
         return [
@@ -28,6 +29,7 @@ class QuoteApprovalConfig extends SprykerQuoteApprovalConfig
     /**
      * @deprecated Will be removed without replacement. BC-reason only.
      */
+    #[\Override]
     public function isShipmentPriceIncludedInQuoteApprovalPermissionCheck(): bool
     {
         return true;

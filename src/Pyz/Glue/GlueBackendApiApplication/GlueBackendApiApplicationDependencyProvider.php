@@ -43,6 +43,7 @@ class GlueBackendApiApplicationDependencyProvider extends SprykerGlueBackendApiA
     /**
      * @return array<\Spryker\Shared\ApplicationExtension\Dependency\Plugin\ApplicationPluginInterface>
      */
+    #[\Override]
     protected function getApplicationPlugins(): array
     {
         return [
@@ -60,6 +61,7 @@ class GlueBackendApiApplicationDependencyProvider extends SprykerGlueBackendApiA
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RequestBuilderPluginInterface>
      */
+    #[\Override]
     protected function getRequestBuilderPlugins(): array
     {
         return [
@@ -72,6 +74,7 @@ class GlueBackendApiApplicationDependencyProvider extends SprykerGlueBackendApiA
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RequestValidatorPluginInterface>
      */
+    #[\Override]
     protected function getRequestValidatorPlugins(): array
     {
         return [
@@ -83,6 +86,7 @@ class GlueBackendApiApplicationDependencyProvider extends SprykerGlueBackendApiA
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RequestAfterRoutingValidatorPluginInterface>
      */
+    #[\Override]
     protected function getRequestAfterRoutingValidatorPlugins(): array
     {
         return [
@@ -96,6 +100,7 @@ class GlueBackendApiApplicationDependencyProvider extends SprykerGlueBackendApiA
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ResponseFormatterPluginInterface>
      */
+    #[\Override]
     protected function getResponseFormatterPlugins(): array
     {
         return [
@@ -107,6 +112,7 @@ class GlueBackendApiApplicationDependencyProvider extends SprykerGlueBackendApiA
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ResourceInterface>
      */
+    #[\Override]
     protected function getResourcePlugins(): array
     {
         $plugins = [
@@ -128,6 +134,7 @@ class GlueBackendApiApplicationDependencyProvider extends SprykerGlueBackendApiA
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RouteProviderPluginInterface>
      */
+    #[\Override]
     protected function getRouteProviderPlugins(): array
     {
         return [

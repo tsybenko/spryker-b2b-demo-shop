@@ -17,6 +17,7 @@ class CartCodesRestApiDependencyProvider extends SprykerCartCodesRestApiDependen
     /**
      * @return array<\Spryker\Glue\CartCodesRestApiExtension\Dependency\Plugin\DiscountMapperPluginInterface>
      */
+    #[\Override]
     protected function getDiscountMapperPlugins(): array
     {
         return [

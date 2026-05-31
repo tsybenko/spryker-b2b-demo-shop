@@ -23,6 +23,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Client\ShoppingListExtension\Dependency\Plugin\ShoppingListItemMapperPluginInterface>
      */
+    #[\Override]
     protected function getAddItemShoppingListItemMapperPlugins(): array
     {
         return [
@@ -34,6 +35,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Client\ShoppingListExtension\Dependency\Plugin\ShoppingListItemToItemMapperPluginInterface>
      */
+    #[\Override]
     protected function getShoppingListItemToItemMapperPlugins(): array
     {
         return [
@@ -46,6 +48,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Client\ShoppingListExtension\Dependency\Plugin\QuoteItemToItemMapperPluginInterface>
      */
+    #[\Override]
     protected function getQuoteItemToItemMapperPlugins(): array
     {
         return [
@@ -56,6 +59,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Client\ShoppingListExtension\Dependency\Plugin\ShoppingListExpanderPluginInterface>
      */
+    #[\Override]
     protected function getShoppingListExpanderPlugins(): array
     {
         return [

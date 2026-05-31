@@ -15,11 +15,13 @@ use Spryker\Zed\NavigationStorage\NavigationStorageConfig as SprykerNavigationSt
 
 class NavigationStorageConfig extends SprykerNavigationStorageConfig
 {
+    #[\Override]
     public function getNavigationSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

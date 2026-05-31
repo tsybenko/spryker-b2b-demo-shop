@@ -185,6 +185,7 @@ class CalculationDependencyProvider extends SprykerCalculationDependencyProvider
      *
      * @return array<\Spryker\Zed\CalculationExtension\Dependency\Plugin\CalculationPluginInterface>
      */
+    #[\Override]
     protected function getQuoteCalculatorPluginStack(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         /** @var array<\Spryker\Zed\Calculation\Dependency\Plugin\CalculationPluginInterface> $pluginStack */
@@ -241,6 +242,7 @@ class CalculationDependencyProvider extends SprykerCalculationDependencyProvider
      *
      * @return array<\Spryker\Zed\CalculationExtension\Dependency\Plugin\CalculationPluginInterface>
      */
+    #[\Override]
     protected function getOrderCalculatorPluginStack(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -276,6 +278,7 @@ class CalculationDependencyProvider extends SprykerCalculationDependencyProvider
     /**
      * @return array<\Spryker\Zed\CalculationExtension\Dependency\Plugin\QuotePostRecalculatePluginStrategyInterface>
      */
+    #[\Override]
     protected function getQuotePostRecalculatePlugins(): array
     {
         return [

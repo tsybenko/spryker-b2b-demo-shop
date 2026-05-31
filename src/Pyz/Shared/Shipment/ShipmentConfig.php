@@ -13,6 +13,7 @@ use Spryker\Shared\Shipment\ShipmentConfig as SprykerShipmentConfig;
 
 class ShipmentConfig extends SprykerShipmentConfig
 {
+    #[\Override]
     public function isMultiShipmentSelectionEnabled(): bool
     {
         return true;

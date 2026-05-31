@@ -13,6 +13,7 @@ use Spryker\Zed\FileManager\FileManagerConfig as SprykerFileManagerConfig;
 
 class FileManagerConfig extends SprykerFileManagerConfig
 {
+    #[\Override]
     public function isUuidEnabled(): bool
     {
         return true;

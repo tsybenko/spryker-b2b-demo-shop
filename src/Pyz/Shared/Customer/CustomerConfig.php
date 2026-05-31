@@ -16,6 +16,7 @@ class CustomerConfig extends SprykerCustomerConfig
     /**
      * @api
      */
+    #[\Override]
     public function isDoubleOptInEnabled(): bool
     {
         return true;

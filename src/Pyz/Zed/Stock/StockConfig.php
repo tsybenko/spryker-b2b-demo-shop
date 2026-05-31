@@ -33,11 +33,13 @@ class StockConfig extends SprykerStockConfig
         ];
     }
 
+    #[\Override]
     public function isConditionalStockUpdateApplied(): bool
     {
         return true;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

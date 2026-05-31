@@ -21,11 +21,13 @@ class CombinedProductLocalizedAttributesExtractorStep extends ProductLocalizedAt
         parent::__construct($defaultAttributes);
     }
 
+    #[\Override]
     protected function getAttributeKeyPrefix(): string
     {
         return 'product.attribute_key_';
     }
 
+    #[\Override]
     protected function getAttributeValuePrefix(): string
     {
         return 'product.value_';

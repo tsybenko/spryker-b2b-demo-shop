@@ -17,6 +17,7 @@ class ApplicationDependencyProvider extends SprykerApplicationDependencyProvider
     /**
      * @return array<\Spryker\Yves\ApplicationExtension\Dependency\Plugin\SecurityHeaderExpanderPluginInterface>
      */
+    #[\Override]
     protected function getSecurityHeaderExpanderPlugins(): array
     {
         return [

@@ -17,6 +17,7 @@ class ResourceShareDependencyProvider extends SprykerResourceShareDependencyProv
     /**
      * @return array<\Spryker\Zed\ResourceShareExtension\Dependency\Plugin\ResourceShareZedActivatorStrategyPluginInterface>
      */
+    #[\Override]
     protected function getResourceShareActivatorStrategyPlugins(): array
     {
         return [

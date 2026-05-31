@@ -18,6 +18,7 @@ class DocumentationGeneratorRestApiDependencyProvider extends SprykerDocumentati
     /**
      * @return array<\Spryker\Glue\DocumentationGeneratorRestApiExtension\Dependency\Plugin\ResourceRoutePluginsProviderPluginInterface>
      */
+    #[\Override]
     protected function getResourceRoutePluginProviderPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class DocumentationGeneratorRestApiDependencyProvider extends SprykerDocumentati
     /**
      * @return array<\Spryker\Glue\DocumentationGeneratorRestApiExtension\Dependency\Plugin\ResourceRelationshipCollectionProviderPluginInterface>
      */
+    #[\Override]
     protected function getResourceRelationshipCollectionProviderPlugins(): array
     {
         return [

@@ -36,6 +36,7 @@ class CustomerPageConfig extends SprykerCustomerPageConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isDoubleOptInEnabled(): bool
     {
         return true;
@@ -50,11 +51,13 @@ class CustomerPageConfig extends SprykerCustomerPageConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isLocaleInLoginCheckPath(): bool
     {
         return true;
     }
 
+    #[\Override]
     public function isRememberMeEnabled(): bool
     {
         return false;
@@ -66,6 +69,7 @@ class CustomerPageConfig extends SprykerCustomerPageConfig
      *
      * @api
      */
+    #[\Override]
     public function getCustomerPasswordPattern(): string
     {
         return static::PASSWORD_VALIDATION_PATTERN;
@@ -77,6 +81,7 @@ class CustomerPageConfig extends SprykerCustomerPageConfig
      *
      * @api
      */
+    #[\Override]
     public function getPasswordValidationMessage(): string
     {
         return static::PASSWORD_VALIDATION_MESSAGE;

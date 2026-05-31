@@ -16,6 +16,7 @@ class MessageBrokerConfig extends SprykerMessageBrokerConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getDefaultWorkerChannels(): array
     {
         return [
@@ -38,6 +39,7 @@ class MessageBrokerConfig extends SprykerMessageBrokerConfig
      *
      * @return list<string>
      */
+    #[\Override]
     public function getSystemWorkerChannels(): array
     {
         return [

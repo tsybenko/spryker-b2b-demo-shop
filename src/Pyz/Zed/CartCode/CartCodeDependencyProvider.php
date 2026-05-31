@@ -18,6 +18,7 @@ class CartCodeDependencyProvider extends SprykerCartCodeDependencyProvider
     /**
      * @return array<\Spryker\Zed\CartCodeExtension\Dependency\Plugin\CartCodePluginInterface>
      */
+    #[\Override]
     protected function getCartCodePlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class CartCodeDependencyProvider extends SprykerCartCodeDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartCodeExtension\Dependency\Plugin\CartCodePostAddPluginInterface>
      */
+    #[\Override]
     protected function getCartCodePostAddPlugins(): array
     {
         return [

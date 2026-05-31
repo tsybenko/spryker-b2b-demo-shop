@@ -26,6 +26,7 @@ class CustomerConfig extends SprykerCustomerConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getCustomerPasswordAllowList(): array
     {
         return [
@@ -38,6 +39,7 @@ class CustomerConfig extends SprykerCustomerConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getCustomerPasswordDenyList(): array
     {
         return [
@@ -50,6 +52,7 @@ class CustomerConfig extends SprykerCustomerConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isRestorePasswordValidationEnabled(): bool
     {
         return true;
@@ -60,6 +63,7 @@ class CustomerConfig extends SprykerCustomerConfig
      *
      * @return string
      */
+    #[\Override]
     public function getCustomerPasswordCharacterSet(): string
     {
         return "/^(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[*.!@#$%^&(){}:;\[\]<>,.?\/~_+\-=|])[a-zA-Z0-9*.!@#$%^& (){}:;\[\]<>,.?\/~_+\-=|]*$/";
@@ -70,6 +74,7 @@ class CustomerConfig extends SprykerCustomerConfig
      *
      * @return int|null
      */
+    #[\Override]
     public function getCustomerPasswordSequenceLimit(): ?int
     {
         return 3;
@@ -80,6 +85,7 @@ class CustomerConfig extends SprykerCustomerConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getCustomerDetailExternalBlocksUrls()
     {
         return [
@@ -93,6 +99,7 @@ class CustomerConfig extends SprykerCustomerConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isDoubleOptInEnabled(): bool
     {
         return true;
@@ -103,6 +110,7 @@ class CustomerConfig extends SprykerCustomerConfig
      *
      * @return string|null
      */
+    #[\Override]
     public function getCustomerSequenceNumberPrefix(): ?string
     {
         return 'customer';

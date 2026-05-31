@@ -19,6 +19,7 @@ class SearchElasticsearchConfig extends SprykerSearchElasticsearchConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getJsonSchemaDefinitionDirectories(): array
     {
         $directories = parent::getJsonSchemaDefinitionDirectories();

@@ -18,6 +18,7 @@ class MessengerDependencyProvider extends SprykerMessengerDependencyProvider
     /**
      * @return array<\Spryker\Zed\MessengerExtension\Dependency\Plugin\TranslationPluginInterface>
      */
+    #[\Override]
     protected function getTranslationPlugins(): array
     {
         return [

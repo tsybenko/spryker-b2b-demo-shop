@@ -13,6 +13,7 @@ use Spryker\Zed\SynchronizationBehavior\SynchronizationBehaviorConfig as Spryker
 
 class SynchronizationBehaviorConfig extends SprykerSynchronizationBehaviorConfig
 {
+    #[\Override]
     public function isDirectSynchronizationEnabled(): bool
     {
         return false;

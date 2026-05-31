@@ -20,6 +20,7 @@ class GlueApplicationConfig extends SprykerGlueApplicationConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getCorsAllowedHeaders(): array
     {
         return array_merge(
@@ -31,11 +32,13 @@ class GlueApplicationConfig extends SprykerGlueApplicationConfig
         );
     }
 
+    #[\Override]
     public function isEagerRelationshipsLoadingEnabled(): bool
     {
         return false;
     }
 
+    #[\Override]
     public function isConfigurableResponseEnabled(): bool
     {
         return true;
@@ -44,6 +47,7 @@ class GlueApplicationConfig extends SprykerGlueApplicationConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getRoutePatternsAllowedForCacheWarmUp(): array
     {
         return [
@@ -51,6 +55,7 @@ class GlueApplicationConfig extends SprykerGlueApplicationConfig
         ];
     }
 
+    #[\Override]
     public function isTerminationEnabled(): bool
     {
         return true;

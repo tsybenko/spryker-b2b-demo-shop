@@ -17,6 +17,7 @@ class CartReorderRestApiDependencyProvider extends SprykerCartReorderRestApiDepe
     /**
      * @return list<\Spryker\Glue\CartReorderRestApiExtension\Dependency\Plugin\RestCartReorderAttributesMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestCartReorderAttributesMapperPlugins(): array
     {
         return [

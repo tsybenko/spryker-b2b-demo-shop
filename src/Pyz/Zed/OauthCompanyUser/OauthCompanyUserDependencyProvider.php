@@ -17,6 +17,7 @@ class OauthCompanyUserDependencyProvider extends SprykerOauthCompanyUserDependen
     /**
      * @return array<\Spryker\Zed\OauthCompanyUserExtension\Dependency\Plugin\OauthCompanyUserIdentifierExpanderPluginInterface>
      */
+    #[\Override]
     protected function getOauthCompanyUserIdentifierExpanderPlugins(): array
     {
         return [

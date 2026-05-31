@@ -18,6 +18,7 @@ class TabsWidgetDependencyProvider extends SprykerTabsWidgetDependencyProvider
     /**
      * @return array<\SprykerShop\Yves\TabsWidgetExtension\Plugin\FullTextSearchTabPluginInterface>
      */
+    #[\Override]
     protected function createFullTextSearchPlugins(): array
     {
         return [

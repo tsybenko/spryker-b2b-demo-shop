@@ -29,6 +29,7 @@ class CmsContentWidgetDependencyProvider extends SprykerCmsContentWidgetDependen
      *
      * @return array<\Spryker\Zed\CmsContentWidget\Dependency\Plugin\CmsContentWidgetParameterMapperPluginInterface>
      */
+    #[\Override]
     protected function getCmsContentWidgetParameterMapperPlugins(Container $container) // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [

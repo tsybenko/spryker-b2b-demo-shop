@@ -57,6 +57,7 @@ class CombinedProductAbstractHydratorStep extends ProductAbstractHydratorStep
         self::ASSIGNABLE_PRODUCT_TYPE_BOTH,
     ];
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $this->assertAssignableProductTypeColumn($dataSet);

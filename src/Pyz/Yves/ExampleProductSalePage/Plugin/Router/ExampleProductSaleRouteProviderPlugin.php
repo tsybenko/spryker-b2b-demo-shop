@@ -16,6 +16,7 @@ class ExampleProductSaleRouteProviderPlugin extends AbstractRouteProviderPlugin
 {
     public const ROUTE_NAME_SALE = 'sale';
 
+    #[\Override]
     public function addRoutes(RouteCollection $routeCollection): RouteCollection
     {
         $route = $this->buildRoute('/outlet{categoryPath}', 'ExampleProductSalePage', 'Sale', 'indexAction');

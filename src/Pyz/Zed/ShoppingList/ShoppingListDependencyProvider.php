@@ -31,6 +31,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Zed\ShoppingListExtension\Dependency\Plugin\AddItemPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getAddItemPreCheckPlugins(): array
     {
         return [
@@ -43,6 +44,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Zed\ShoppingListExtension\Dependency\Plugin\QuoteItemsPreConvertPluginInterface>
      */
+    #[\Override]
     protected function getQuoteItemExpanderPlugins(): array
     {
         return [
@@ -53,6 +55,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Zed\ShoppingListExtension\Dependency\Plugin\ShoppingListItemBulkPostSavePluginInterface>
      */
+    #[\Override]
     protected function getShoppingListItemBulkPostSavePlugins(): array
     {
         return [
@@ -65,6 +68,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Zed\ShoppingListExtension\Dependency\Plugin\ShoppingListItemBeforeDeletePluginInterface>
      */
+    #[\Override]
     protected function getBeforeDeleteShoppingListItemPlugins(): array
     {
         return [
@@ -76,6 +80,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Zed\ShoppingListExtension\Dependency\Plugin\ShoppingListItemCollectionExpanderPluginInterface>
      */
+    #[\Override]
     protected function getItemCollectionExpanderPlugins(): array
     {
         return [
@@ -88,6 +93,7 @@ class ShoppingListDependencyProvider extends SprykerShoppingListDependencyProvid
     /**
      * @return array<\Spryker\Zed\ShoppingListExtension\Dependency\Plugin\ItemToShoppingListItemMapperPluginInterface>
      */
+    #[\Override]
     protected function getItemToShoppingListItemMapperPlugins(): array
     {
         return [

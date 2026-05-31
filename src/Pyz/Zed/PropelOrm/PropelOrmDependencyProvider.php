@@ -20,6 +20,7 @@ class PropelOrmDependencyProvider extends SprykerPropelOrmDependencyProvider
     /**
      * @return array<\Spryker\Zed\PropelOrmExtension\Dependency\Plugin\FindExtensionPluginInterface>
      */
+    #[\Override]
     protected function getFindExtensionPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class PropelOrmDependencyProvider extends SprykerPropelOrmDependencyProvider
     /**
      * @return array<\Spryker\Zed\PropelOrmExtension\Dependency\Plugin\PostSaveExtensionPluginInterface>
      */
+    #[\Override]
     protected function getPostSaveExtensionPlugins(): array
     {
         return [
@@ -40,6 +42,7 @@ class PropelOrmDependencyProvider extends SprykerPropelOrmDependencyProvider
     /**
      * @return array<\Spryker\Zed\PropelOrmExtension\Dependency\Plugin\PostUpdateExtensionPluginInterface>
      */
+    #[\Override]
     protected function getPostUpdateExtensionPlugins(): array
     {
         return [
@@ -50,6 +53,7 @@ class PropelOrmDependencyProvider extends SprykerPropelOrmDependencyProvider
     /**
      * @return array<\Spryker\Zed\PropelOrmExtension\Dependency\Plugin\PostDeleteExtensionPluginInterface>
      */
+    #[\Override]
     protected function getPostDeleteExtensionPlugins(): array
     {
         return [

@@ -14,6 +14,7 @@ use Spryker\Zed\GlossaryStorage\GlossaryStorageConfig as SprykerGlossaryStorageC
 
 class GlossaryStorageConfig extends SprykerGlossaryStorageConfig
 {
+    #[\Override]
     public function getGlossarySynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;

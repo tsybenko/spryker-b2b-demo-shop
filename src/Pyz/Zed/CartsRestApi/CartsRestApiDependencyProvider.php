@@ -24,6 +24,7 @@ use Spryker\Zed\SharedCartsRestApi\Communication\Plugin\CartsRestApi\QuotePermis
 
 class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvider
 {
+    #[\Override]
     protected function getQuoteCreatorPlugin(): QuoteCreatorPluginInterface
     {
         return new QuoteCreatorPlugin();
@@ -32,6 +33,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\QuoteCollectionExpanderPluginInterface>
      */
+    #[\Override]
     protected function getQuoteCollectionExpanderPlugins(): array
     {
         return [
@@ -42,6 +44,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\QuoteExpanderPluginInterface>
      */
+    #[\Override]
     protected function getQuoteExpanderPlugins(): array
     {
         return [
@@ -54,6 +57,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\CartItemMapperPluginInterface>
      */
+    #[\Override]
     protected function getCartItemMapperPlugins(): array
     {
         return [
@@ -67,6 +71,7 @@ class CartsRestApiDependencyProvider extends SprykerCartsRestApiDependencyProvid
     /**
      * @return array<\Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\QuoteItemReadValidatorPluginInterface>
      */
+    #[\Override]
     protected function getQuoteItemReadValidatorPlugins(): array
     {
         return [

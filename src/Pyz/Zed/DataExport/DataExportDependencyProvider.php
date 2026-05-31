@@ -19,6 +19,7 @@ class DataExportDependencyProvider extends SprykerDataExportDependencyProvider
     /**
      * @return array<\Spryker\Zed\DataExportExtension\Dependency\Plugin\DataEntityExporterPluginInterface>
      */
+    #[\Override]
     protected function getDataEntityExporterPlugins(): array
     {
         return [

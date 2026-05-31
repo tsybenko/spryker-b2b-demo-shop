@@ -17,6 +17,7 @@ class KernelAppDependencyProvider extends SprykerKernelAppDependencyProvider
     /**
      * @return array<\Spryker\Shared\KernelAppExtension\RequestExpanderPluginInterface>
      */
+    #[\Override]
     public function getRequestExpanderPlugins(): array
     {
         return [

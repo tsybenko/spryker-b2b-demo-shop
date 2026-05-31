@@ -17,6 +17,7 @@ class SalesQuantityDependencyProvider extends SprykerSalesQuantityDependencyProv
     /**
      * @return array<\Spryker\Zed\SalesQuantityExtension\Dependency\Plugin\NonSplittableItemFilterPluginInterface>
      */
+    #[\Override]
     protected function getNonSplittableItemFilterPlugins(): array
     {
         return [

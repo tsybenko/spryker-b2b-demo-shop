@@ -54,6 +54,7 @@ class EventBehaviorDependencyProvider extends SprykerEventBehaviorDependencyProv
     /**
      * @return array<\Spryker\Zed\EventBehavior\Dependency\Plugin\EventResourcePluginInterface>
      */
+    #[\Override]
     protected function getEventTriggerResourcePlugins(): array
     {
         return [

@@ -23,6 +23,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return array<\Spryker\Glue\CheckoutRestApiExtension\Dependency\Plugin\CheckoutRequestAttributesValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutRequestAttributesValidatorPlugins(): array
     {
         return [
@@ -34,6 +35,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return array<\Spryker\Glue\CheckoutRestApiExtension\Dependency\Plugin\CheckoutRequestValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutRequestValidatorPlugins(): array
     {
         return [
@@ -45,6 +47,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return array<\Spryker\Glue\CheckoutRestApiExtension\Dependency\Plugin\CheckoutDataResponseMapperPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutDataResponseMapperPlugins(): array
     {
         return [
@@ -56,6 +59,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return array<\Spryker\Glue\CheckoutRestApiExtension\Dependency\Plugin\CheckoutRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutRequestExpanderPlugins(): array
     {
         return [

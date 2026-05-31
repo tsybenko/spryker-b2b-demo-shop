@@ -19,6 +19,7 @@ class FlysystemDependencyProvider extends SprykerFlysystemDependencyProvider
     /**
      * @return array<\Spryker\Service\Flysystem\Dependency\Plugin\FlysystemFilesystemBuilderPluginInterface>
      */
+    #[\Override]
     protected function getFilesystemBuilderPluginCollection(): array
     {
         return [

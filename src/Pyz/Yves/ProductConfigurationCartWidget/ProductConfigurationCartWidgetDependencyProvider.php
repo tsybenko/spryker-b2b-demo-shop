@@ -17,6 +17,7 @@ class ProductConfigurationCartWidgetDependencyProvider extends SprykerProductCon
     /**
      * @return array<\SprykerShop\Yves\ProductConfigurationCartWidgetExtension\Dependency\Plugin\CartProductConfigurationRenderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCartProductConfigurationRenderStrategyPlugins(): array
     {
         return [

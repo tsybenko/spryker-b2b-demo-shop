@@ -28,6 +28,7 @@ class TestStateMachineHandlerPlugin extends AbstractPlugin implements StateMachi
      *
      * @return array<\Spryker\Zed\StateMachine\Dependency\Plugin\CommandPluginInterface>
      */
+    #[\Override]
     public function getCommandPlugins(): array
     {
         return [
@@ -40,6 +41,7 @@ class TestStateMachineHandlerPlugin extends AbstractPlugin implements StateMachi
      *
      * @return array<\Spryker\Zed\StateMachine\Dependency\Plugin\ConditionPluginInterface>
      */
+    #[\Override]
     public function getConditionPlugins(): array
     {
         return [
@@ -50,6 +52,7 @@ class TestStateMachineHandlerPlugin extends AbstractPlugin implements StateMachi
     /**
      * Name of state machine used by this handler.
      */
+    #[\Override]
     public function getStateMachineName(): string
     {
         return 'Test';
@@ -60,6 +63,7 @@ class TestStateMachineHandlerPlugin extends AbstractPlugin implements StateMachi
      *
      * @return array<string>
      */
+    #[\Override]
     public function getActiveProcesses(): array
     {
         return [
@@ -74,6 +78,7 @@ class TestStateMachineHandlerPlugin extends AbstractPlugin implements StateMachi
      *
      * @throws \InvalidArgumentException
      */
+    #[\Override]
     public function getInitialStateForProcess($processName): string // phpcs:ignore
     {
         switch ($processName) {
@@ -95,6 +100,7 @@ class TestStateMachineHandlerPlugin extends AbstractPlugin implements StateMachi
      *
      * @param \Generated\Shared\Transfer\StateMachineItemTransfer $stateMachineItemTransfer
      */
+    #[\Override]
     public function itemStateUpdated(StateMachineItemTransfer $stateMachineItemTransfer): bool
     {
          return $this->getFacade()->updateItemState($stateMachineItemTransfer);
@@ -107,6 +113,7 @@ class TestStateMachineHandlerPlugin extends AbstractPlugin implements StateMachi
      *
      * @return array<\Generated\Shared\Transfer\StateMachineItemTransfer>
      */
+    #[\Override]
     public function getStateMachineItemsByStateIds(array $stateIds = []): array
     {
          return $this->getFacade()->getExampleStateMachineItemsByStateIds($stateIds);

@@ -15,11 +15,13 @@ use Spryker\Zed\TaxStorage\TaxStorageConfig as SprykerTaxStorageConfig;
 
 class TaxStorageConfig extends SprykerTaxStorageConfig
 {
+    #[\Override]
     public function getTaxSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

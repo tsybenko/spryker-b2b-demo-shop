@@ -16,6 +16,7 @@ class CategoryConfig extends CategoryCategoryConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getTemplateList(): array
     {
         $templateList = [

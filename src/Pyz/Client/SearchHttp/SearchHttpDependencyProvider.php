@@ -22,6 +22,7 @@ class SearchHttpDependencyProvider extends SprykerSearchHttpDependencyProvider
     /**
      * @return array<\Spryker\Client\Catalog\Dependency\Plugin\FacetConfigTransferBuilderPluginInterface>
      */
+    #[\Override]
     protected function getFacetConfigTransferBuilders(): array
     {
         return [
@@ -35,6 +36,7 @@ class SearchHttpDependencyProvider extends SprykerSearchHttpDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchConfigBuilderPluginInterface>
      */
+    #[\Override]
     protected function getSearchConfigBuilderPlugins(): array
     {
         return [
@@ -45,6 +47,7 @@ class SearchHttpDependencyProvider extends SprykerSearchHttpDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchConfigExpanderPluginInterface>
      */
+    #[\Override]
     protected function getSearchConfigExpanderPlugins(): array
     {
         return [

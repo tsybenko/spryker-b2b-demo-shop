@@ -20,6 +20,7 @@ class CompanyDependencyProvider extends SprykerCompanyDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyExtension\Dependency\Plugin\CompanyPostCreatePluginInterface>
      */
+    #[\Override]
     protected function getCompanyPostCreatePlugins(): array
     {
         return [
@@ -32,6 +33,7 @@ class CompanyDependencyProvider extends SprykerCompanyDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyExtension\Dependency\Plugin\CompanyPostSavePluginInterface>
      */
+    #[\Override]
     protected function getCompanyPostSavePlugins(): array
     {
         return [

@@ -237,6 +237,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ResourceRoutePluginInterface>
      */
+    #[\Override]
     protected function getResourceRoutePlugins(): array
     {
         return [
@@ -329,6 +330,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RestUserValidatorPluginInterface>
      */
+    #[\Override]
     protected function getRestUserValidatorPlugins(): array
     {
         return [
@@ -344,6 +346,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ValidateHttpRequestPluginInterface>
      */
+    #[\Override]
     protected function getValidateHttpRequestPlugins(): array
     {
         return [
@@ -358,6 +361,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\FormattedControllerBeforeActionPluginInterface>
      */
+    #[\Override]
     protected function getFormattedControllerBeforeActionTerminatePlugins(): array
     {
         return [
@@ -370,6 +374,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\FormatRequestPluginInterface>
      */
+    #[\Override]
     protected function getFormatRequestPlugins(): array
     {
         return [
@@ -382,6 +387,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RestRequestValidatorPluginInterface>
      */
+    #[\Override]
     protected function getRestRequestValidatorPlugins(): array
     {
         return [
@@ -403,6 +409,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ControllerAfterActionPluginInterface>
      */
+    #[\Override]
     protected function getControllerAfterActionPlugins(): array
     {
         return [
@@ -416,6 +423,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ValidateRestRequestPluginInterface>
      */
+    #[\Override]
     protected function getValidateRestRequestPlugins(): array
     {
         return [
@@ -428,6 +436,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\FormatResponseHeadersPluginInterface>
      */
+    #[\Override]
     protected function getFormatResponseHeadersPlugins(): array
     {
         return [
@@ -441,6 +450,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ControllerBeforeActionPluginInterface>
      */
+    #[\Override]
     protected function getControllerBeforeActionPlugins(): array
     {
         return [
@@ -457,6 +467,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
      *
      * @return \Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ResourceRelationshipCollectionInterface
      */
+    #[\Override]
     protected function getResourceRelationshipPlugins(
         ResourceRelationshipCollectionInterface $resourceRelationshipCollection,
     ): ResourceRelationshipCollectionInterface {
@@ -753,6 +764,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RestUserFinderPluginInterface>
      */
+    #[\Override]
     protected function getRestUserFinderPlugins(): array
     {
         return [
@@ -764,6 +776,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Shared\ApplicationExtension\Dependency\Plugin\ApplicationPluginInterface>
      */
+    #[\Override]
     protected function getApplicationPlugins(): array
     {
         return [
@@ -780,6 +793,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RouterParameterExpanderPluginInterface>
      */
+    #[\Override]
     protected function getRouterParameterExpanderPlugins(): array
     {
         return [
@@ -790,6 +804,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\GlueApplicationBootstrapPluginInterface>
      */
+    #[\Override]
     protected function getGlueApplicationBootstrapPlugins(): array
     {
         return [
@@ -802,6 +817,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ConventionPluginInterface>
      */
+    #[\Override]
     protected function getConventionPlugins(): array
     {
         return [
@@ -812,6 +828,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ControllerConfigurationCacheCollectorPluginInterface>
      */
+    #[\Override]
     protected function getControllerConfigurationCacheCollectorPlugins(): array
     {
         return [
@@ -823,6 +840,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ApiApplicationEndpointProviderPluginInterface>
      */
+    #[\Override]
     protected function getGlueApplicationRouterProviderPlugins(): array
     {
         return [
@@ -834,6 +852,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\RoutesProviderPluginInterface>
      */
+    #[\Override]
     protected function getRoutesProviderPlugins(): array
     {
         return [
@@ -845,6 +864,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\ResourcesProviderPluginInterface>
      */
+    #[\Override]
     protected function getResourcesProviderPlugins(): array
     {
         return [
@@ -856,6 +876,7 @@ class GlueApplicationDependencyProvider extends SprykerGlueApplicationDependency
     /**
      * @return array<\Spryker\Glue\GlueApplicationExtension\Dependency\Plugin\TableColumnExpanderPluginInterface>
      */
+    #[\Override]
     protected function getTableColumnExpanderPlugins(): array
     {
         return [

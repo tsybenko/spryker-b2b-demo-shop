@@ -18,6 +18,7 @@ class StoreDependencyProvider extends SprykerStoreDependencyProvider
     /**
      * @return array<\Spryker\Client\StoreExtension\Dependency\Plugin\StoreExpanderPluginInterface>
      */
+    #[\Override]
     protected function getStoreExpanderPlugins(): array
     {
         return [

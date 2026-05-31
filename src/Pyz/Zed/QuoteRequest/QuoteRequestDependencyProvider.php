@@ -21,6 +21,7 @@ class QuoteRequestDependencyProvider extends SprykerQuoteRequestDependencyProvid
     /**
      * @return array<\Spryker\Zed\QuoteRequestExtension\Dependency\Plugin\QuoteRequestPreCreateCheckPluginInterface>
      */
+    #[\Override]
     protected function getQuoteRequestPreCreateCheckPlugins(): array
     {
         return [
@@ -31,6 +32,7 @@ class QuoteRequestDependencyProvider extends SprykerQuoteRequestDependencyProvid
     /**
      * @return array<\Spryker\Zed\QuoteRequestExtension\Dependency\Plugin\QuoteRequestValidatorPluginInterface>
      */
+    #[\Override]
     protected function getQuoteRequestValidatorPlugins(): array
     {
         return [
@@ -42,6 +44,7 @@ class QuoteRequestDependencyProvider extends SprykerQuoteRequestDependencyProvid
     /**
      * @return array<\Spryker\Zed\QuoteRequestExtension\Dependency\Plugin\QuoteRequestUserValidatorPluginInterface>
      */
+    #[\Override]
     protected function getQuoteRequestUserValidatorPlugins(): array
     {
         return [

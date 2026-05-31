@@ -15,6 +15,7 @@ use Spryker\Client\StorageRedis\Plugin\StorageRedisPlugin;
 
 class StorageDependencyProvider extends SprykerStorageDependencyProvider
 {
+    #[\Override]
     protected function getStoragePlugin(): ?StoragePluginInterface
     {
         return new StorageRedisPlugin();

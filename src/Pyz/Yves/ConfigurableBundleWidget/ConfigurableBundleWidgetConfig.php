@@ -13,6 +13,7 @@ use SprykerShop\Yves\ConfigurableBundleWidget\ConfigurableBundleWidgetConfig as 
 
 class ConfigurableBundleWidgetConfig extends SprykerShopConfigurableBundleWidgetConfig
 {
+    #[\Override]
     public function isQuantityChangeable(): bool
     {
         return true;

@@ -19,6 +19,7 @@ class SessionDependencyProvider extends SprykerSessionDependencyProvider
     /**
      * @return array<\Spryker\Shared\SessionExtension\Dependency\Plugin\SessionHandlerProviderPluginInterface>
      */
+    #[\Override]
     protected function getSessionHandlerPlugins(): array
     {
         return [

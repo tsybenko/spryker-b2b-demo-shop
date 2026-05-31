@@ -28,6 +28,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return array<\Spryker\Shared\Log\Dependency\Plugin\LogHandlerPluginInterface>
      */
+    #[\Override]
     protected function getLogHandlers(): array
     {
         return [
@@ -38,6 +39,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return list<\Spryker\Shared\Log\Dependency\Plugin\LogHandlerPluginInterface>
      */
+    #[\Override]
     protected function getZedSecurityAuditLogHandlerPlugins(): array
     {
         return [
@@ -48,6 +50,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return array<\Spryker\Shared\Log\Dependency\Plugin\LogProcessorPluginInterface>
      */
+    #[\Override]
     protected function getLogProcessors(): array
     {
         return [
@@ -64,6 +67,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return list<\Spryker\Shared\Log\Dependency\Plugin\LogProcessorPluginInterface>
      */
+    #[\Override]
     protected function getZedSecurityAuditLogProcessorPlugins(): array
     {
         return [

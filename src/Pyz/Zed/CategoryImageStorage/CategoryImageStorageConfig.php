@@ -15,11 +15,13 @@ use Spryker\Zed\CategoryImageStorage\CategoryImageStorageConfig as SprykerCatego
 
 class CategoryImageStorageConfig extends SprykerCategoryImageStorageConfig
 {
+    #[\Override]
     public function getCategoryImageSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

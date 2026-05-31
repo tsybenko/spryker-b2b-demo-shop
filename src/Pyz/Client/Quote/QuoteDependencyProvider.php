@@ -25,6 +25,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
      *
      * @return array<\Spryker\Client\QuoteExtension\Dependency\Plugin\QuoteTransferExpanderPluginInterface>
      */
+    #[\Override]
     protected function getQuoteTransferExpanderPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -38,6 +39,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Client\QuoteExtension\Dependency\Plugin\DatabaseStrategyPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getDatabaseStrategyPreCheckPlugins(): array
     {
         return [
@@ -48,6 +50,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Client\QuoteExtension\Dependency\Plugin\DatabaseStrategyReaderPluginInterface>
      */
+    #[\Override]
     protected function getDatabaseStrategyReaderPlugins(): array
     {
         return [

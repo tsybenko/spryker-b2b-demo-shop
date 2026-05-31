@@ -16,6 +16,7 @@ class CombinedProductAbstractStoreMandatoryColumnCondition extends CombinedProdu
     /**
      * @return array<string>
      */
+    #[\Override]
     protected function getMandatoryColumns(): array
     {
         return [

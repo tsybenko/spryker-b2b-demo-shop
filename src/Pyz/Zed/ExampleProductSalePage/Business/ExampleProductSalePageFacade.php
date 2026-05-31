@@ -19,6 +19,7 @@ class ExampleProductSalePageFacade extends SprykerProductFacade implements Examp
     /**
      * @return array<\Generated\Shared\Transfer\ProductLabelProductAbstractRelationsTransfer>
      */
+    #[\Override]
     public function findProductLabelProductAbstractRelationChanges(): array
     {
         return $this->getFactory()

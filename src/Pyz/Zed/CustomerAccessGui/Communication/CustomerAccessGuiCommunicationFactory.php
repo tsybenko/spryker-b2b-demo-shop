@@ -20,6 +20,7 @@ use Symfony\Component\Form\FormInterface;
  */
 class CustomerAccessGuiCommunicationFactory extends SprykerCustomerAccessGuiCommunicationFactory
 {
+    #[\Override]
     public function createCustomerAccessDataProvider(): CustomerAccessDataProvider
     {
         return new CustomerAccessDataProvider($this->getCustomerAccessFacade());
@@ -29,6 +30,7 @@ class CustomerAccessGuiCommunicationFactory extends SprykerCustomerAccessGuiComm
      * @param \Generated\Shared\Transfer\CustomerAccessTransfer $customerAccessTransfer
      * @param array<mixed> $options
      */
+    #[\Override]
     public function getCustomerAccessForm(CustomerAccessTransfer $customerAccessTransfer, array $options): FormInterface
     {
         return $this->getFormFactory()->create(

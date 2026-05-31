@@ -18,6 +18,7 @@ class CodeBucketConfig extends AbstractCodeBucketConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getCodeBuckets(): array
     {
         if ($this->isAcpDevOn()) {
@@ -35,6 +36,7 @@ class CodeBucketConfig extends AbstractCodeBucketConfig
     /**
      * @deprecated This method implementation will be removed when environment configs are cleaned up.
      */
+    #[\Override]
     public function getDefaultCodeBucket(): string
     {
         if ($this->isAcpDevOn()) {

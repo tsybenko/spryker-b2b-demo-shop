@@ -17,6 +17,7 @@ class PriceProductDependencyProvider extends SprykerPriceProductDependencyProvid
     /**
      * @return list<\Spryker\Client\PriceProductExtension\Dependency\Plugin\PriceProductPostResolvePluginInterface>
      */
+    #[\Override]
     protected function getPriceProductPostResolvePlugins(): array
     {
         return [

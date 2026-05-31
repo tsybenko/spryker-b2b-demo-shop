@@ -20,6 +20,7 @@ class ProductLabelDependencyProvider extends SprykerProductLabelDependencyProvid
     /**
      * @return array<\Spryker\Zed\ProductLabel\Dependency\Plugin\ProductLabelRelationUpdaterPluginInterface>
      */
+    #[\Override]
     protected function getProductLabelRelationUpdaterPlugins(): array
     {
         return [

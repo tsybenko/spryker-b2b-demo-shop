@@ -30,6 +30,7 @@ class InitiationTimeoutProcessorPlugin extends AbstractPlugin implements Timeout
      *
      * @return string
      */
+    #[\Override]
     public function getName(): string
     {
         return 'OmsTimeout/Initiation';
@@ -44,6 +45,7 @@ class InitiationTimeoutProcessorPlugin extends AbstractPlugin implements Timeout
      *
      * @return string
      */
+    #[\Override]
     public function getLabel(OmsEventTransfer $omsEventTransfer): string
     {
         return sprintf(
@@ -63,6 +65,7 @@ class InitiationTimeoutProcessorPlugin extends AbstractPlugin implements Timeout
      *
      * @return \Generated\Shared\Transfer\TimeoutProcessorTimeoutResponseTransfer
      */
+    #[\Override]
     public function calculateTimeout(TimeoutProcessorTimeoutRequestTransfer $timeoutProcessorTimeoutRequestTransfer): TimeoutProcessorTimeoutResponseTransfer
     {
         return $this->getFacade()->calculateInitiationTimeout($timeoutProcessorTimeoutRequestTransfer);

@@ -14,6 +14,7 @@ use Spryker\Zed\ProductConfigurationStorage\ProductConfigurationStorageConfig as
 
 class ProductConfigurationStorageConfig extends SprykerProductConfigurationStorageConfig
 {
+    #[\Override]
     public function getProductConfigurationSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;

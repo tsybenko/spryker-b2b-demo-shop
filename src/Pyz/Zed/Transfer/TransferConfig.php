@@ -16,6 +16,7 @@ class TransferConfig extends SprykerTransferConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getEntitiesSourceDirectories(): array
     {
         return [
@@ -23,16 +24,19 @@ class TransferConfig extends SprykerTransferConfig
         ];
     }
 
+    #[\Override]
     public function isTransferXmlValidationEnabled(): bool
     {
         return true;
     }
 
+    #[\Override]
     public function isTransferSuffixCheckStrict(): bool
     {
         return true;
     }
 
+    #[\Override]
     public function isArrayRequireValidationEnabled(): bool
     {
         return true;

@@ -49,6 +49,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\DiscountExtension\Dependency\Plugin\DecisionRulePluginInterface>
      */
+    #[\Override]
     protected function getDecisionRulePlugins(): array
     {
         return array_merge(parent::getDecisionRulePlugins(), [
@@ -68,6 +69,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\DiscountExtension\Dependency\Plugin\DiscountableItemCollectorPluginInterface>
      */
+    #[\Override]
     protected function getCollectorPlugins(): array
     {
         return array_merge(parent::getCollectorPlugins(), [
@@ -83,6 +85,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\DiscountableItemFilterPluginInterface>
      */
+    #[\Override]
     protected function getDiscountableItemFilterPlugins(): array
     {
         return [
@@ -93,6 +96,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\DiscountExtension\Dependency\Plugin\CollectedDiscountGroupingStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCollectedDiscountGroupingPlugins(): array
     {
         return [
@@ -103,6 +107,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\DiscountExtension\Dependency\Plugin\DiscountableItemTransformerStrategyPluginInterface>
      */
+    #[\Override]
     protected function getDiscountableItemTransformerStrategyPlugins(): array
     {
         return [
@@ -113,6 +118,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\CollectorStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCollectorStrategyPlugins(): array
     {
         return [
@@ -123,6 +129,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\DiscountPostCreatePluginInterface>
      */
+    #[\Override]
     protected function getDiscountPostCreatePlugins(): array
     {
         return [
@@ -133,6 +140,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\DiscountPostUpdatePluginInterface>
      */
+    #[\Override]
     protected function getDiscountPostUpdatePlugins(): array
     {
         return [
@@ -145,6 +153,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\DiscountConfigurationExpanderPluginInterface>
      */
+    #[\Override]
     protected function getDiscountConfigurationExpanderPlugins(): array
     {
         return [
@@ -155,6 +164,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\Form\DiscountFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getDiscountFormExpanderPlugins(): array
     {
         return [
@@ -165,6 +175,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\Form\DiscountFormDataProviderExpanderPluginInterface>
      */
+    #[\Override]
     protected function getDiscountFormDataProviderExpanderPlugins(): array
     {
         return [
@@ -175,6 +186,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\DiscountViewBlockProviderPluginInterface>
      */
+    #[\Override]
     protected function getDiscountViewTemplateProviderPlugins(): array
     {
         return [
@@ -185,6 +197,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\Discount\Dependency\Plugin\DiscountApplicableFilterPluginInterface>
      */
+    #[\Override]
     protected function getDiscountApplicableFilterPlugins(): array
     {
         return [
@@ -192,11 +205,13 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
         ];
     }
 
+    #[\Override]
     protected function getStoreRelationFormTypePlugin(): FormTypeInterface
     {
         return new StoreRelationToggleFormTypePlugin();
     }
 
+    #[\Override]
     protected function getMoneyCollectionFormTypePlugin(): FormTypeInterface
     {
         return new MoneyCollectionFormTypePlugin();
@@ -205,6 +220,7 @@ class DiscountDependencyProvider extends SprykerDiscountDependencyProvider
     /**
      * @return array<\Spryker\Zed\DiscountExtension\Dependency\Plugin\DiscountVoucherApplyCheckerStrategyPluginInterface>
      */
+    #[\Override]
     protected function getDiscountVoucherApplyCheckerStrategyPlugins(): array
     {
         return [

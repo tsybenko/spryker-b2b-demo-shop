@@ -17,6 +17,7 @@ class SalesOrderAmendmentConfig extends SprykerSalesOrderAmendmentConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getQuoteFieldsAllowedForSaving(): array
     {
         return array_merge(parent::getQuoteFieldsAllowedForSaving(), [

@@ -18,6 +18,7 @@ class CmsSlotDependencyProvider extends SprykerCmsSlotDependencyProvider
     /**
      * @return array<\Spryker\Client\CmsSlotExtension\Dependency\Plugin\ExternalDataProviderStrategyPluginInterface>
      */
+    #[\Override]
     public function getExternalDataProviderStrategyPlugins(): array
     {
         return [

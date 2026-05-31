@@ -13,6 +13,7 @@ use Spryker\Shared\Agent\AgentConfig as SprykerAgentConfig;
 
 class AgentConfig extends SprykerAgentConfig
 {
+    #[\Override]
     public function isSalesOrderAgentEnabled(): bool
     {
         return true;

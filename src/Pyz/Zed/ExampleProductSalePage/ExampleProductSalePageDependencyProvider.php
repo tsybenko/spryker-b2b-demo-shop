@@ -18,6 +18,7 @@ class ExampleProductSalePageDependencyProvider extends AbstractBundleDependencyP
 
     public const QUERY_CONTAINER_PRODUCT = 'QUERY_CONTAINER_PRODUCT';
 
+    #[\Override]
     public function providePersistenceLayerDependencies(Container $container): Container
     {
         $container = parent::providePersistenceLayerDependencies($container);

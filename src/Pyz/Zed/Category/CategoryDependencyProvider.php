@@ -27,6 +27,7 @@ class CategoryDependencyProvider extends SprykerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryExtension\Dependency\Plugin\CategoryRelationDeletePluginInterface>
      */
+    #[\Override]
     protected function getRelationDeletePluginStack(): array
     {
         /**
@@ -43,6 +44,7 @@ class CategoryDependencyProvider extends SprykerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryExtension\Dependency\Plugin\CategoryRelationUpdatePluginInterface>
      */
+    #[\Override]
     protected function getRelationUpdatePluginStack(): array
     {
         return [
@@ -55,6 +57,7 @@ class CategoryDependencyProvider extends SprykerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryExtension\Dependency\Plugin\CategoryTransferExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCategoryPostReadPlugins(): array
     {
         return [
@@ -65,6 +68,7 @@ class CategoryDependencyProvider extends SprykerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryExtension\Dependency\Plugin\CategoryUrlPathPluginInterface>
      */
+    #[\Override]
     protected function getCategoryUrlPathPlugins(): array
     {
         return [
@@ -75,6 +79,7 @@ class CategoryDependencyProvider extends SprykerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryExtension\Dependency\Plugin\CategoryUpdateAfterPluginInterface>
      */
+    #[\Override]
     protected function getCategoryPostUpdatePlugins(): array
     {
         return [
@@ -85,6 +90,7 @@ class CategoryDependencyProvider extends SprykerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CategoryExtension\Dependency\Plugin\CategoryCreateAfterPluginInterface>
      */
+    #[\Override]
     protected function getCategoryPostCreatePlugins(): array
     {
         return [
@@ -92,6 +98,7 @@ class CategoryDependencyProvider extends SprykerDependencyProvider
         ];
     }
 
+    #[\Override]
     protected function getCategoryStoreAssignerPlugin(): CategoryStoreAssignerPluginInterface
     {
         return new MainChildrenPropagationCategoryStoreAssignerPlugin();

@@ -15,6 +15,7 @@ use Spryker\Zed\UserLocale\Communication\Plugin\Locale\UserLocaleLocalePlugin;
 
 class LocaleDependencyProvider extends SprykerLocaleDependencyProvider
 {
+    #[\Override]
     protected function getLocalePlugin(): LocalePluginInterface
     {
         return new UserLocaleLocalePlugin();

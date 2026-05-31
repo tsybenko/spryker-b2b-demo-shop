@@ -17,6 +17,7 @@ class BarcodeDependencyProvider extends SprykerDependencyProvider
     /**
      * @return array<\Spryker\Service\BarcodeExtension\Dependency\Plugin\BarcodeGeneratorPluginInterface>
      */
+    #[\Override]
     protected function getBarcodeGeneratorPlugins(): array
     {
         return [

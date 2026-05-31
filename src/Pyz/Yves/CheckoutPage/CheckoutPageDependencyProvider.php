@@ -47,6 +47,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
      */
     protected const SERVICE_FORM_FACTORY = 'form.factory';
 
+    #[\Override]
     public function provideDependencies(Container $container): Container
     {
         $container = parent::provideDependencies($container);
@@ -70,6 +71,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
     /**
      * @return array<string>
      */
+    #[\Override]
     protected function getSummaryPageWidgetPlugins(): array
     {
         return [
@@ -82,6 +84,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
      *
      * @return array<\Symfony\Component\Form\FormTypeInterface>|array<string>
      */
+    #[\Override]
     protected function getCustomerStepSubForms(): array
     {
         return [
@@ -109,6 +112,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
     /**
      * @return array<string>
      */
+    #[\Override]
     protected function getAddressStepSubForms(): array
     {
         return [
@@ -119,6 +123,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CheckoutPageExtension\Dependency\Plugin\CheckoutAddressStepEnterPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutAddressStepEnterPreCheckPlugins(): array
     {
         return [
@@ -129,6 +134,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CheckoutPageExtension\Dependency\Plugin\CheckoutShipmentStepEnterPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutShipmentStepEnterPreCheckPlugins(): array
     {
         return [
@@ -139,6 +145,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CheckoutPageExtension\Dependency\Plugin\CheckoutPaymentStepEnterPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutPaymentStepEnterPreCheckPlugins(): array
     {
         return [
@@ -149,6 +156,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CheckoutPageExtension\Dependency\Plugin\AddressTransferExpanderPluginInterface>
      */
+    #[\Override]
     protected function getAddressStepExecutorAddressExpanderPlugins(): array
     {
         return [
@@ -157,11 +165,13 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
         ];
     }
 
+    #[\Override]
     protected function getCheckoutAddressFormDataProviderPlugin(): StepEngineFormDataProviderInterface
     {
         return new CheckoutAddressFormDataProviderPlugin();
     }
 
+    #[\Override]
     protected function getCustomerStepHandler(): StepHandlerPluginInterface
     {
         return new CustomerStepHandler();
@@ -170,6 +180,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CheckoutPageExtension\Dependency\Plugin\CheckoutStepResolverStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutStepResolverStrategyPlugins(): array
     {
         return [
@@ -183,6 +194,7 @@ class CheckoutPageDependencyProvider extends SprykerShopCheckoutPageDependencyPr
     /**
      * @return array<\SprykerShop\Yves\CheckoutPageExtension\Dependency\Plugin\PaymentCollectionExtenderPluginInterface>
      */
+    #[\Override]
     protected function getPaymentCollectionExtenderPlugins(): array
     {
         return [

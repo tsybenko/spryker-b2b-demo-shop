@@ -21,6 +21,7 @@ class PriceProductStorageDependencyProvider extends SprykerPriceProductStorageDe
     /**
      * @return list<\Spryker\Client\PriceProductStorageExtension\Dependency\Plugin\PriceProductStoragePriceDimensionPluginInterface>
      */
+    #[\Override]
     public function getPriceDimensionStorageReaderPlugins(): array
     {
         return [
@@ -32,6 +33,7 @@ class PriceProductStorageDependencyProvider extends SprykerPriceProductStorageDe
     /**
      * @return list<\Spryker\Client\PriceProductStorageExtension\Dependency\Plugin\PriceProductStoragePricesExtractorPluginInterface>
      */
+    #[\Override]
     protected function getPriceProductPricesExtractorPlugins(): array
     {
         return [
@@ -42,6 +44,7 @@ class PriceProductStorageDependencyProvider extends SprykerPriceProductStorageDe
     /**
      * @return list<\Spryker\Client\PriceProductStorageExtension\Dependency\Plugin\PriceProductFilterExpanderPluginInterface>
      */
+    #[\Override]
     protected function getPriceProductFilterExpanderPlugins(): array
     {
         return [

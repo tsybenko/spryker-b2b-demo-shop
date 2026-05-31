@@ -45,6 +45,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthUserProviderPluginInterface>
      */
+    #[\Override]
     protected function getUserProviderPlugins(): array
     {
         return [
@@ -59,6 +60,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthUserProviderPluginInterface>
      */
+    #[\Override]
     protected function getOauthUserProviderPlugins(): array
     {
         return [
@@ -69,6 +71,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthScopeProviderPluginInterface>
      */
+    #[\Override]
     protected function getScopeProviderPlugins(): array
     {
         return [
@@ -83,6 +86,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthGrantTypeConfigurationProviderPluginInterface>
      */
+    #[\Override]
     protected function getGrantTypeConfigurationProviderPlugins(): array
     {
         return array_merge(parent::getGrantTypeConfigurationProviderPlugins(), [
@@ -96,6 +100,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthUserIdentifierFilterPluginInterface>
      */
+    #[\Override]
     protected function getOauthUserIdentifierFilterPlugins(): array
     {
         return [
@@ -106,6 +111,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthRefreshTokenRevokerPluginInterface>
      */
+    #[\Override]
     protected function getOauthRefreshTokenRevokerPlugins(): array
     {
         return [
@@ -116,6 +122,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthRefreshTokensRevokerPluginInterface>
      */
+    #[\Override]
     protected function getOauthRefreshTokensRevokerPlugins(): array
     {
         return [
@@ -126,6 +133,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthRefreshTokenPersistencePluginInterface>
      */
+    #[\Override]
     protected function getOauthRefreshTokenPersistencePlugins(): array
     {
         return [
@@ -136,6 +144,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthRefreshTokenCheckerPluginInterface>
      */
+    #[\Override]
     protected function getOauthRefreshTokenCheckerPlugins(): array
     {
         return [
@@ -146,6 +155,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthExpiredRefreshTokenRemoverPluginInterface>
      */
+    #[\Override]
     protected function getOauthExpiredRefreshTokenRemoverPlugins(): array
     {
         return [
@@ -156,6 +166,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthRefreshTokenReaderPluginInterface>
      */
+    #[\Override]
     protected function getOauthRefreshTokenReaderPlugins(): array
     {
         return [
@@ -166,6 +177,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthRefreshTokensReaderPluginInterface>
      */
+    #[\Override]
     protected function getOauthRefreshTokensReaderPlugins(): array
     {
         return [
@@ -176,6 +188,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthExtension\Dependency\Plugin\OauthRequestGrantTypeConfigurationProviderPluginInterface>
      */
+    #[\Override]
     protected function getOauthRequestGrantTypeConfigurationProviderPlugins(): array
     {
         return [
@@ -187,6 +200,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Glue\OauthExtension\Dependency\Plugin\ScopeCollectorPluginInterface>
      */
+    #[\Override]
     protected function getScopeCollectorPlugins(): array
     {
         return [
@@ -198,6 +212,7 @@ class OauthDependencyProvider extends SprykerOauthDependencyProvider
     /**
      * @return array<\Spryker\Glue\OauthExtension\Dependency\Plugin\ScopeFinderPluginInterface>
      */
+    #[\Override]
     protected function getScopeFinderPlugins(): array
     {
         return [

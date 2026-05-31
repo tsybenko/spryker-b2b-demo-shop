@@ -18,6 +18,7 @@ class MerchantSearchDependencyProvider extends SprykerMerchantSearchDependencyPr
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function getMerchantSearchResultFormatterPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class MerchantSearchDependencyProvider extends SprykerMerchantSearchDependencyPr
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getMerchantSearchQueryExpanderPlugins(): array
     {
         return [

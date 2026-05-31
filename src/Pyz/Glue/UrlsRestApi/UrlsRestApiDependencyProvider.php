@@ -19,6 +19,7 @@ class UrlsRestApiDependencyProvider extends SprykerUrlsRestApiDependencyProvider
     /**
      * @return array<\Spryker\Glue\UrlsRestApiExtension\Dependency\Plugin\RestUrlResolverAttributesTransferProviderPluginInterface>
      */
+    #[\Override]
     protected function getRestUrlResolverAttributesTransferProviderPlugins(): array
     {
         return [

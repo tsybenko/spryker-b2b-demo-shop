@@ -15,11 +15,13 @@ use Spryker\Zed\ContentStorage\ContentStorageConfig as SprykerContentStorageConf
 
 class ContentStorageConfig extends SprykerContentStorageConfig
 {
+    #[\Override]
     public function getSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

@@ -30,6 +30,7 @@ class ExampleProductSalePageQueryContainer extends AbstractQueryContainer implem
      *
      * @param string $labelName
      */
+    #[\Override]
     public function queryProductLabelByName(string $labelName): SpyProductLabelQuery
     {
         return $this->getFactory()
@@ -42,6 +43,7 @@ class ExampleProductSalePageQueryContainer extends AbstractQueryContainer implem
      *
      * @param int $idProductLabel
      */
+    #[\Override]
     public function queryRelationsBecomingInactive(int $idProductLabel): SpyProductLabelProductAbstractQuery
     {
         /** @var \Orm\Zed\ProductLabel\Persistence\SpyProductLabelProductAbstractQuery $productLabelProductAbstractQuery */
@@ -106,6 +108,7 @@ class ExampleProductSalePageQueryContainer extends AbstractQueryContainer implem
      *
      * @param int $idProductLabel
      */
+    #[\Override]
     public function queryRelationsBecomingActive(int $idProductLabel): SpyProductAbstractQuery
     {
         /** @var \Orm\Zed\Product\Persistence\SpyProductAbstractQuery $productAbstractQuery */

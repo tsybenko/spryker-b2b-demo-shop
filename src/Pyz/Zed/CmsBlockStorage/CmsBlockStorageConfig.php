@@ -14,6 +14,7 @@ use Spryker\Zed\CmsBlockStorage\CmsBlockStorageConfig as SprykerCmsBlockStorageC
 
 class CmsBlockStorageConfig extends SprykerCmsBlockStorageConfig
 {
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

@@ -20,6 +20,7 @@ class SalesInvoiceConfig extends SprykerSalesInvoiceConfig
      *
      * @return string
      */
+    #[\Override]
     public function getOrderInvoiceTemplatePath(): string
     {
         return 'SalesInvoice/invoice/invoice.twig';

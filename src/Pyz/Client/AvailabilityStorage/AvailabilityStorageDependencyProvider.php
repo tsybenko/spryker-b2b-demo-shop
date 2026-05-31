@@ -17,6 +17,7 @@ class AvailabilityStorageDependencyProvider extends SprykerAvailabilityStorageDe
     /**
      * @return array<\Spryker\Client\AvailabilityStorageExtension\Dependency\Plugin\AvailabilityStorageStrategyPluginInterface>
      */
+    #[\Override]
     protected function getAvailabilityStorageStrategyPlugins(): array
     {
         return [

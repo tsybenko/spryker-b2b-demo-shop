@@ -18,6 +18,7 @@ class GlueStorefrontApiApplicationConfig extends SprykerGlueStorefrontApiApplica
     /**
      * @return array<string, string>
      */
+    #[\Override]
     public function getSecurityHeaders(): array
     {
         return array_merge(

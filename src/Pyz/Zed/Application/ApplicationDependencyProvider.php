@@ -44,6 +44,7 @@ class ApplicationDependencyProvider extends SprykerApplicationDependencyProvider
     /**
      * @return array<\Spryker\Shared\ApplicationExtension\Dependency\Plugin\ApplicationPluginInterface>
      */
+    #[\Override]
     protected function getApplicationPlugins(): array
     {
         $plugins = [
@@ -74,6 +75,7 @@ class ApplicationDependencyProvider extends SprykerApplicationDependencyProvider
     /**
      * @return array<\Spryker\Shared\ApplicationExtension\Dependency\Plugin\ApplicationPluginInterface>
      */
+    #[\Override]
     protected function getBackofficeApplicationPlugins(): array
     {
         $applicationPlugins = [
@@ -104,6 +106,7 @@ class ApplicationDependencyProvider extends SprykerApplicationDependencyProvider
     /**
      * @return array<\Spryker\Shared\ApplicationExtension\Dependency\Plugin\ApplicationPluginInterface>
      */
+    #[\Override]
     protected function getBackendGatewayApplicationPlugins(): array
     {
         return [
@@ -125,6 +128,7 @@ class ApplicationDependencyProvider extends SprykerApplicationDependencyProvider
     /**
      * @return array<\Spryker\Shared\ApplicationExtension\Dependency\Plugin\ApplicationPluginInterface>
      */
+    #[\Override]
     protected function getBackendApiApplicationPlugins(): array
     {
         return [

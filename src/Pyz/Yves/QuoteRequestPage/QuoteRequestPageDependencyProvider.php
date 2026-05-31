@@ -19,6 +19,7 @@ class QuoteRequestPageDependencyProvider extends SprykerQuoteRequestPageDependen
     /**
      * @return array<\SprykerShop\Yves\QuoteRequestPageExtension\Dependency\Plugin\QuoteRequestFormMetadataFieldPluginInterface>
      */
+    #[\Override]
     protected function getQuoteRequestFormMetadataFieldPlugins(): array
     {
         return [

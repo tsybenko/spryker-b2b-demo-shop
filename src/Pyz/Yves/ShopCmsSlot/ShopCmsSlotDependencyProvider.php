@@ -18,6 +18,7 @@ class ShopCmsSlotDependencyProvider extends SprykerShopShopCmsSlotDependencyProv
     /**
      * @return array<\SprykerShop\Yves\ShopCmsSlotExtension\Dependency\Plugin\CmsSlotContentPluginInterface>
      */
+    #[\Override]
     protected function getCmsSlotContentPlugins(): array
     {
         return [

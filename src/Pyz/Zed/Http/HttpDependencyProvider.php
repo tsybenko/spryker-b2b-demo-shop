@@ -18,6 +18,7 @@ class HttpDependencyProvider extends SprykerHttpDependencyProvider
     /**
      * @return array<\Spryker\Shared\HttpExtension\Dependency\Plugin\FragmentHandlerPluginInterface>
      */
+    #[\Override]
     protected function getFragmentHandlerPlugins(): array
     {
         return [

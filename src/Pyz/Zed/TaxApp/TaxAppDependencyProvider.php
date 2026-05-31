@@ -23,6 +23,7 @@ class TaxAppDependencyProvider extends SprykerTaxAppDependencyProvider
      *
      * @return array<\Spryker\Zed\CalculationExtension\Dependency\Plugin\CalculationPluginInterface>
      */
+    #[\Override]
     protected function getFallbackQuoteCalculationPlugins(): array
     {
         return [
@@ -38,6 +39,7 @@ class TaxAppDependencyProvider extends SprykerTaxAppDependencyProvider
      *
      * @return array<\Spryker\Zed\CalculationExtension\Dependency\Plugin\CalculationPluginInterface>
      */
+    #[\Override]
     protected function getFallbackOrderCalculationPlugins(): array
     {
         return [

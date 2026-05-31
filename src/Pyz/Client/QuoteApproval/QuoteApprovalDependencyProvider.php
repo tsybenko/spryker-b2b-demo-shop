@@ -17,6 +17,7 @@ class QuoteApprovalDependencyProvider extends SprykerQuoteApprovalDependencyProv
     /**
      * @return array<\Spryker\Client\QuoteApprovalExtension\Dependency\Plugin\QuoteApplicableForApprovalCheckPluginInterface>
      */
+    #[\Override]
     protected function getQuoteApplicableForApprovalCheckPlugins(): array
     {
         return [

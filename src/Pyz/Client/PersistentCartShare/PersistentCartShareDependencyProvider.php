@@ -19,6 +19,7 @@ class PersistentCartShareDependencyProvider extends SprykerPersistentCartShareDe
     /**
      * @return array<\Spryker\Client\PersistentCartShareExtension\Dependency\Plugin\CartShareOptionPluginInterface>
      */
+    #[\Override]
     protected function getCartShareOptionPlugins(): array
     {
         return [

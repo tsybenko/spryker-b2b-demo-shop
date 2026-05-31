@@ -16,6 +16,7 @@ class CustomerFullNameWidgetDependencyProvider extends AbstractBundleDependencyP
 {
     public const CLIENT_CUSTOMER = 'CLIENT_CUSTOMER';
 
+    #[\Override]
     public function provideDependencies(Container $container): Container
     {
         $container = parent::provideDependencies($container);

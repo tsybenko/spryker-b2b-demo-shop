@@ -22,6 +22,7 @@ class ErrorHandlerConfig extends SprykerErrorHandlerConfigAlias
      *
      * @return array<int>
      */
+    #[\Override]
     public function getValidSubRequestExceptionStatusCodes(): array
     {
         return array_merge(

@@ -19,6 +19,7 @@ class ExampleChartPlugin extends AbstractPlugin implements ChartPluginInterface
 {
     public const NAME = 'testChart';
 
+    #[\Override]
     public function getName(): string
     {
         return static::NAME;
@@ -27,6 +28,7 @@ class ExampleChartPlugin extends AbstractPlugin implements ChartPluginInterface
     /**
      * @param string|null $dataIdentifier
      */
+    #[\Override]
     public function getChartData($dataIdentifier = null): ChartDataTransfer // phpcs:ignore
     {
         $data = new ChartDataTransfer();

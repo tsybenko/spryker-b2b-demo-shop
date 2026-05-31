@@ -36,6 +36,7 @@ class CmsBlockStoreWriterStep extends PublishAwareStep implements DataImportStep
      */
     protected static array $idStoreBuffer = [];
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $idCmsBlock = $this->getIdCmsBlockByKey($dataSet[static::KEY_BLOCK_KEY]);

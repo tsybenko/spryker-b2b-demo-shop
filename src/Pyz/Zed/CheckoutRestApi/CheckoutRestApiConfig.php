@@ -13,11 +13,13 @@ use Spryker\Zed\CheckoutRestApi\CheckoutRestApiConfig as SprykerCheckoutRestApiC
 
 class CheckoutRestApiConfig extends SprykerCheckoutRestApiConfig
 {
+    #[\Override]
     public function shouldExecuteQuotePostRecalculationPlugins(): bool
     {
         return false;
     }
 
+    #[\Override]
     public function isRecalculationEnabledForQuoteMapperPlugins(): bool
     {
         return false;

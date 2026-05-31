@@ -14,6 +14,7 @@ use Spryker\Zed\ProductListSearch\ProductListSearchConfig as SprykerProductListS
 
 class ProductListSearchConfig extends SprykerProductListSearchConfig
 {
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

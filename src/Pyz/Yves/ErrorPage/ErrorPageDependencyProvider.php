@@ -18,6 +18,7 @@ class ErrorPageDependencyProvider extends SprykerErrorPageDependencyProvider
     /**
      * @return array<\SprykerShop\Yves\ErrorPageExtension\Dependency\Plugin\ExceptionHandlerPluginInterface>
      */
+    #[\Override]
     protected function getExceptionHandlerPlugins(): array
     {
         return [

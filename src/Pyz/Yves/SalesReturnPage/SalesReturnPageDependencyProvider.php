@@ -17,6 +17,7 @@ class SalesReturnPageDependencyProvider extends SprykerSalesReturnPageDependency
     /**
      * @return array<\SprykerShop\Yves\SalesReturnPageExtension\Dependency\Plugin\ReturnCreateFormHandlerPluginInterface>
      */
+    #[\Override]
     protected function getReturnCreateFormHandlerPlugins(): array
     {
         return [

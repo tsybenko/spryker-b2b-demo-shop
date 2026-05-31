@@ -17,6 +17,7 @@ class QuoteConfig extends SprykerQuoteConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getQuoteFieldsAllowedForSaving(): array
     {
         return array_merge(parent::getQuoteFieldsAllowedForSaving(), [

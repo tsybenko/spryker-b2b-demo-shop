@@ -19,6 +19,7 @@ class PropelConfig extends SprykerPropelConfig
      *
      * @api
      */
+    #[\Override]
     public function isSharedLoggerEnabled(): bool
     {
         return true;

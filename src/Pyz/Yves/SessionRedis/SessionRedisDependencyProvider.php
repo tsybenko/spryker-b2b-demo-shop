@@ -18,6 +18,7 @@ class SessionRedisDependencyProvider extends SprykerSessionRedisDependencyProvid
     /**
      * @return array<\Spryker\Yves\SessionRedisExtension\Dependency\Plugin\SessionRedisLockingExclusionConditionPluginInterface>
      */
+    #[\Override]
     protected function getSessionRedisLockingExclusionConditionPlugins(): array
     {
         return [

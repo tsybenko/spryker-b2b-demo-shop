@@ -21,6 +21,7 @@ use Spryker\Client\SearchHttp\Plugin\Search\SearchHttpSearchContextExpanderPlugi
 
 class SearchDependencyProvider extends SprykerSearchDependencyProvider
 {
+    #[\Override]
     protected function createSearchConfigBuilderPlugin(Container $container): SearchConfigBuilderInterface // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return new CatalogSearchConfigBuilder();
@@ -31,6 +32,7 @@ class SearchDependencyProvider extends SprykerSearchDependencyProvider
      *
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchConfigExpanderPluginInterface>
      */
+    #[\Override]
     protected function createSearchConfigExpanderPlugins(Container $container): array
     {
         $searchConfigExpanderPlugins = parent::createSearchConfigExpanderPlugins($container);
@@ -43,6 +45,7 @@ class SearchDependencyProvider extends SprykerSearchDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchAdapterPluginInterface>
      */
+    #[\Override]
     protected function getClientAdapterPlugins(): array
     {
         return [
@@ -54,6 +57,7 @@ class SearchDependencyProvider extends SprykerSearchDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchContextExpanderPluginInterface>
      */
+    #[\Override]
     protected function getSearchContextExpanderPlugins(): array
     {
         return [

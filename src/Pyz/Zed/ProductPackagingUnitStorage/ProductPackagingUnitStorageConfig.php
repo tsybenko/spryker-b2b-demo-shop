@@ -15,6 +15,7 @@ use Spryker\Zed\ProductPackagingUnitStorage\ProductPackagingUnitStorageConfig as
 
 class ProductPackagingUnitStorageConfig extends SprykerProductPackagingUnitStorageConfig
 {
+    #[\Override]
     public function getProductPackagingUnitSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
@@ -25,6 +26,7 @@ class ProductPackagingUnitStorageConfig extends SprykerProductPackagingUnitStora
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

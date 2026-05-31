@@ -20,6 +20,7 @@ class ValidatorDependencyProvider extends SprykerValidatorDependencyProvider
     /**
      * @return array<\Spryker\Shared\ValidatorExtension\Dependency\Plugin\ValidatorPluginInterface>
      */
+    #[\Override]
     protected function getValidatorPlugins(): array
     {
         return [
@@ -32,6 +33,7 @@ class ValidatorDependencyProvider extends SprykerValidatorDependencyProvider
     /**
      * @return array<\Spryker\Shared\ValidatorExtension\Dependency\Plugin\ConstraintPluginInterface>
      */
+    #[\Override]
     protected function getConstraintPlugins(): array
     {
         return [

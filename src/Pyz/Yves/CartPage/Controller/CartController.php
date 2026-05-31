@@ -27,6 +27,7 @@ class CartController extends SprykerCartController
      *
      * @return array<string, mixed>
      */
+    #[\Override]
     protected function executeIndexAction(array $selectedAttributes = [], bool $withItems = true): array
     {
         $viewData = parent::executeIndexAction($selectedAttributes, $withItems);
@@ -43,6 +44,7 @@ class CartController extends SprykerCartController
      * @param \Symfony\Component\HttpFoundation\Request $request
      * @param string $sku
      */
+    #[\Override]
     public function addAction(Request $request, $sku): RedirectResponse // phpcs:ignore
     {
         parent::addAction($request, $sku);

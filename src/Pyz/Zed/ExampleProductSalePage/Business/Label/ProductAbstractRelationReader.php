@@ -32,6 +32,7 @@ class ProductAbstractRelationReader implements ProductAbstractRelationReaderInte
     /**
      * @return array<\Generated\Shared\Transfer\ProductLabelProductAbstractRelationsTransfer>
      */
+    #[\Override]
     public function findProductLabelProductAbstractRelationChanges(): array
     {
         $result = [];

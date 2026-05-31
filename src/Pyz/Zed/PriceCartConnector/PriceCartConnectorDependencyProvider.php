@@ -18,6 +18,7 @@ class PriceCartConnectorDependencyProvider extends SprykerPriceCartConnectorDepe
     /**
      * @return array<\Spryker\Zed\PriceCartConnectorExtension\Dependency\Plugin\PriceProductExpanderPluginInterface>
      */
+    #[\Override]
     protected function getPriceProductExpanderPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class PriceCartConnectorDependencyProvider extends SprykerPriceCartConnectorDepe
     /**
      * @return array<\Spryker\Zed\PriceCartConnectorExtension\Dependency\Plugin\CartItemQuantityCounterStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCartItemQuantityCounterStrategyPlugins(): array
     {
         return [

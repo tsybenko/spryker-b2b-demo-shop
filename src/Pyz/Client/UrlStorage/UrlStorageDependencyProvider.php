@@ -21,6 +21,7 @@ class UrlStorageDependencyProvider extends SprykerUrlDependencyProvider
     /**
      * @return array<\Spryker\Client\UrlStorage\Dependency\Plugin\UrlStorageResourceMapperPluginInterface>
      */
+    #[\Override]
     protected function getUrlStorageResourceMapperPlugins(): array
     {
         return [

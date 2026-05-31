@@ -16,6 +16,7 @@ class OauthClientConfig extends SprykerOauthClientConfig
     /**
      * @api
      */
+    #[\Override]
     public function isAccessTokenRequestExpandedByMessageAttributes(): bool
     {
         return true;

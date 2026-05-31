@@ -22,6 +22,7 @@ class ConfigurableBundleGuiDependencyProvider extends SprykerConfigurableBundleG
     /**
      * @return array<\Spryker\Zed\ConfigurableBundleGuiExtension\Dependency\Plugin\ConfigurableBundleTemplateSlotEditTabsExpanderPluginInterface>
      */
+    #[\Override]
     protected function getConfigurableBundleTemplateSlotEditTabsExpanderPlugins(): array
     {
         return [
@@ -32,6 +33,7 @@ class ConfigurableBundleGuiDependencyProvider extends SprykerConfigurableBundleG
     /**
      * @return array<\Spryker\Zed\ConfigurableBundleGuiExtension\Dependency\Plugin\ConfigurableBundleTemplateSlotEditFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getConfigurableBundleTemplateSlotEditFormExpanderPlugins(): array
     {
         return [
@@ -42,6 +44,7 @@ class ConfigurableBundleGuiDependencyProvider extends SprykerConfigurableBundleG
     /**
      * @return array<\Spryker\Zed\ConfigurableBundleGuiExtension\Dependency\Plugin\ConfigurableBundleTemplateSlotEditFormDataProviderExpanderPluginInterface>
      */
+    #[\Override]
     protected function getConfigurableBundleTemplateSlotEditFormDataProviderExpanderPlugins(): array
     {
         return [
@@ -52,6 +55,7 @@ class ConfigurableBundleGuiDependencyProvider extends SprykerConfigurableBundleG
     /**
      * @return array<\Spryker\Zed\ConfigurableBundleGuiExtension\Dependency\Plugin\ConfigurableBundleTemplateSlotEditFormFileUploadHandlerPluginInterface>
      */
+    #[\Override]
     protected function getConfigurableBundleTemplateSlotEditFormFileUploadHandlerPlugins(): array
     {
         return [
@@ -62,6 +66,7 @@ class ConfigurableBundleGuiDependencyProvider extends SprykerConfigurableBundleG
     /**
      * @return array<\Spryker\Zed\ConfigurableBundleGuiExtension\Dependency\Plugin\ConfigurableBundleTemplateSlotEditSubTabsProviderPluginInterface>
      */
+    #[\Override]
     protected function getConfigurableBundleTemplateSlotEditSubTabsProviderPlugins(): array
     {
         return [
@@ -72,6 +77,7 @@ class ConfigurableBundleGuiDependencyProvider extends SprykerConfigurableBundleG
     /**
      * @return array<\Spryker\Zed\ConfigurableBundleGuiExtension\Dependency\Plugin\ConfigurableBundleTemplateSlotEditTablesProviderPluginInterface>
      */
+    #[\Override]
     protected function getConfigurableBundleTemplateSlotEditTablesProviderPlugins(): array
     {
         return [

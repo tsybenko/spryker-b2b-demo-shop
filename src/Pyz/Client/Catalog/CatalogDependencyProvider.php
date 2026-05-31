@@ -74,6 +74,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<\Spryker\Client\Catalog\Dependency\Plugin\FacetConfigTransferBuilderPluginInterface>
      */
+    #[\Override]
     protected function getFacetConfigTransferBuilderPlugins(): array
     {
         return [
@@ -86,6 +87,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<\Spryker\Client\Catalog\Dependency\Plugin\SortConfigTransferBuilderPluginInterface>
      */
+    #[\Override]
     protected function getSortConfigTransferBuilderPlugins(): array
     {
         return [
@@ -100,6 +102,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @phpstan-return \Spryker\Client\SearchExtension\Dependency\Plugin\QueryInterface
      */
+    #[\Override]
     protected function createCatalogSearchQueryPlugin(): QueryInterface
     {
         return new ProductCatalogSearchQueryPlugin();
@@ -108,6 +111,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>|array<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function createCatalogSearchQueryExpanderPlugins(): array
     {
         return [
@@ -134,6 +138,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface|\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function createCatalogSearchResultFormatterPlugins(): array
     {
         return [
@@ -151,6 +156,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>|array<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function createSuggestionQueryExpanderPlugins(): array
     {
         return [
@@ -169,6 +175,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface|\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function createSuggestionResultFormatterPlugins(): array
     {
         return [
@@ -182,6 +189,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>|array<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function createCatalogSearchCountQueryExpanderPlugins(): array
     {
         return [
@@ -199,6 +207,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface|\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteCatalogSearchResultFormatterPlugins(): array
     {
         return [
@@ -209,6 +218,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>|array<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteCatalogSearchQueryExpanderPlugins(): array
     {
         return [
@@ -222,6 +232,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<string, array<\Spryker\Client\Catalog\Dependency\Plugin\FacetConfigTransferBuilderPluginInterface>>
      */
+    #[\Override]
     protected function getFacetConfigTransferBuilderPluginVariants(): array
     {
         return [
@@ -239,6 +250,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\QueryInterface>
      */
+    #[\Override]
     protected function createCatalogSearchQueryPluginVariants(): array
     {
         return [
@@ -251,6 +263,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\QueryInterface>
      */
+    #[\Override]
     protected function createSuggestionQueryPluginVariants(): array
     {
         return [
@@ -261,6 +274,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<string, array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>>
      */
+    #[\Override]
     protected function createProductConcreteCatalogSearchResultFormatterPluginVariants(): array
     {
         return [
@@ -273,6 +287,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<string, array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>>
      */
+    #[\Override]
     protected function createSuggestionResultFormatterPluginVariants(): array
     {
         return [
@@ -290,6 +305,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<string, array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>>
      */
+    #[\Override]
     protected function createCatalogSearchCountQueryExpanderPluginVariants(): array
     {
         return [
@@ -304,6 +320,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\QueryInterface>
      */
+    #[\Override]
     protected function createProductConcreteCatalogSearchQueryPluginVariants(): array
     {
         return [
@@ -314,6 +331,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<string, array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>>
      */
+    #[\Override]
     protected function createCatalogSearchQueryExpanderPluginVariants(): array
     {
         return [
@@ -328,6 +346,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
     /**
      * @return array<string, array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>>
      */
+    #[\Override]
     protected function createCatalogSearchResultFormatterPluginVariants(): array
     {
         return [
@@ -349,6 +368,7 @@ class CatalogDependencyProvider extends SprykerCatalogDependencyProvider
      *
      * @return list<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchResultCountPluginInterface>
      */
+    #[\Override]
     protected function getSearchResultCountPlugins(): array
     {
         return [

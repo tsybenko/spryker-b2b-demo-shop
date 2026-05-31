@@ -15,6 +15,7 @@ class SynchronizationConfig extends SprykerSynchronizationConfig
 {
     public const DEFAULT_SYNCHRONIZATION_POOL_NAME = 'synchronizationPool';
 
+    #[\Override]
     public function isRepositorySyncExportPropelInstancePoolingDisabled(): bool
     {
         return true;

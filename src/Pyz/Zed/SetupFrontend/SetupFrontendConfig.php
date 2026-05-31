@@ -16,6 +16,7 @@ class SetupFrontendConfig extends SprykerSetupFrontendConfig
     /**
      * @api
      */
+    #[\Override]
     public function getProjectInstallCommand(): string
     {
         return 'npm ci --prefer-offline --legacy-peer-deps';

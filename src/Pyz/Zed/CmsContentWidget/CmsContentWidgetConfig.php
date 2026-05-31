@@ -24,6 +24,7 @@ class CmsContentWidgetConfig extends SprykerCmsContentConfig
      *
      * @return array<\Spryker\Shared\CmsContentWidget\Dependency\CmsContentWidgetConfigurationProviderInterface>
      */
+    #[\Override]
     public function getCmsContentWidgetConfigurationProviders()
     {
         return [

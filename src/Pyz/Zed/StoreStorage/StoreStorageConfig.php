@@ -22,6 +22,7 @@ use Spryker\Zed\StoreStorage\StoreStorageConfig as SprykerStoreStorageConfig;
 
 class StoreStorageConfig extends SprykerStoreStorageConfig
 {
+    #[\Override]
     public function getStoreSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
@@ -30,6 +31,7 @@ class StoreStorageConfig extends SprykerStoreStorageConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getStoreCreationResourcesToReSync(): array
     {
         return [

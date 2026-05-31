@@ -38,6 +38,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
 
     public const FACADE_NEWSLETTER = 'newsletter facade';
 
+    #[\Override]
     public function provideCommunicationLayerDependencies(Container $container): Container
     {
         $container = parent::provideCommunicationLayerDependencies($container);
@@ -68,6 +69,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Zed\Customer\Dependency\Plugin\CustomerAnonymizerPluginInterface>
      */
+    #[\Override]
     protected function getCustomerAnonymizerPlugins(): array
     {
         return [
@@ -82,6 +84,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Zed\Customer\Dependency\Plugin\CustomerTransferExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCustomerTransferExpanderPlugins(): array
     {
         return [
@@ -102,6 +105,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CustomerExtension\Dependency\Plugin\PostCustomerRegistrationPluginInterface>
      */
+    #[\Override]
     protected function getPostCustomerRegistrationPlugins(): array
     {
         return [
@@ -112,6 +116,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CustomerExtension\Dependency\Plugin\CustomerTableActionExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCustomerTableActionExpanderPlugins(): array
     {
         return [
@@ -124,6 +129,7 @@ class CustomerDependencyProvider extends SprykerCustomerDependencyProvider
     /**
      * @return array<\Spryker\Zed\CustomerExtension\Dependency\Plugin\CustomerPreUpdatePluginInterface>
      */
+    #[\Override]
     protected function getCustomerPreUpdatePlugins(): array
     {
         return [

@@ -17,6 +17,7 @@ class MonitoringDependencyProvider extends SprykerMonitoringDependencyProvider
     /**
      * @return array<\Spryker\Service\MonitoringExtension\Dependency\Plugin\MonitoringExtensionPluginInterface>
      */
+    #[\Override]
     protected function getMonitoringExtensions(): array
     {
         return [

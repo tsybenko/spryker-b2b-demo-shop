@@ -17,6 +17,7 @@ class PriceProductMerchantRelationshipStorageDependencyProvider extends SprykerP
     /**
      * @return array<\Spryker\Zed\PriceProductMerchantRelationshipStorageExtension\Dependency\Plugin\PriceProductMerchantRelationshipStorageFilterPluginInterface>
      */
+    #[\Override]
     protected function getPriceProductMerchantRelationshipStorageFilterPlugins(): array
     {
         return [

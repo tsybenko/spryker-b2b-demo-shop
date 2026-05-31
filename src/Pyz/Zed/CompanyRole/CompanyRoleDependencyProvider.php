@@ -18,6 +18,7 @@ class CompanyRoleDependencyProvider extends SprykerCompanyRoleDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyRoleExtension\Dependency\Plugin\CompanyRolePostSavePluginInterface>
      */
+    #[\Override]
     protected function getCompanyRolePostSavePlugins(): array
     {
         return [

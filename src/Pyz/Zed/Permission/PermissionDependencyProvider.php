@@ -35,6 +35,7 @@ class PermissionDependencyProvider extends SprykerPermissionDependencyProvider
     /**
      * @return array<\Spryker\Zed\PermissionExtension\Dependency\Plugin\PermissionStoragePluginInterface>
      */
+    #[\Override]
     protected function getPermissionStoragePlugins(): array
     {
         return [
@@ -47,6 +48,7 @@ class PermissionDependencyProvider extends SprykerPermissionDependencyProvider
     /**
      * @return array<\Spryker\Shared\PermissionExtension\Dependency\Plugin\PermissionPluginInterface>
      */
+    #[\Override]
     protected function getPermissionPlugins(): array
     {
         return [

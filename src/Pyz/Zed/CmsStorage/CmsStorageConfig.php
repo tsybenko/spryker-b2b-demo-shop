@@ -15,11 +15,13 @@ use Spryker\Zed\CmsStorage\CmsStorageConfig as SprykerCmsStorageConfig;
 
 class CmsStorageConfig extends SprykerCmsStorageConfig
 {
+    #[\Override]
     public function getCmsPageSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

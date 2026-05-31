@@ -49,6 +49,7 @@ class ProductOptionPriceWriterStep extends PublishAwareStep implements DataImpor
      *
      * @throws \Pyz\Zed\DataImport\Business\Exception\InvalidDataException
      */
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $productOptionValueEntity = SpyProductOptionValueQuery::create()

@@ -58,6 +58,7 @@ class TwigDependencyProvider extends SprykerTwigDependencyProvider
     /**
      * @return array<\Spryker\Shared\TwigExtension\Dependency\Plugin\TwigPluginInterface>
      */
+    #[\Override]
     protected function getTwigPlugins(): array
     {
         return [
@@ -109,6 +110,7 @@ class TwigDependencyProvider extends SprykerTwigDependencyProvider
     /**
      * @return array<\Spryker\Shared\TwigExtension\Dependency\Plugin\TwigLoaderPluginInterface>
      */
+    #[\Override]
     protected function getTwigLoaderPlugins(): array
     {
         $plugins = [
@@ -128,6 +130,7 @@ class TwigDependencyProvider extends SprykerTwigDependencyProvider
     /**
      * @return array<\Spryker\Shared\TwigExtension\Dependency\Plugin\TwigPluginInterface>
      */
+    #[\Override]
     protected function getTwigGatewayPlugins(): array
     {
         return [

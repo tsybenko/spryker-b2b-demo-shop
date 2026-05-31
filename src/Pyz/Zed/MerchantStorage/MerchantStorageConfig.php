@@ -14,6 +14,7 @@ use Spryker\Zed\MerchantStorage\MerchantStorageConfig as BaseMerchantStorageConf
 
 class MerchantStorageConfig extends BaseMerchantStorageConfig
 {
+    #[\Override]
     public function getMerchantSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;

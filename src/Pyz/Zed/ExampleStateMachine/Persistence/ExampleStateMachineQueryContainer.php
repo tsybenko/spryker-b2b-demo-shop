@@ -22,6 +22,7 @@ class ExampleStateMachineQueryContainer extends AbstractQueryContainer implement
     /**
      * @param array<int> $stateIds
      */
+    #[\Override]
     public function queryStateMachineItemsByStateIds(array $stateIds = []): PyzExampleStateMachineItemQuery
     {
           return $this->getFactory()
@@ -32,6 +33,7 @@ class ExampleStateMachineQueryContainer extends AbstractQueryContainer implement
     /**
      * @return \Propel\Runtime\Collection\ObjectCollection<\Orm\Zed\ExampleStateMachine\Persistence\PyzExampleStateMachineItem>
      */
+    #[\Override]
     public function queryAllStateMachineItems(): ObjectCollection
     {
         /** @phpstan-var \Propel\Runtime\Collection\ObjectCollection<\Orm\Zed\ExampleStateMachine\Persistence\PyzExampleStateMachineItem> */
@@ -40,6 +42,7 @@ class ExampleStateMachineQueryContainer extends AbstractQueryContainer implement
             ->find();
     }
 
+    #[\Override]
     public function queryExampleStateMachineItemByIdStateMachineItem(int $idStateMachineItem): PyzExampleStateMachineItemQuery
     {
         return $this->getFactory()

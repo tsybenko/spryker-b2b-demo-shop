@@ -18,6 +18,7 @@ class ProductAlternativeStorageDependencyProvider extends SprykerProductAlternat
     /**
      * @return array<\Spryker\Client\ProductAlternativeStorageExtension\Dependency\Plugin\AlternativeProductApplicablePluginInterface>
      */
+    #[\Override]
     protected function getAlternativeProductApplicableCheckPlugins(): array
     {
         return [

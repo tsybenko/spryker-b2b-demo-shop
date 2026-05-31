@@ -23,6 +23,7 @@ class MerchantRelationshipDependencyProvider extends SprykerMerchantRelationship
     /**
      * @return array<\Spryker\Zed\MerchantRelationshipExtension\Dependency\Plugin\MerchantRelationshipPreDeletePluginInterface>
      */
+    #[\Override]
     protected function getMerchantRelationshipPreDeletePlugins(): array
     {
         return [
@@ -34,6 +35,7 @@ class MerchantRelationshipDependencyProvider extends SprykerMerchantRelationship
     /**
      * @return array<\Spryker\Zed\MerchantRelationshipExtension\Dependency\Plugin\MerchantRelationshipPostCreatePluginInterface>
      */
+    #[\Override]
     protected function getMerchantRelationshipPostCreatePlugins(): array
     {
         return [
@@ -45,6 +47,7 @@ class MerchantRelationshipDependencyProvider extends SprykerMerchantRelationship
     /**
      * @return array<\Spryker\Zed\MerchantRelationshipExtension\Dependency\Plugin\MerchantRelationshipPostUpdatePluginInterface>
      */
+    #[\Override]
     protected function getMerchantRelationshipPostUpdatePlugins(): array
     {
         return [
@@ -55,6 +58,7 @@ class MerchantRelationshipDependencyProvider extends SprykerMerchantRelationship
     /**
      * @return array<\Spryker\Zed\MerchantRelationshipExtension\Dependency\Plugin\MerchantRelationshipExpanderPluginInterface>
      */
+    #[\Override]
     protected function getMerchantRelationshipExpanderPlugins(): array
     {
         return [

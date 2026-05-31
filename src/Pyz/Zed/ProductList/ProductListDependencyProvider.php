@@ -20,6 +20,7 @@ class ProductListDependencyProvider extends SprykerProductListDependencyProvider
     /**
      * @return array<\Spryker\Zed\ProductListExtension\Dependency\Plugin\ProductListPreCreatePluginInterface>
      */
+    #[\Override]
     protected function getProductListPreCreatePlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class ProductListDependencyProvider extends SprykerProductListDependencyProvider
     /**
      * @return array<\Spryker\Zed\ProductListExtension\Dependency\Plugin\ProductListPreUpdatePluginInterface>
      */
+    #[\Override]
     protected function getProductListPreUpdatePlugins(): array
     {
         return [
@@ -40,6 +42,7 @@ class ProductListDependencyProvider extends SprykerProductListDependencyProvider
     /**
      * @return array<\Spryker\Zed\ProductListExtension\Dependency\Plugin\ProductListDeletePreCheckPluginInterface>
      */
+    #[\Override]
     protected function getProductListDeletePreCheckPlugins(): array
     {
         return [

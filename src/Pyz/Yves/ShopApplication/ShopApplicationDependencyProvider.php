@@ -182,6 +182,7 @@ class ShopApplicationDependencyProvider extends SprykerShopApplicationDependency
     /**
      * @return array<string>
      */
+    #[\Override]
     protected function getGlobalWidgets(): array
     {
         return [
@@ -329,6 +330,7 @@ class ShopApplicationDependencyProvider extends SprykerShopApplicationDependency
     /**
      * @return array<\SprykerShop\Yves\ShopApplicationExtension\Dependency\Plugin\WidgetCacheKeyGeneratorStrategyPluginInterface>
      */
+    #[\Override]
     protected function getWidgetCacheKeyGeneratorStrategyPlugins(): array
     {
         return [
@@ -343,6 +345,7 @@ class ShopApplicationDependencyProvider extends SprykerShopApplicationDependency
     /**
      * @return array<\SprykerShop\Yves\ShopApplicationExtension\Dependency\Plugin\FilterControllerEventHandlerPluginInterface>
      */
+    #[\Override]
     protected function getFilterControllerEventSubscriberPlugins(): array
     {
         return [
@@ -356,6 +359,7 @@ class ShopApplicationDependencyProvider extends SprykerShopApplicationDependency
     /**
      * @return array<\Spryker\Shared\ApplicationExtension\Dependency\Plugin\ApplicationPluginInterface>
      */
+    #[\Override]
     protected function getApplicationPlugins(): array
     {
         $applicationPlugins = [

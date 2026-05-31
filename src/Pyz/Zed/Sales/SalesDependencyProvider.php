@@ -97,6 +97,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderExpanderPreSavePluginInterface>
      */
+    #[\Override]
     protected function getOrderExpanderPreSavePlugins(): array
     {
         return [
@@ -108,6 +109,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderExpanderPluginInterface>
      */
+    #[\Override]
     protected function getOrderHydrationPlugins(): array
     {
         return [
@@ -132,6 +134,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderItemExpanderPreSavePluginInterface>
      */
+    #[\Override]
     protected function getOrderItemExpanderPreSavePlugins(): array
     {
         return [
@@ -146,6 +149,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\ItemTransformerStrategyPluginInterface>
      */
+    #[\Override]
     public function getItemTransformerStrategyPlugins(): array
     {
         return [
@@ -157,6 +161,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\SalesTablePluginInterface>
      */
+    #[\Override]
     protected function getSalesTablePlugins(): array
     {
         return [
@@ -167,6 +172,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderPostSavePluginInterface>
      */
+    #[\Override]
     protected function getOrderPostSavePlugins(): array
     {
         return [
@@ -181,6 +187,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return list<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderPostSavePluginInterface>
      */
+    #[\Override]
     protected function getOrderPostSavePluginsForOrderAmendment(): array
     {
         return [
@@ -195,6 +202,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\ItemPreTransformerPluginInterface>
      */
+    #[\Override]
     protected function getItemPreTransformerPlugins(): array
     {
         return [
@@ -205,6 +213,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\UniqueOrderItemsExpanderPluginInterface>
      */
+    #[\Override]
     protected function getUniqueOrderItemsExpanderPlugins(): array
     {
         return [
@@ -215,6 +224,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderItemExpanderPluginInterface>
      */
+    #[\Override]
     protected function getOrderItemExpanderPlugins(): array
     {
         return [
@@ -239,6 +249,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\SearchOrderExpanderPluginInterface>
      */
+    #[\Override]
     protected function getSearchOrderExpanderPlugins(): array
     {
         return [
@@ -252,6 +263,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\SearchOrderQueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getOrderSearchQueryExpanderPlugins(): array
     {
         return [
@@ -267,6 +279,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\CustomerOrderAccessCheckPluginInterface>
      */
+    #[\Override]
     protected function getCustomerOrderAccessCheckPlugins(): array
     {
         return [
@@ -278,6 +291,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return array<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderItemsPostSavePluginInterface>
      */
+    #[\Override]
     protected function getOrderItemsPostSavePlugins(): array
     {
         return [
@@ -291,6 +305,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return list<\Spryker\Zed\SalesExtension\Dependency\Plugin\SalesExpensePreDeletePluginInterface>
      */
+    #[\Override]
     protected function getSalesExpensePreDeletePlugins(): array
     {
         return [
@@ -301,6 +316,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return list<\Spryker\Zed\SalesExtension\Dependency\Plugin\SalesOrderItemCollectionPreDeletePluginInterface>
      */
+    #[\Override]
     protected function getSalesOrderItemCollectionPreDeletePlugins(): array
     {
         return [
@@ -318,6 +334,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return list<\Spryker\Zed\SalesExtension\Dependency\Plugin\SalesOrderItemCollectionPostUpdatePluginInterface>
      */
+    #[\Override]
     protected function getOrderItemCollectionPostUpdatePlugins(): array
     {
         return [
@@ -331,6 +348,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return list<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderItemInitialStateProviderPluginInterface>
      */
+    #[\Override]
     protected function getOrderItemInitialStateProviderPlugins(): array
     {
         return [
@@ -341,6 +359,7 @@ class SalesDependencyProvider extends SprykerSalesDependencyProvider
     /**
      * @return list<\Spryker\Zed\SalesExtension\Dependency\Plugin\OrderItemInitialStateProviderPluginInterface>
      */
+    #[\Override]
     protected function getOrderItemInitialStateProviderPluginsForOrderAmendment(): array
     {
         return [

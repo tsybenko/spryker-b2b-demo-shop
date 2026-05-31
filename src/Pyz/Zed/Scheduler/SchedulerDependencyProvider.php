@@ -19,6 +19,7 @@ class SchedulerDependencyProvider extends SprykerSchedulerDependencyProvider
     /**
      * @return array<\Spryker\Zed\SchedulerExtension\Dependency\Plugin\ScheduleReaderPluginInterface>
      */
+    #[\Override]
     protected function getScheduleReaderPlugins(): array
     {
         return [
@@ -29,6 +30,7 @@ class SchedulerDependencyProvider extends SprykerSchedulerDependencyProvider
     /**
      * @return array<\Spryker\Zed\SchedulerExtension\Dependency\Plugin\SchedulerAdapterPluginInterface>
      */
+    #[\Override]
     protected function getSchedulerAdapterPlugins(): array
     {
         return [

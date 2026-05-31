@@ -17,6 +17,7 @@ class CommentWidgetDependencyProvider extends SprykerShopCommentDependencyProvid
     /**
      * @return array<\SprykerShop\Yves\CommentWidgetExtension\Dependency\Plugin\CommentThreadAfterOperationStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCommentThreadAfterOperationStrategyPlugins(): array
     {
         return [

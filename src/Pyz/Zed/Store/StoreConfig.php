@@ -13,6 +13,7 @@ use Spryker\Zed\Store\StoreConfig as SprykerStoreConfig;
 
 class StoreConfig extends SprykerStoreConfig
 {
+    #[\Override]
     public function isMultiStorePerZedEnabled(): bool
     {
         return true;

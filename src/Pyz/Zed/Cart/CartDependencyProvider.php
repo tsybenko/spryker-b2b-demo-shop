@@ -98,6 +98,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\ItemExpanderPluginInterface>
      */
+    #[\Override]
     protected function getExpanderPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -134,6 +135,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return list<\Spryker\Zed\CartExtension\Dependency\Plugin\ItemExpanderPluginInterface>
      */
+    #[\Override]
     protected function getExpanderPluginsForOrderAmendment(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -171,6 +173,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\CartChangeTransferNormalizerPluginInterface>
      */
+    #[\Override]
     protected function getCartBeforePreCheckNormalizerPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -183,6 +186,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\CartPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCartPreCheckPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -210,6 +214,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
     /**
      * @return list<\Spryker\Zed\CartExtension\Dependency\Plugin\CartPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCartPreCheckPluginsForOrderAmendment(): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -239,6 +244,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\CartOperationPostSavePluginInterface>
      */
+    #[\Override]
     protected function getPostSavePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -257,6 +263,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\PreReloadItemsPluginInterface>
      */
+    #[\Override]
     protected function getPreReloadPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -277,6 +284,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return list<\Spryker\Zed\CartExtension\Dependency\Plugin\PreReloadItemsPluginInterface>
      */
+    #[\Override]
     protected function getPreReloadPluginsForOrderAmendment(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -294,6 +302,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\PostReloadItemsPluginInterface>
      */
+    #[\Override]
     protected function getPostReloadItemsPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -306,6 +315,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\CartTerminationPluginInterface>
      */
+    #[\Override]
     protected function getTerminationPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -319,6 +329,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\CartRemovalPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCartRemovalPreCheckPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -331,6 +342,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\QuoteChangeObserverPluginInterface>
      */
+    #[\Override]
     protected function getQuoteChangeObserverPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -344,6 +356,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\CartOperationStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCartAddItemStrategyPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -356,6 +369,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\CartOperationStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCartRemoveItemStrategyPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -366,6 +380,7 @@ class CartDependencyProvider extends SprykerCartDependencyProvider
     /**
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\QuoteLockPreResetPluginInterface>
      */
+    #[\Override]
     protected function getQuoteLockPreResetPlugins(): array
     {
         return [

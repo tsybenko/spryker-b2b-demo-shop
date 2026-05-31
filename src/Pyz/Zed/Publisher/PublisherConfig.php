@@ -14,6 +14,7 @@ use Spryker\Zed\Publisher\PublisherConfig as SprykerPublisherConfig;
 
 class PublisherConfig extends SprykerPublisherConfig
 {
+    #[\Override]
     public function getPublishQueueName(): ?string
     {
         return SharedPublisherConfig::PUBLISH_QUEUE;

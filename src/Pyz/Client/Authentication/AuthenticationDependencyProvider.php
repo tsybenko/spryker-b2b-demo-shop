@@ -17,6 +17,7 @@ class AuthenticationDependencyProvider extends SprykerAuthenticationDependencyPr
     /**
      * @return array<\Spryker\Shared\AuthenticationExtension\Dependency\Plugin\AuthenticationServerPluginInterface>
      */
+    #[\Override]
     protected function getAuthenticationServerPlugins(): array
     {
         return [

@@ -18,6 +18,7 @@ class ProductSetPageSearchDependencyProvider extends SprykerProductSetPageSearch
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface|\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function getProductSetListResultFormatterPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class ProductSetPageSearchDependencyProvider extends SprykerProductSetPageSearch
     /**
      * @return array<\Spryker\Client\Kernel\AbstractPlugin>
      */
+    #[\Override]
     protected function getProductSetListQueryExpanderPlugins(): array
     {
         return [

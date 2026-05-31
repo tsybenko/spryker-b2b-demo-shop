@@ -19,6 +19,7 @@ class ProductGroupWidgetDependencyProvider extends SprykerShopProductGroupWidget
     /**
      * @return array<\SprykerShop\Yves\ProductGroupWidgetExtension\Dependency\Plugin\ProductViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductViewExpanderPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class ProductGroupWidgetDependencyProvider extends SprykerShopProductGroupWidget
     /**
      * @return array<\SprykerShop\Yves\ProductGroupWidgetExtension\Dependency\Plugin\ProductViewBulkExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductViewBulkExpanderPlugins(): array
     {
         return [

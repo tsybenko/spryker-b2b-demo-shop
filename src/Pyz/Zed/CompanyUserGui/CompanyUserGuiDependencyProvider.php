@@ -28,6 +28,7 @@ class CompanyUserGuiDependencyProvider extends SprykerCompanyUserGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\CompanyUserGuiExtension\Dependency\Plugin\CompanyUserTableConfigExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserTableConfigExpanderPlugins(): array
     {
         return [
@@ -39,6 +40,7 @@ class CompanyUserGuiDependencyProvider extends SprykerCompanyUserGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\CompanyUserGuiExtension\Dependency\Plugin\CompanyUserTablePrepareDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserTablePrepareDataExpanderPlugins(): array
     {
         return [
@@ -50,6 +52,7 @@ class CompanyUserGuiDependencyProvider extends SprykerCompanyUserGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\CompanyUserGuiExtension\Dependency\Plugin\CompanyUserFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserFormExpanderPlugins(): array
     {
         return [
@@ -63,6 +66,7 @@ class CompanyUserGuiDependencyProvider extends SprykerCompanyUserGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\CompanyUserGuiExtension\Dependency\Plugin\CompanyUserAttachCustomerFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserAttachCustomerFormExpanderPlugins(): array
     {
         return [
@@ -74,6 +78,7 @@ class CompanyUserGuiDependencyProvider extends SprykerCompanyUserGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\CompanyUserGuiExtension\Dependency\Plugin\CompanyUserTableActionExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserTableActionExpanderPlugins(): array
     {
         return [
@@ -81,6 +86,7 @@ class CompanyUserGuiDependencyProvider extends SprykerCompanyUserGuiDependencyPr
         ];
     }
 
+    #[\Override]
     protected function getCompanyUserTableDeleteActionPlugin(): ?CompanyUserTableDeleteActionPluginInterface
     {
         return new BusinessOnBehalfCompanyUserTableDeleteActionPlugin();

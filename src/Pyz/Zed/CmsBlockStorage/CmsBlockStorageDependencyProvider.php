@@ -17,6 +17,7 @@ class CmsBlockStorageDependencyProvider extends SprykerCmsBlockStorageDependency
     /**
      * @return array<\Spryker\Zed\CmsBlockStorage\Dependency\Plugin\CmsBlockStorageDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getContentWidgetDataExpanderPlugins(): array
     {
         return [

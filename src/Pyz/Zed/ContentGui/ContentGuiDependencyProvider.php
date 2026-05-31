@@ -26,6 +26,7 @@ class ContentGuiDependencyProvider extends SprykerContentGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\ContentGuiExtension\Dependency\Plugin\ContentPluginInterface>
      */
+    #[\Override]
     protected function getContentPlugins(): array
     {
         return [
@@ -40,6 +41,7 @@ class ContentGuiDependencyProvider extends SprykerContentGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\ContentGuiExtension\Dependency\Plugin\ContentGuiEditorPluginInterface>
      */
+    #[\Override]
     protected function getContentEditorPlugins(): array
     {
         return [

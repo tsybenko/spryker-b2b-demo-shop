@@ -24,6 +24,7 @@ class PersistentCartDependencyProvider extends SprykerPersistentCartDependencyPr
     /**
      * @return array<\Spryker\Zed\PersistentCartExtension\Dependency\Plugin\QuoteResponseExpanderPluginInterface>
      */
+    #[\Override]
     protected function getQuoteResponseExpanderPlugins(): array
     {
         return [
@@ -32,6 +33,7 @@ class PersistentCartDependencyProvider extends SprykerPersistentCartDependencyPr
         ];
     }
 
+    #[\Override]
     protected function getQuoteItemFinderPlugin(): QuoteItemFinderPluginInterface
     {
         return new BundleProductQuoteItemFinderPlugin(); #ProductBundleFeature
@@ -40,6 +42,7 @@ class PersistentCartDependencyProvider extends SprykerPersistentCartDependencyPr
     /**
      * @return array<\Spryker\Zed\PersistentCartExtension\Dependency\Plugin\CartChangeRequestExpandPluginInterface>
      */
+    #[\Override]
     protected function getRemoveItemsRequestExpanderPlugins(): array
     {
         return [
@@ -52,6 +55,7 @@ class PersistentCartDependencyProvider extends SprykerPersistentCartDependencyPr
      *
      * @return array<\Spryker\Zed\CartExtension\Dependency\Plugin\CartOperationStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCartAddItemStrategyPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -62,6 +66,7 @@ class PersistentCartDependencyProvider extends SprykerPersistentCartDependencyPr
     /**
      * @return list<\Spryker\Zed\PersistentCartExtension\Dependency\Plugin\QuotePostMergePluginInterface>
      */
+    #[\Override]
     protected function getQuotePostMergePlugins(): array
     {
         return [

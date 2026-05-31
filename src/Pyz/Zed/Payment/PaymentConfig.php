@@ -30,6 +30,7 @@ class PaymentConfig extends SprykerPaymentConfig
   *
   * @return array<mixed>
   */
+    #[\Override]
     public function getQuoteFieldsForForeignPayment(): array
     {
         return array_merge_recursive(parent::getQuoteFieldsForForeignPayment(), [

@@ -17,6 +17,7 @@ class SecurityGuiDependencyProvider extends SprykerSecurityGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\SecurityGuiExtension\Dependency\Plugin\AuthenticationHandlerPluginInterface>
      */
+    #[\Override]
     protected function getUserAuthenticationHandlerPlugins(): array
     {
         return [

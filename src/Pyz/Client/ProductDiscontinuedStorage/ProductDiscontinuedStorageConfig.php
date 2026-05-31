@@ -13,6 +13,7 @@ use Spryker\Client\ProductDiscontinuedStorage\ProductDiscontinuedStorageConfig a
 
 class ProductDiscontinuedStorageConfig extends SprykerProductDiscontinuedStorageConfig
 {
+    #[\Override]
     public function isOnlyDiscontinuedVariantAttributesPostfixEnabled(): bool
     {
         return true;

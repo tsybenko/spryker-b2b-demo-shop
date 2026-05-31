@@ -20,6 +20,7 @@ class ProductImageConfig extends SprykerProductImageConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isProductImageAlternativeTextEnabled(): bool
     {
         return true;

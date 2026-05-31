@@ -16,6 +16,7 @@ use Twig\Environment;
 
 class ContentProductWidgetFactory extends SprykerShopContentProductWidgetFactory
 {
+    #[\Override]
     public function createContentProductAbstractListTwigFunctionProvider(Environment $twig, string $localeName): TwigFunctionProvider
     {
         return new ContentProductAbstractListTwigFunctionProvider(

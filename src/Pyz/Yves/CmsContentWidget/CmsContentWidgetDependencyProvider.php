@@ -27,6 +27,7 @@ class CmsContentWidgetDependencyProvider extends SprykerCmsContentWidgetDependen
      *
      * @return array<\Spryker\Yves\CmsContentWidget\Dependency\CmsContentWidgetPluginInterface>
      */
+    #[\Override]
     public function getCmsContentWidgetPlugins()
     {
         return [

@@ -21,6 +21,7 @@ class SalesOrderThresholdGuiDependencyProvider extends SprykerSalesOrderThreshol
     /**
      * @return array<\Spryker\Zed\SalesOrderThresholdGuiExtension\Dependency\Plugin\SalesOrderThresholdFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getSalesOrderThresholdFormExpanderPlugins(): array
     {
         return [

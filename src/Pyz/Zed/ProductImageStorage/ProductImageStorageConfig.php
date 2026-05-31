@@ -15,16 +15,19 @@ use Spryker\Zed\ProductImageStorage\ProductImageStorageConfig as SprykerProductI
 
 class ProductImageStorageConfig extends SprykerProductImageStorageConfig
 {
+    #[\Override]
     public function getProductImageSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductImageAbstractEventQueueName(): ?string
     {
         return SprykerSharedProductImageStorageConfig::PUBLISH_PRODUCT_ABSTRACT_IMAGE;
     }
 
+    #[\Override]
     public function getProductImageConcreteEventQueueName(): ?string
     {
         return SprykerSharedProductImageStorageConfig::PUBLISH_PRODUCT_CONCRETE_IMAGE;

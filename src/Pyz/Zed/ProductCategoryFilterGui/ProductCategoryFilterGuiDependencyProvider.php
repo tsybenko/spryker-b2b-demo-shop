@@ -17,6 +17,7 @@ class ProductCategoryFilterGuiDependencyProvider extends SprykerProductCategoryF
     /**
      * @return array<\Spryker\Zed\ProductCategoryFilterGuiExtension\Dependency\Plugin\ProductCategoryListActionViewDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductCategoryListActionViewDataExpanderPlugins(): array
     {
         return [

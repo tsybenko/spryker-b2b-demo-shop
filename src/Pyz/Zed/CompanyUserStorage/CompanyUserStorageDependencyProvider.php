@@ -17,6 +17,7 @@ class CompanyUserStorageDependencyProvider extends SprykerCompanyUserStorageDepe
     /**
      * @return array<\Spryker\Zed\CompanyUserStorageExtension\Dependency\Plugin\CompanyUserStorageExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserStorageExpanderPlugins(): array
     {
         return [

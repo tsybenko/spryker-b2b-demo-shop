@@ -22,6 +22,7 @@ class OrdersRestApiDependencyProvider extends SprykerOrdersRestApiDependencyProv
     /**
      * @return array<\Spryker\Glue\OrdersRestApiExtension\Dependency\Plugin\RestOrderItemsAttributesMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestOrderItemsAttributesMapperPlugins(): array
     {
         return [
@@ -35,6 +36,7 @@ class OrdersRestApiDependencyProvider extends SprykerOrdersRestApiDependencyProv
     /**
      * @return array<\Spryker\Glue\OrdersRestApiExtension\Dependency\Plugin\RestOrderDetailsAttributesMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestOrderDetailsAttributesMapperPlugins(): array
     {
         return [

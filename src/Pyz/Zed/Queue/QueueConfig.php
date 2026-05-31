@@ -23,6 +23,7 @@ class QueueConfig extends SprykerQueueConfig
     /**
      * @return array<int>
      */
+    #[\Override]
     public function getSignalsForGracefulWorkerShutdown(): array
     {
         return [
@@ -36,6 +37,7 @@ class QueueConfig extends SprykerQueueConfig
     /**
      * @return array<string, mixed>
      */
+    #[\Override]
     protected function getQueueReceiverOptions(): array
     {
         return [
@@ -54,6 +56,7 @@ class QueueConfig extends SprykerQueueConfig
     /**
      * @return array<string, mixed>
      */
+    #[\Override]
     protected function getMessageCheckOptions(): array
     {
         return [

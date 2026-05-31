@@ -20,6 +20,7 @@ class ProductListGuiDependencyProvider extends SprykerProductListGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\ProductListGuiExtension\Dependency\Plugin\ProductListTopButtonsExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductListTopButtonsExpanderPlugins(): array
     {
         return [
@@ -31,6 +32,7 @@ class ProductListGuiDependencyProvider extends SprykerProductListGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\ProductListGuiExtension\Dependency\Plugin\ProductListUsedByTableExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductListUsedByTableExpanderPlugins(): array
     {
         return [

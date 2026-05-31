@@ -38,6 +38,7 @@ class OmsDependencyProvider extends SprykerOmsDependencyProvider
 {
     public const FACADE_TRANSLATOR = 'FACADE_TRANSLATOR';
 
+    #[\Override]
     public function provideBusinessLayerDependencies(Container $container): Container
     {
         $container = parent::provideBusinessLayerDependencies($container);
@@ -49,6 +50,7 @@ class OmsDependencyProvider extends SprykerOmsDependencyProvider
     /**
      * @return array<\Spryker\Zed\OmsExtension\Dependency\Plugin\ReservationPostSaveTerminationAwareStrategyPluginInterface>
      */
+    #[\Override]
     protected function getReservationPostSaveTerminationAwareStrategyPlugins(): array
     {
         return [
@@ -64,6 +66,7 @@ class OmsDependencyProvider extends SprykerOmsDependencyProvider
      *
      * @return array<\Spryker\Zed\OmsExtension\Dependency\Plugin\OmsOrderMailExpanderPluginInterface>
      */
+    #[\Override]
     protected function getOmsOrderMailExpanderPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -76,6 +79,7 @@ class OmsDependencyProvider extends SprykerOmsDependencyProvider
      *
      * @return array<\Spryker\Zed\OmsExtension\Dependency\Plugin\OmsManualEventGrouperPluginInterface>
      */
+    #[\Override]
     protected function getOmsManualEventGrouperPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -86,6 +90,7 @@ class OmsDependencyProvider extends SprykerOmsDependencyProvider
     /**
      * @return array<\Spryker\Zed\OmsExtension\Dependency\Plugin\OmsReservationAggregationPluginInterface>
      */
+    #[\Override]
     protected function getOmsReservationAggregationPlugins(): array
     {
         return [
@@ -93,6 +98,7 @@ class OmsDependencyProvider extends SprykerOmsDependencyProvider
         ];
     }
 
+    #[\Override]
     public function provideCommunicationLayerDependencies(Container $container): Container
     {
         $container = parent::provideCommunicationLayerDependencies($container);
@@ -113,6 +119,7 @@ class OmsDependencyProvider extends SprykerOmsDependencyProvider
     /**
      * @return array<\Spryker\Zed\OmsExtension\Dependency\Plugin\TimeoutProcessorPluginInterface>
      */
+    #[\Override]
     protected function getTimeoutProcessorPlugins(): array
     {
         return [
@@ -123,6 +130,7 @@ class OmsDependencyProvider extends SprykerOmsDependencyProvider
     /**
      * @return array<\Spryker\Zed\OmsExtension\Dependency\Plugin\OmsEventTriggeredListenerPluginInterface>
      */
+    #[\Override]
     protected function getOmsEventTriggeredListenerPlugins(): array
     {
         return [

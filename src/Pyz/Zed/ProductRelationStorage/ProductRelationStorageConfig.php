@@ -15,11 +15,13 @@ use Spryker\Zed\ProductRelationStorage\ProductRelationStorageConfig as SprykerPr
 
 class ProductRelationStorageConfig extends SprykerProductRelationStorageConfig
 {
+    #[\Override]
     public function getProductAbstractRelationSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductRelationEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

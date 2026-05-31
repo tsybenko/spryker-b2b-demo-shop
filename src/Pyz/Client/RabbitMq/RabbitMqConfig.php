@@ -61,6 +61,7 @@ class RabbitMqConfig extends SprykerRabbitMqConfig
     /**
      * @return array<string, array<int, string>>
      */
+    #[\Override]
     public function getQueuePools(): array
     {
         return [
@@ -68,6 +69,7 @@ class RabbitMqConfig extends SprykerRabbitMqConfig
         ];
     }
 
+    #[\Override]
     public function getDefaultLocaleCode(): ?string
     {
         return 'en_US';
@@ -83,6 +85,7 @@ class RabbitMqConfig extends SprykerRabbitMqConfig
      *
      * @return array<mixed>
      */
+    #[\Override]
     protected function getQueueConfiguration(): array
     {
         return array_merge(
@@ -166,6 +169,7 @@ class RabbitMqConfig extends SprykerRabbitMqConfig
         ];
     }
 
+    #[\Override]
     protected function getDefaultBoundQueueNamePrefix(): string
     {
         return 'error';

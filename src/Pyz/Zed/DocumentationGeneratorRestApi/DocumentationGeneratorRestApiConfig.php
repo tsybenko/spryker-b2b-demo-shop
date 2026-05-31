@@ -13,6 +13,7 @@ use Spryker\Zed\DocumentationGeneratorRestApi\DocumentationGeneratorRestApiConfi
 
 class DocumentationGeneratorRestApiConfig extends SprykerDocumentationGeneratorRestApiConfig
 {
+    #[\Override]
     public function isNestedRelationshipsEnabled(): bool
     {
         return true;

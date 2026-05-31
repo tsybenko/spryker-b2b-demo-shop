@@ -30,6 +30,7 @@ class ProductReviewWriterStep extends PublishAwareStep implements DataImportStep
         $this->localeRepository = $localeRepository;
     }
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $productReviewEntity = SpyProductReviewQuery::create()

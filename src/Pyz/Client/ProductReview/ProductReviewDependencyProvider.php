@@ -23,6 +23,7 @@ class ProductReviewDependencyProvider extends SprykerProductReviewDependencyProv
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductReviewsBulkQueryExpanderPlugins(): array
     {
         return [
@@ -37,6 +38,7 @@ class ProductReviewDependencyProvider extends SprykerProductReviewDependencyProv
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface>|array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     public function getProductReviewsBulkSearchResultFormatterPlugins(): array
     {
         return [
@@ -49,6 +51,7 @@ class ProductReviewDependencyProvider extends SprykerProductReviewDependencyProv
     /**
      * @return list<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface|\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductReviewsQueryExpanderPlugins(): array
     {
         $productReviewQueryExpanderPlugins = parent::getProductReviewsQueryExpanderPlugins();

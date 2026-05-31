@@ -15,16 +15,19 @@ use Spryker\Zed\ConfigurableBundleStorage\ConfigurableBundleStorageConfig as Spr
 
 class ConfigurableBundleStorageConfig extends SprykerConfigurableBundleStorageConfig
 {
+    #[\Override]
     public function getConfigurableBundleTemplateSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getConfigurableBundleTemplateEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getConfigurableBundleTemplateImageEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

@@ -21,6 +21,7 @@ class SalesOrderAmendmentDependencyProvider extends SprykerSalesOrderAmendmentDe
     /**
      * @return list<\Spryker\Zed\SalesOrderAmendmentExtension\Dependency\Plugin\SalesOrderAmendmentValidatorRulePluginInterface>
      */
+    #[\Override]
     protected function getSalesOrderAmendmentCreateValidationRulePlugins(): array
     {
         return [
@@ -31,6 +32,7 @@ class SalesOrderAmendmentDependencyProvider extends SprykerSalesOrderAmendmentDe
     /**
      * @return list<\Spryker\Zed\SalesOrderAmendmentExtension\Dependency\Plugin\SalesOrderItemCollectorPluginInterface>
      */
+    #[\Override]
     protected function getSalesOrderItemCollectorPlugins(): array
     {
         return [

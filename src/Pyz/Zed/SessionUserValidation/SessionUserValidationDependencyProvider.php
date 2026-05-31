@@ -17,11 +17,13 @@ use Spryker\Zed\SessionUserValidationExtension\Dependency\Plugin\SessionUserVali
 
 class SessionUserValidationDependencyProvider extends SprykerSessionUserValidationDependencyProvider
 {
+    #[\Override]
     protected function getSessionUserSaverPlugin(): SessionUserSaverPluginInterface
     {
         return new SessionRedisSessionUserSaverPlugin();
     }
 
+    #[\Override]
     protected function getSessionUserValidatorPlugin(): SessionUserValidatorPluginInterface
     {
         return new SessionRedisSessionUserValidatorPlugin();

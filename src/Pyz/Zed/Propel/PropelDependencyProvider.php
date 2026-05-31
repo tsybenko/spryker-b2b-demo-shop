@@ -17,6 +17,7 @@ class PropelDependencyProvider extends SprykerPropelDependencyProvider
     /**
      * @return array<\Spryker\Zed\Propel\Dependency\Plugin\PropelSchemaElementFilterPluginInterface>
      */
+    #[\Override]
     protected function getPropelSchemaElementFilterPlugins(): array
     {
         return [

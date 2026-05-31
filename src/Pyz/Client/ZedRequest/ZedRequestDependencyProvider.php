@@ -22,6 +22,7 @@ class ZedRequestDependencyProvider extends SprykerZedRequestDependencyProvider
     /**
      * @return array<string, \Spryker\Client\ZedRequestExtension\Dependency\Plugin\MetaDataProviderPluginInterface>
      */
+    #[\Override]
     protected function getMetaDataProviderPlugins(): array
     {
         return [
@@ -34,6 +35,7 @@ class ZedRequestDependencyProvider extends SprykerZedRequestDependencyProvider
     /**
      * @return array<\Spryker\Client\ZedRequestExtension\Dependency\Plugin\HeaderExpanderPluginInterface>
      */
+    #[\Override]
     protected function getHeaderExpanderPlugins(): array
     {
         return [

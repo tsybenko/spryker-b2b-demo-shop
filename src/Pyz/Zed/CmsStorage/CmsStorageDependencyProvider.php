@@ -17,6 +17,7 @@ class CmsStorageDependencyProvider extends SprykerCmsStorageDependencyProvider
     /**
      * @return array<\Spryker\Zed\CmsExtension\Dependency\Plugin\CmsPageDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getContentWidgetDataExpander(): array
     {
         return [

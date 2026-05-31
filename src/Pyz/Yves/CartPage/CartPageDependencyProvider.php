@@ -20,6 +20,7 @@ class CartPageDependencyProvider extends SprykerCartPageDependencyProvider
     /**
      * @return array<\SprykerShop\Yves\CartPageExtension\Dependency\Plugin\CartItemTransformerPluginInterface>
      */
+    #[\Override]
     protected function getCartItemTransformerPlugins(): array
     {
         return [
@@ -31,6 +32,7 @@ class CartPageDependencyProvider extends SprykerCartPageDependencyProvider
     /**
      * @return array<\SprykerShop\Yves\CartPageExtension\Dependency\Plugin\AddToCartFormWidgetParameterExpanderPluginInterface>
      */
+    #[\Override]
     protected function getAddToCartFormWidgetParameterExpanderPlugins(): array
     {
         return [
@@ -41,6 +43,7 @@ class CartPageDependencyProvider extends SprykerCartPageDependencyProvider
     /**
      * @return array<\SprykerShop\Yves\CartPageExtension\Dependency\Plugin\MiniCartViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getMiniCartViewExpanderPlugins(): array
     {
         return [

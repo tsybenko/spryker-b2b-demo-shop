@@ -17,6 +17,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Glue\RouterExtension\Dependency\Plugin\RouterPluginInterface|\Spryker\Glue\Kernel\AbstractPlugin>
      */
+    #[\Override]
     protected function getRouterPlugins(): array
     {
         return [

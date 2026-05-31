@@ -18,6 +18,7 @@ class ProductSetWidgetDependencyProvider extends SprykerProductSetWidgetDependen
 
     public const CLIENT_PRODUCT_STORAGE = 'CLIENT_PRODUCT_STORAGE';
 
+    #[\Override]
     public function provideDependencies(Container $container): Container
     {
         $container = parent::provideDependencies($container);

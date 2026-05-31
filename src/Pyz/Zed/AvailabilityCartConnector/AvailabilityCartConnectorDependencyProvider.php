@@ -17,6 +17,7 @@ class AvailabilityCartConnectorDependencyProvider extends SprykerAbstractBundleD
     /**
      * @return array<\Spryker\Zed\AvailabilityCartConnectorExtension\Dependency\Plugin\CartItemQuantityCounterStrategyPluginInterface>
      */
+    #[\Override]
     public function getCartItemQuantityCounterStrategyPlugins(): array
     {
         return [

@@ -19,6 +19,7 @@ class QueueDependencyProvider extends BaseQueueDependencyProvider
      *
      * @return array<\Spryker\Client\Queue\Model\Adapter\AdapterInterface>
      */
+    #[\Override]
     protected function createQueueAdapters(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [

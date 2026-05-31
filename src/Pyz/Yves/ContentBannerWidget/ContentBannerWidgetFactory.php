@@ -16,6 +16,7 @@ use Twig\Environment;
 
 class ContentBannerWidgetFactory extends SprykerShopContentBannerWidgetFactory
 {
+    #[\Override]
     public function createContentBannerTwigFunctionProvider(Environment $twig, string $localeName): TwigFunctionProvider
     {
         return new ContentBannerTwigFunctionProvider(

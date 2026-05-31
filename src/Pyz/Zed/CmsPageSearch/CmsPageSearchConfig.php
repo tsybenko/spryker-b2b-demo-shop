@@ -15,11 +15,13 @@ use Spryker\Zed\CmsPageSearch\CmsPageSearchConfig as SprykerCmsPageSearchConfig;
 
 class CmsPageSearchConfig extends SprykerCmsPageSearchConfig
 {
+    #[\Override]
     public function getCmsPageSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

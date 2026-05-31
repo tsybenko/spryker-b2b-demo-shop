@@ -15,11 +15,13 @@ use Spryker\Zed\CmsBlockCategoryStorage\CmsBlockCategoryStorageConfig as Spryker
 
 class CmsBlockCategoryStorageConfig extends SprykerCmsBlockCategoryStorageConfig
 {
+    #[\Override]
     public function getCmsBlockCategorySynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

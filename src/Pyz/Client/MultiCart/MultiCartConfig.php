@@ -19,6 +19,7 @@ class MultiCartConfig extends SprykerMultiCartConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getQuoteFieldsAllowedForQuoteDuplicate(): array
     {
         return array_merge(parent::getQuoteFieldsAllowedForQuoteDuplicate(), [
@@ -30,6 +31,7 @@ class MultiCartConfig extends SprykerMultiCartConfig
     /**
      * @return array<string|array<string>>
      */
+    #[\Override]
     public function getQuoteFieldsAllowedForCustomerQuoteCollectionInSession(): array
     {
         return array_merge(parent::getQuoteFieldsAllowedForCustomerQuoteCollectionInSession(), [

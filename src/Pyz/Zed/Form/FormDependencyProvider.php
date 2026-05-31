@@ -23,6 +23,7 @@ class FormDependencyProvider extends SprykerFormDependencyProvider
     /**
      * @return array<\Spryker\Shared\FormExtension\Dependency\Plugin\FormPluginInterface>
      */
+    #[\Override]
     protected function getFormPlugins(): array
     {
         $formPlugins = [

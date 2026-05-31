@@ -17,6 +17,7 @@ class BusinessOnBehalfGuiDependencyProvider extends SprykerBusinessOnBehalfGuiDe
     /**
      * @return array<\Spryker\Zed\BusinessOnBehalfGuiExtension\Dependency\Plugin\CustomerBusinessUnitAttachFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCustomerBusinessUnitAttachFormExpanderPlugins(): array
     {
         return [

@@ -18,6 +18,7 @@ class ProductDiscountConnectorDependencyProvider extends SprykerProductDiscountC
     /**
      * @return array<\Spryker\Zed\ProductDiscountConnectorExtension\Dependency\Plugin\ProductAttributeCollectorExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductAttributeCollectorExpanderPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class ProductDiscountConnectorDependencyProvider extends SprykerProductDiscountC
     /**
      * @return array<\Spryker\Zed\ProductDiscountConnectorExtension\Dependency\Plugin\ProductAttributeDecisionRuleExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductAttributeDecisionRuleExpanderPlugins(): array
     {
         return [

@@ -42,6 +42,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteWritePluginInterface>
      */
+    #[\Override]
     protected function getQuoteCreateAfterPlugins(): array
     {
         return [
@@ -52,6 +53,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteWritePluginInterface>
      */
+    #[\Override]
     protected function getQuoteCreateBeforePlugins(): array
     {
         return [
@@ -66,6 +68,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteWritePluginInterface>
      */
+    #[\Override]
     protected function getQuoteUpdateAfterPlugins(): array
     {
         return [
@@ -77,6 +80,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteExpanderPluginInterface>
      */
+    #[\Override]
     protected function getQuoteExpanderPlugins(): array
     {
         return [
@@ -89,6 +93,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteWritePluginInterface>
      */
+    #[\Override]
     protected function getQuoteUpdateBeforePlugins(): array
     {
         return [
@@ -105,6 +110,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteWritePluginInterface>
      */
+    #[\Override]
     protected function getQuoteDeleteBeforePlugins(): array
     {
         return [
@@ -116,6 +122,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteDeleteAfterPluginInterface>
      */
+    #[\Override]
     protected function getQuoteDeleteAfterPlugins(): array
     {
         return [
@@ -127,6 +134,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteValidatorPluginInterface>
      */
+    #[\Override]
     protected function getQuoteValidatorPlugins(): array
     {
         return [
@@ -139,6 +147,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteExpandBeforeCreatePluginInterface>
      */
+    #[\Override]
     protected function getQuoteExpandBeforeCreatePlugins(): array
     {
         return [
@@ -149,6 +158,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return array<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteFieldsAllowedForSavingProviderPluginInterface>
      */
+    #[\Override]
     protected function getQuoteFieldsAllowedForSavingProviderPlugins(): array
     {
         return [
@@ -161,6 +171,7 @@ class QuoteDependencyProvider extends SprykerQuoteDependencyProvider
     /**
      * @return list<\Spryker\Zed\QuoteExtension\Dependency\Plugin\QuoteCollectionFilterPluginInterface>
      */
+    #[\Override]
     protected function getQuoteCollectionFilterPlugins(): array
     {
         return [

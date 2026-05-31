@@ -16,6 +16,7 @@ class ExampleStateMachineDependencyProvider extends AbstractBundleDependencyProv
 {
     public const FACADE_STATE_MACHINE = 'FACADE_STATE_MACHINE';
 
+    #[\Override]
     public function provideBusinessLayerDependencies(Container $container): Container
     {
         $container->set(static::FACADE_STATE_MACHINE, function (Container $container) {
@@ -25,6 +26,7 @@ class ExampleStateMachineDependencyProvider extends AbstractBundleDependencyProv
         return $container;
     }
 
+    #[\Override]
     public function provideCommunicationLayerDependencies(Container $container): Container
     {
         $container->set(static::FACADE_STATE_MACHINE, function (Container $container) {

@@ -34,6 +34,7 @@ class ProductGroupWriter extends PublishAwareStep implements DataImportStepInter
         $this->productRepository = $productRepository;
     }
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $productGroupEntity = SpyProductGroupQuery::create()

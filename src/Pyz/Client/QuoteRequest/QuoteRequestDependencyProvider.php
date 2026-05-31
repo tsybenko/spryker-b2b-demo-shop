@@ -19,6 +19,7 @@ class QuoteRequestDependencyProvider extends SprykerQuoteRequestDependencyProvid
     /**
      * @return array<\Spryker\Client\QuoteRequestExtension\Dependency\Plugin\QuoteRequestQuoteCheckPluginInterface>
      */
+    #[\Override]
     protected function getQuoteRequestQuoteCheckPlugins(): array
     {
         return [

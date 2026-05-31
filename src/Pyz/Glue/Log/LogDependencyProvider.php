@@ -26,6 +26,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return array<\Monolog\Handler\HandlerInterface>
      */
+    #[\Override]
     protected function getLogHandlers(): array
     {
         return [
@@ -36,6 +37,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return list<\Spryker\Shared\Log\Dependency\Plugin\LogHandlerPluginInterface>
      */
+    #[\Override]
     protected function getGlueSecurityAuditLogHandlerPlugins(): array
     {
         return [
@@ -46,6 +48,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return list<\Spryker\Shared\Log\Dependency\Plugin\LogHandlerPluginInterface>
      */
+    #[\Override]
     protected function getGlueBackendSecurityAuditLogHandlerPlugins(): array
     {
         return [
@@ -56,6 +59,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return array<\Spryker\Shared\Log\Dependency\Plugin\LogProcessorPluginInterface>
      */
+    #[\Override]
     protected function getProcessors(): array
     {
         return [
@@ -71,6 +75,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return list<\Spryker\Shared\Log\Dependency\Plugin\LogProcessorPluginInterface>
      */
+    #[\Override]
     protected function getGlueSecurityAuditLogProcessorPlugins(): array
     {
         return [
@@ -86,6 +91,7 @@ class LogDependencyProvider extends SprykerLogDependencyProvider
     /**
      * @return list<\Spryker\Shared\Log\Dependency\Plugin\LogProcessorPluginInterface>
      */
+    #[\Override]
     protected function getGlueBackendSecurityAuditLogProcessorPlugins(): array
     {
         return [

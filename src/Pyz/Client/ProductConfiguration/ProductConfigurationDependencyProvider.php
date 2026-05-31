@@ -21,6 +21,7 @@ class ProductConfigurationDependencyProvider extends SprykerProductConfiguration
     /**
      * @return array<\Spryker\Client\ProductConfigurationExtension\Dependency\Plugin\ProductConfiguratorRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConfigurationRequestExpanderPlugins(): array
     {
         return [
@@ -31,6 +32,7 @@ class ProductConfigurationDependencyProvider extends SprykerProductConfiguration
     /**
      * @return array<\Spryker\Client\ProductConfigurationExtension\Dependency\Plugin\ProductConfigurationPriceExtractorPluginInterface>
      */
+    #[\Override]
     protected function getProductConfigurationPriceExtractorPlugins(): array
     {
         return [

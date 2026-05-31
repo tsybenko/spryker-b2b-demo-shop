@@ -15,21 +15,25 @@ use Spryker\Zed\ProductAlternativeStorage\ProductAlternativeStorageConfig as Spr
 
 class ProductAlternativeStorageConfig extends SprykerProductAlternativeStorageConfig
 {
+    #[\Override]
     public function getProductAlternativeSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductReplacementForSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductAlternativeEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;
     }
 
+    #[\Override]
     public function getProductReplacementForEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

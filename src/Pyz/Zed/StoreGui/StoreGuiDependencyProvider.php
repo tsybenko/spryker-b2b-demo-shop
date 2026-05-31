@@ -34,6 +34,7 @@ class StoreGuiDependencyProvider extends SprykerStoreGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreGuiExtension\Dependency\Plugin\StoreFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getStoreFormExpanderPlugins(): array
     {
         return [
@@ -47,6 +48,7 @@ class StoreGuiDependencyProvider extends SprykerStoreGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreGuiExtension\Dependency\Plugin\StoreFormViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getStoreFormViewExpanderPlugins(): array
     {
         return [
@@ -59,6 +61,7 @@ class StoreGuiDependencyProvider extends SprykerStoreGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreGuiExtension\Dependency\Plugin\StoreFormTabExpanderPluginInterface>
      */
+    #[\Override]
     protected function getStoreFormTabsExpanderPlugins(): array
     {
         return [
@@ -72,6 +75,7 @@ class StoreGuiDependencyProvider extends SprykerStoreGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreGuiExtension\Dependency\Plugin\StoreViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getStoreViewExpanderPlugins(): array
     {
         return [
@@ -85,6 +89,7 @@ class StoreGuiDependencyProvider extends SprykerStoreGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\StoreGuiExtension\Dependency\Plugin\StoreTableExpanderPluginInterface>
      */
+    #[\Override]
     protected function getStoreTableExpanderPlugins(): array
     {
         return [

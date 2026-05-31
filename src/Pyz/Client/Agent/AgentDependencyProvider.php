@@ -18,6 +18,7 @@ class AgentDependencyProvider extends SprykerAgentDependencyProvider
     /**
      * @return array<\Spryker\Client\AgentExtension\Dependency\Plugin\ImpersonationSessionFinisherPluginInterface>
      */
+    #[\Override]
     protected function getImpersonationSessionFinisherPlugins(): array
     {
         return [

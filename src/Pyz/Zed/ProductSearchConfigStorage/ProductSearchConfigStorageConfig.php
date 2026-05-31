@@ -15,11 +15,13 @@ use Spryker\Zed\ProductSearchConfigStorage\ProductSearchConfigStorageConfig as S
 
 class ProductSearchConfigStorageConfig extends SprykerProductSearchConfigStorageConfig
 {
+    #[\Override]
     public function getProductSearchConfigSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

@@ -19,6 +19,7 @@ class CustomersRestApiDependencyProvider extends SprykerCustomersRestApiDependen
     /**
      * @return array<\Spryker\Glue\CustomersRestApiExtension\Dependency\Plugin\CustomerPostCreatePluginInterface>
      */
+    #[\Override]
     protected function getCustomerPostCreatePlugins(): array
     {
         return array_merge(parent::getCustomerPostCreatePlugins(), [
@@ -29,6 +30,7 @@ class CustomersRestApiDependencyProvider extends SprykerCustomersRestApiDependen
     /**
      * @return array<\Spryker\Glue\CustomersRestApiExtension\Dependency\Plugin\CustomerExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCustomerExpanderPlugins(): array
     {
         return array_merge(parent::getCustomerExpanderPlugins(), [

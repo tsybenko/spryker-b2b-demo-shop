@@ -26,6 +26,7 @@ class ContentBannerGuiConfig extends SprykerContentBannerGuiConfig
     /**
      * @return array<string, string>
      */
+    #[\Override]
     public function getContentWidgetTemplates(): array
     {
         $contentWidgetTemplates = parent::getContentWidgetTemplates();

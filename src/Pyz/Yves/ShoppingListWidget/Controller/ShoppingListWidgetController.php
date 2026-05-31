@@ -18,6 +18,7 @@ use Symfony\Component\HttpFoundation\Request;
  */
 class ShoppingListWidgetController extends SprykerShopShoppingListWidgetController
 {
+    #[\Override]
     public function indexAction(Request $request): RedirectResponse
     {
         $parentResponse = parent::indexAction($request);

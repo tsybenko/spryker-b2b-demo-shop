@@ -20,12 +20,14 @@ use Symfony\Component\Process\Process;
  */
 class FilebeatLogListenerPlugin extends AbstractPlugin implements LogListenerInterface
 {
+    #[\Override]
     public function startListener(): void
     {
         $process = new Process(['sudo service filebeat start']);
         $process->run();
     }
 
+    #[\Override]
     public function stopListener(): void
     {
         $process = new Process(['sudo service filebeat stop']);

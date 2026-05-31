@@ -21,6 +21,7 @@ class ShipmentsRestApiDependencyProvider extends SprykerShipmentsRestApiDependen
     /**
      * @return array<\Spryker\Zed\ShipmentsRestApiExtension\Dependency\Plugin\AddressProviderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getAddressProviderStrategyPlugins(): array
     {
         return [

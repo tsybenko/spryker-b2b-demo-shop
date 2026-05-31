@@ -18,6 +18,7 @@ class AgentPageDependencyProvider extends SprykerAgentPageDependencyProvider
     /**
      * @return list<\SprykerShop\Yves\AgentPageExtension\Dependency\Plugin\SessionPostImpersonationPluginInterface>
      */
+    #[\Override]
     protected function getSessionPostImpersonationPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class AgentPageDependencyProvider extends SprykerAgentPageDependencyProvider
     /**
      * @return array<\SprykerShop\Yves\AgentPageExtension\Dependency\Plugin\AuthenticationHandlerPluginInterface>
      */
+    #[\Override]
     protected function getAgentUserAuthenticationHandlerPlugins(): array
     {
         return [

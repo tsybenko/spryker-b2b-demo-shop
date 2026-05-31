@@ -26,6 +26,7 @@ class NavigationWriterStep extends PublishAwareStep implements DataImportStepInt
 
     public const KEY_IS_ACTIVE = 'is_active';
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $navigationEntity = SpyNavigationQuery::create()

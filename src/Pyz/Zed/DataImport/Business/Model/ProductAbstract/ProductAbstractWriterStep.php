@@ -70,6 +70,7 @@ class ProductAbstractWriterStep extends PublishAwareStep implements DataImportSt
         $this->productRepository = $productRepository;
     }
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $productAbstractEntity = $this->importProductAbstract($dataSet);

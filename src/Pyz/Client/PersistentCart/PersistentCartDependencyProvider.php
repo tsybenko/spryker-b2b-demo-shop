@@ -29,6 +29,7 @@ class PersistentCartDependencyProvider extends SprykerPersistentCartDependencyPr
     /**
      * @return array<\Spryker\Client\PersistentCartExtension\Dependency\Plugin\QuoteUpdatePluginInterface>
      */
+    #[\Override]
     protected function getQuoteUpdatePlugins(): array
     {
         return [
@@ -42,6 +43,7 @@ class PersistentCartDependencyProvider extends SprykerPersistentCartDependencyPr
     /**
      * @return array<\Spryker\Client\PersistentCartExtension\Dependency\Plugin\PersistentCartChangeExpanderPluginInterface>
      */
+    #[\Override]
     protected function getChangeRequestExtendPlugins(): array
     {
         return [
@@ -55,6 +57,7 @@ class PersistentCartDependencyProvider extends SprykerPersistentCartDependencyPr
         ];
     }
 
+    #[\Override]
     protected function getQuotePersistPlugin(): QuotePersistPluginInterface
     {
         return new MultiCartQuotePersistPlugin();

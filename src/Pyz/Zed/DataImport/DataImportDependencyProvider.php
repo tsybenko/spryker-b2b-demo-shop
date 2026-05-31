@@ -111,6 +111,7 @@ class DataImportDependencyProvider extends SprykerDataImportDependencyProvider
 
     public const FACADE_STORE = 'FACADE_STORE';
 
+    #[\Override]
     public function provideBusinessLayerDependencies(Container $container): Container
     {
         $container = parent::provideBusinessLayerDependencies($container);
@@ -212,6 +213,7 @@ class DataImportDependencyProvider extends SprykerDataImportDependencyProvider
     /**
      * @return array<\Spryker\Zed\DataImport\Dependency\Plugin\DataImportPluginInterface>
      */
+    #[\Override]
     protected function getDataImporterPlugins(): array
     {
         return [
@@ -299,6 +301,7 @@ class DataImportDependencyProvider extends SprykerDataImportDependencyProvider
     /**
      * @return array<\Spryker\Zed\DataImport\Business\Model\DataImporterPluginCollectionInterface|\Spryker\Zed\DataImport\Business\Model\DataImporterCollectionInterface|\Spryker\Zed\DataImport\Dependency\Plugin\DataImportBeforeImportHookInterface|\Spryker\Zed\DataImport\Dependency\Plugin\DataImportAfterImportHookInterface>
      */
+    #[\Override]
     protected function getDataImportBeforeImportHookPlugins(): array
     {
         return [
@@ -309,6 +312,7 @@ class DataImportDependencyProvider extends SprykerDataImportDependencyProvider
     /**
      * @return array<\Spryker\Zed\DataImport\Business\Model\DataImporterPluginCollectionInterface|\Spryker\Zed\DataImport\Business\Model\DataImporterCollectionInterface|\Spryker\Zed\DataImport\Dependency\Plugin\DataImportBeforeImportHookInterface|\Spryker\Zed\DataImport\Dependency\Plugin\DataImportAfterImportHookInterface>
      */
+    #[\Override]
     protected function getDataImportAfterImportHookPlugins(): array
     {
         return [

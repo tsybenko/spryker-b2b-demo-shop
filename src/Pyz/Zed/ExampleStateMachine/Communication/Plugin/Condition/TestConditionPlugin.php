@@ -20,6 +20,7 @@ use Spryker\Zed\StateMachine\Dependency\Plugin\ConditionPluginInterface;
  */
 class TestConditionPlugin extends AbstractPlugin implements ConditionPluginInterface
 {
+    #[\Override]
     public function check(StateMachineItemTransfer $stateMachineItemTransfer): bool
     {
         return (bool)($stateMachineItemTransfer->getIdentifier() % 2);

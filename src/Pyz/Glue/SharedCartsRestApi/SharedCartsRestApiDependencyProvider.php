@@ -15,6 +15,7 @@ use Spryker\Glue\SharedCartsRestApiExtension\Dependency\Plugin\CompanyUserProvid
 
 class SharedCartsRestApiDependencyProvider extends SprykerSharedCartsRestApiDependencyProvider
 {
+    #[\Override]
     protected function getCompanyUserProviderPlugin(): CompanyUserProviderPluginInterface
     {
         return new CompanyUserStorageProviderPlugin();

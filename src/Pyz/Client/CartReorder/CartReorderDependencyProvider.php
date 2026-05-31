@@ -17,6 +17,7 @@ class CartReorderDependencyProvider extends SprykerCartReorderDependencyProvider
     /**
      * @return list<\Spryker\Client\CartReorderExtension\Dependency\Plugin\CartReorderQuoteProviderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderQuoteProviderStrategyPlugins(): array
     {
         return [

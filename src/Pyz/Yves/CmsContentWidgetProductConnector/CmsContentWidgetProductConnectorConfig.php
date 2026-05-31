@@ -13,6 +13,7 @@ use Spryker\Yves\CmsContentWidgetProductConnector\CmsContentWidgetProductConnect
 
 class CmsContentWidgetProductConnectorConfig extends SprykerCmsContentWidgetProductConnectorConfig
 {
+    #[\Override]
     public function isUnavailableProductsDisplayed(): bool
     {
         return true;

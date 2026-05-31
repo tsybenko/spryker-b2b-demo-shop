@@ -16,6 +16,7 @@ class ProductDetailPageDependencyProvider extends SprykerShopProductDetailPageDe
 {
     public const CLIENT_PRODUCT_STORAGE_PYZ = 'CLIENT_PRODUCT_STORAGE_PYZ';
 
+    #[\Override]
     public function provideDependencies(Container $container): Container
     {
         $container = parent::provideDependencies($container);

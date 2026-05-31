@@ -85,6 +85,7 @@ class SynchronizationDependencyProvider extends SprykerSynchronizationDependency
     /**
      * @return array<\Spryker\Zed\SynchronizationExtension\Dependency\Plugin\SynchronizationDataPluginInterface>
      */
+    #[\Override]
     protected function getSynchronizationDataPlugins(): array
     {
         return [
@@ -159,6 +160,7 @@ class SynchronizationDependencyProvider extends SprykerSynchronizationDependency
         ];
     }
 
+    #[\Override]
     protected function getSynchronizationDataQueryExpanderStrategyPlugin(): SynchronizationDataQueryExpanderStrategyPluginInterface
     {
         return new SynchronizationDataQueryExpanderWhereBetweenStrategyPlugin();

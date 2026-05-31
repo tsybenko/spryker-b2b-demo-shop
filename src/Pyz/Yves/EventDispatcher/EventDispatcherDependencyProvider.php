@@ -43,6 +43,7 @@ class EventDispatcherDependencyProvider extends SprykerEventDispatcherDependency
     /**
      * @return array<\Spryker\Shared\EventDispatcherExtension\Dependency\Plugin\EventDispatcherPluginInterface>
      */
+    #[\Override]
     protected function getEventDispatcherPlugins(): array
     {
         $plugins = [

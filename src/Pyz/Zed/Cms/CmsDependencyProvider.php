@@ -24,6 +24,7 @@ class CmsDependencyProvider extends SprykerCmsDependencyProvider
      *
      * @return array<\Spryker\Zed\CmsExtension\Dependency\Plugin\CmsVersionPostSavePluginInterface>
      */
+    #[\Override]
     protected function getPostSavePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -36,6 +37,7 @@ class CmsDependencyProvider extends SprykerCmsDependencyProvider
      *
      * @return array<\Spryker\Zed\CmsExtension\Dependency\Plugin\CmsVersionTransferExpanderPluginInterface>
      */
+    #[\Override]
     protected function getTransferExpanderPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -46,6 +48,7 @@ class CmsDependencyProvider extends SprykerCmsDependencyProvider
     /**
      * @return array<\Spryker\Zed\CmsExtension\Dependency\Plugin\CmsPageDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCmsPageDataExpanderPlugins(): array
     {
         return [
@@ -56,6 +59,7 @@ class CmsDependencyProvider extends SprykerCmsDependencyProvider
     /**
      * @return array<\Spryker\Zed\Cms\Communication\Plugin\PostCmsPageActivatorPluginInterface>
      */
+    #[\Override]
     protected function getCmsPagePostActivatorPlugins(): array
     {
         return [
@@ -66,6 +70,7 @@ class CmsDependencyProvider extends SprykerCmsDependencyProvider
     /**
      * @return array<\Spryker\Zed\CmsExtension\Dependency\Plugin\CmsPageBeforeDeletePluginInterface>
      */
+    #[\Override]
     protected function getCmsPageBeforeDeletePlugins(): array
     {
         return [

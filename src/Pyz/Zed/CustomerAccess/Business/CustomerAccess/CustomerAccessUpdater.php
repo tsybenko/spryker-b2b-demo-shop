@@ -41,6 +41,7 @@ class CustomerAccessUpdater extends SprykerCustomerAccessUpdater
         $this->customerAccessFilter = $customerAccessFilter;
     }
 
+    #[\Override]
     public function updateUnauthenticatedCustomerAccess(CustomerAccessTransfer $customerAccessTransfer): CustomerAccessTransfer
     {
         return $this->getTransactionHandler()->handleTransaction(function () use ($customerAccessTransfer) {

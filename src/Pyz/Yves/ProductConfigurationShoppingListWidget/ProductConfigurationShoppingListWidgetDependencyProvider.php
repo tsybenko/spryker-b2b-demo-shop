@@ -17,6 +17,7 @@ class ProductConfigurationShoppingListWidgetDependencyProvider extends SprykerPr
     /**
      * @return array<\SprykerShop\Yves\ProductConfigurationShoppingListWidgetExtension\Dependency\Plugin\ShoppingListItemProductConfigurationRenderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getShoppingListItemProductConfigurationRenderStrategyPlugins(): array
     {
         return [

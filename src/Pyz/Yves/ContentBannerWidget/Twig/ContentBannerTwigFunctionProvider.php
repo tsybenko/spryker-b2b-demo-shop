@@ -21,6 +21,7 @@ class ContentBannerTwigFunctionProvider extends SprykerShopContentBannerTwigFunc
     /**
      * @return array<string, string>
      */
+    #[\Override]
     protected function getAvailableTemplates(): array
     {
         $contentWidgetTemplates = parent::getAvailableTemplates();

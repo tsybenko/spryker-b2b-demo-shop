@@ -22,6 +22,7 @@ class ShoppingListPageDependencyProvider extends SprykerShoppingListPageDependen
     /**
      * @return array<\Spryker\Client\ProductStorage\Dependency\Plugin\ProductViewExpanderPluginInterface>
      */
+    #[\Override]
     protected function getShoppingListItemExpanderPlugins(): array
     {
         return [
@@ -34,6 +35,7 @@ class ShoppingListPageDependencyProvider extends SprykerShoppingListPageDependen
     /**
      * @return array<\SprykerShop\Yves\ShoppingListPageExtension\Dependency\Plugin\ShoppingListItemFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getShoppingListItemFormExpanderPlugins(): array
     {
         return [
@@ -45,6 +47,7 @@ class ShoppingListPageDependencyProvider extends SprykerShoppingListPageDependen
     /**
      * @return array<\SprykerShop\Yves\ShoppingListPageExtension\Dependency\Plugin\ShoppingListFormDataProviderMapperPluginInterface>
      */
+    #[\Override]
     protected function getShoppingListFormDataProviderMapperPlugins(): array
     {
         return [

@@ -16,6 +16,7 @@ class ZedNavigationConfig extends SprykerZedNavigationConfig
     /**
      * @api
      */
+    #[\Override]
     public function getMergeStrategy(): string
     {
         return static::BREADCRUMB_MERGE_STRATEGY;

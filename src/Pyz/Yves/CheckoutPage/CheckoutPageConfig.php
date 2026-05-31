@@ -16,6 +16,7 @@ class CheckoutPageConfig extends SprykerCheckoutPageConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getLocalizedTermsAndConditionsPageLinks(): array
     {
         return [
@@ -27,6 +28,7 @@ class CheckoutPageConfig extends SprykerCheckoutPageConfig
     /**
      * @return list<string>
      */
+    #[\Override]
     public function getExcludedPaymentMethodKeys(): array
     {
         return [

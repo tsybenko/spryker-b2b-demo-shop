@@ -78,6 +78,7 @@ class ContentNavigationGuiConfig extends SprykerContentNavigationGuiConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getContentWidgetTemplates(): array
     {
         $contentWidgetTemplates = parent::getContentWidgetTemplates();

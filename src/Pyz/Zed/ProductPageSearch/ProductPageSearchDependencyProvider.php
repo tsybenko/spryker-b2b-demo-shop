@@ -50,6 +50,7 @@ class ProductPageSearchDependencyProvider extends SprykerProductPageSearchDepend
     /**
      * @return array<string, \Spryker\Zed\ProductPageSearchExtension\Dependency\Plugin\ProductPageDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getDataExpanderPlugins(): array
     {
         $dataExpanderPlugins = [];
@@ -68,6 +69,7 @@ class ProductPageSearchDependencyProvider extends SprykerProductPageSearchDepend
     /**
      * @return array<\Spryker\Zed\ProductPageSearchExtension\Dependency\Plugin\ProductPageDataLoaderPluginInterface>
      */
+    #[\Override]
     protected function getDataLoaderPlugins(): array
     {
         return [
@@ -83,6 +85,7 @@ class ProductPageSearchDependencyProvider extends SprykerProductPageSearchDepend
     /**
      * @return array<\Spryker\Zed\ProductPageSearchExtension\Dependency\Plugin\ProductConcretePageMapExpanderPluginInterface>
      */
+    #[\Override]
     protected function getConcreteProductMapExpanderPlugins(): array
     {
         return [
@@ -94,6 +97,7 @@ class ProductPageSearchDependencyProvider extends SprykerProductPageSearchDepend
     /**
      * @return array<\Spryker\Zed\ProductPageSearchExtension\Dependency\Plugin\ProductConcretePageDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcretePageDataExpanderPlugins(): array
     {
         return [
@@ -106,6 +110,7 @@ class ProductPageSearchDependencyProvider extends SprykerProductPageSearchDepend
     /**
      * @return array<\Spryker\Zed\ProductPageSearchExtension\Dependency\Plugin\ProductAbstractMapExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractMapExpanderPlugins(): array
     {
         return [
@@ -121,6 +126,7 @@ class ProductPageSearchDependencyProvider extends SprykerProductPageSearchDepend
     /**
      * @return array<\Spryker\Zed\ProductPageSearchExtension\Dependency\Plugin\ProductAbstractAddToCartPluginInterface>
      */
+    #[\Override]
     protected function getProductAbstractAddToCartPlugins(): array
     {
         return [

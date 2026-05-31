@@ -20,6 +20,7 @@ class TaxProductConnectorDependencyProvider extends SprykerTaxProductConnectorDe
      *
      * @return array<\Spryker\Zed\TaxProductConnectorExtension\Communication\Dependency\Plugin\ShippingAddressValidatorPluginInterface>
      */
+    #[\Override]
     protected function getShippingAddressValidatorPlugins(): array
     {
         return [

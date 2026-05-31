@@ -29,6 +29,7 @@ class ProductUrlExpander implements ProductUrlExpanderInterface
         $this->localeFacade = $localeFacade;
     }
 
+    #[\Override]
     public function expandItems(CartChangeTransfer $cartChangeTransfer): CartChangeTransfer
     {
         foreach ($cartChangeTransfer->getItems() as $itemTransfer) {

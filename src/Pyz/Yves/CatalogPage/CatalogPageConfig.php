@@ -15,6 +15,7 @@ class CatalogPageConfig extends SprykerCatalogPageConfig
 {
     protected const IS_MINI_CART_ASYNC_MODE_ENABLED = true;
 
+    #[\Override]
     public function isVisibleEmptyRangeFilters(): bool
     {
         return false;

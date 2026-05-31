@@ -22,6 +22,7 @@ use Spryker\Zed\UserLocaleGui\Communication\Plugin\UserLocaleFormExpanderPlugin;
 
 class UserDependencyProvider extends SprykerUserDependencyProvider
 {
+    #[\Override]
     protected function addGroupPlugin(Container $container): Container
     {
         $container->set(static::PLUGIN_GROUP, function (Container $container) { // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
@@ -34,6 +35,7 @@ class UserDependencyProvider extends SprykerUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\UserExtension\Dependency\Plugin\UserTableActionExpanderPluginInterface>
      */
+    #[\Override]
     protected function getUserTableActionExpanderPlugins(): array
     {
         return [
@@ -44,6 +46,7 @@ class UserDependencyProvider extends SprykerUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\UserExtension\Dependency\Plugin\UserFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getUserFormExpanderPlugins(): array
     {
         return [
@@ -55,6 +58,7 @@ class UserDependencyProvider extends SprykerUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\UserExtension\Dependency\Plugin\UserTableConfigExpanderPluginInterface>
      */
+    #[\Override]
     protected function getUserTableConfigExpanderPlugins(): array
     {
         return [
@@ -65,6 +69,7 @@ class UserDependencyProvider extends SprykerUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\UserExtension\Dependency\Plugin\UserTableDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getUserTableDataExpanderPlugins(): array
     {
         return [
@@ -75,6 +80,7 @@ class UserDependencyProvider extends SprykerUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\UserExtension\Dependency\Plugin\UserPreSavePluginInterface>
      */
+    #[\Override]
     protected function getUserPreSavePlugins(): array
     {
         return [
@@ -85,6 +91,7 @@ class UserDependencyProvider extends SprykerUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\UserExtension\Dependency\Plugin\UserTransferExpanderPluginInterface>
      */
+    #[\Override]
     protected function getUserTransferExpanderPlugins(): array
     {
         return [

@@ -22,6 +22,7 @@ class RouterConfig extends SprykerRouterConfig
      *
      * @return array<string>
      */
+    #[\Override]
     public function getAllowedLanguages(): array
     {
         return (new Container())->getLocator()->locale()->client()->getAllowedLanguages();
@@ -30,6 +31,7 @@ class RouterConfig extends SprykerRouterConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getAllowedStores(): array
     {
         return (new Container())->getLocator()->storeStorage()->client()->getStoreNames();

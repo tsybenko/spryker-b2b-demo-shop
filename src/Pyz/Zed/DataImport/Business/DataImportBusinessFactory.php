@@ -132,6 +132,7 @@ use Spryker\Zed\Store\Business\StoreFacadeInterface;
  */
 class DataImportBusinessFactory extends SprykerDataImportBusinessFactory
 {
+    #[\Override]
     public function getDataImporterByType(DataImportConfigurationActionTransfer $dataImportConfigurationActionTransfer): ?DataImporterInterface
     {
         switch ($dataImportConfigurationActionTransfer->getDataEntity()) {
@@ -854,11 +855,13 @@ class DataImportBusinessFactory extends SprykerDataImportBusinessFactory
         return new AddProductAttributeKeysStep();
     }
 
+    #[\Override]
     public function getEventFacade(): EventFacadeInterface
     {
         return $this->getProvidedDependency(DataImportDependencyProvider::FACADE_EVENT);
     }
 
+    #[\Override]
     public function createAddLocalesStep(): DataImportStepInterface
     {
         return new AddLocalesStep($this->getDataImportStoreFacade());

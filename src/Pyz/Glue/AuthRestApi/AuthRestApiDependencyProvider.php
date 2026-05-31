@@ -21,6 +21,7 @@ class AuthRestApiDependencyProvider extends SprykerAuthRestApiDependencyProvider
     /**
      * @return array<\Spryker\Glue\AuthRestApiExtension\Dependency\Plugin\RestUserMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestUserExpanderPlugins(): array
     {
         return [

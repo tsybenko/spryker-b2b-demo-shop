@@ -14,11 +14,13 @@ use Spryker\Zed\ProductPageSearch\ProductPageSearchConfig as SprykerProductPageS
 
 class ProductPageSearchConfig extends SprykerProductPageSearchConfig
 {
+    #[\Override]
     public function getProductPageEventQueueName(): ?string
     {
         return SprykerSharedProductPageSearchConfig::PUBLISH_PRODUCT_ABSTRACT_PAGE;
     }
 
+    #[\Override]
     public function getProductConcretePageEventQueueName(): ?string
     {
         return SprykerSharedProductPageSearchConfig::PUBLISH_PRODUCT_CONCRETE_PAGE;
@@ -31,6 +33,7 @@ class ProductPageSearchConfig extends SprykerProductPageSearchConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isProductAbstractAddToCartEnabled(): bool
     {
         return true;

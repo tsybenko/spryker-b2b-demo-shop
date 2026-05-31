@@ -21,6 +21,7 @@ class SitemapDependencyProvider extends SprykerSitemapDependencyProvider
     /**
      * @return array<\Spryker\Zed\SitemapExtension\Dependency\Plugin\SitemapGeneratorDataProviderPluginInterface>
      */
+    #[\Override]
     protected function getSitemapGeneratorDataProviderPlugins(): array
     {
         return [

@@ -15,11 +15,13 @@ use Spryker\Zed\FileManagerStorage\FileManagerStorageConfig as SprykerFileManage
 
 class FileManagerStorageConfig extends SprykerFileManagerStorageConfig
 {
+    #[\Override]
     public function getFileManagerSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

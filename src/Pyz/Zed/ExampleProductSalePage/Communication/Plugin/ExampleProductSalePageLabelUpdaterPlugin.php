@@ -22,6 +22,7 @@ class ExampleProductSalePageLabelUpdaterPlugin extends AbstractPlugin implements
     /**
      * @return array<\Generated\Shared\Transfer\ProductLabelProductAbstractRelationsTransfer>
      */
+    #[\Override]
     public function findProductLabelProductAbstractRelationChanges(): array
     {
         return $this->getFacade()->findProductLabelProductAbstractRelationChanges();

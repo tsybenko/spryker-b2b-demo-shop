@@ -18,6 +18,7 @@ class PriceDependencyProvider extends SprykerPriceDependencyProvider
     /**
      * @return array<\Spryker\Client\PriceExtension\Dependency\Plugin\PriceModePostUpdatePluginInterface>
      */
+    #[\Override]
     protected function getPriceModePostUpdatePlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class PriceDependencyProvider extends SprykerPriceDependencyProvider
     /**
      * @return list<\Spryker\Client\PriceExtension\Dependency\Plugin\CurrentPriceModePreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCurrentPriceModePreCheckPlugins(): array
     {
         return [

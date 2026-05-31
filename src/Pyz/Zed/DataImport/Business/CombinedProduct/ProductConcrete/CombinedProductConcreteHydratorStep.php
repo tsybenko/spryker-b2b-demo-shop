@@ -49,6 +49,7 @@ class CombinedProductConcreteHydratorStep extends ProductConcreteHydratorStep
         parent::__construct($productRepository);
     }
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $this->assertAssignableProductTypeColumn($dataSet);

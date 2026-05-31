@@ -26,6 +26,7 @@ class ProductUrlCartConnectorFacade extends AbstractFacade implements ProductUrl
      *
      * @return \Generated\Shared\Transfer\CartChangeTransfer
      */
+    #[\Override]
     public function expandItems(CartChangeTransfer $cartChangeTransfer): CartChangeTransfer
     {
         return $this->getFactory()

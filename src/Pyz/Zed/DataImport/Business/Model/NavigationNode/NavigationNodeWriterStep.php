@@ -58,6 +58,7 @@ class NavigationNodeWriterStep extends PublishAwareStep implements DataImportSte
 
     public const NODE_TYPE_CMS_PAGE = 'cms_page';
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $navigationNodeEntity = SpyNavigationNodeQuery::create()

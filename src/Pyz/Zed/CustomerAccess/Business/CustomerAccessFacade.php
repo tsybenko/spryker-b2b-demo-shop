@@ -29,6 +29,7 @@ class CustomerAccessFacade extends SprykerCustomerAccessFacade implements Custom
      *
      * @return \Generated\Shared\Transfer\CustomerAccessTransfer
      */
+    #[\Override]
     public function filterManageableContentTypes(CustomerAccessTransfer $customerAccessTransfer): CustomerAccessTransfer
     {
         return $this->getFactory()
@@ -45,6 +46,7 @@ class CustomerAccessFacade extends SprykerCustomerAccessFacade implements Custom
      *
      * @return \Generated\Shared\Transfer\CustomerAccessTransfer
      */
+    #[\Override]
     public function filterNonManageableContentTypes(CustomerAccessTransfer $customerAccessTransfer): CustomerAccessTransfer
     {
         return $this->getFactory()

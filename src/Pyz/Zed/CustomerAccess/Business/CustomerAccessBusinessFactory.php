@@ -29,6 +29,7 @@ class CustomerAccessBusinessFactory extends SprykerCustomerAccessBusinessFactory
         );
     }
 
+    #[\Override]
     public function createCustomerAccessUpdater(): CustomerAccessUpdaterInterface
     {
         return new CustomerAccessUpdater(

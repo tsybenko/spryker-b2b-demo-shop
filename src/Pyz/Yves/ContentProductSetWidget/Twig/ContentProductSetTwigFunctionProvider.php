@@ -24,6 +24,7 @@ class ContentProductSetTwigFunctionProvider extends SprykerShopContentProductSet
     /**
      * @return array<string, string>
      */
+    #[\Override]
     protected function getAvailableTemplates(): array
     {
         $contentWidgetTemplates = parent::getAvailableTemplates();

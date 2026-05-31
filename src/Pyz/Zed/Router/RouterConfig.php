@@ -16,6 +16,7 @@ class RouterConfig extends SprykerRouterConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getControllerDirectories(): array
     {
         $controllerDirectories = parent::getControllerDirectories();
@@ -26,6 +27,7 @@ class RouterConfig extends SprykerRouterConfig
         return array_filter($controllerDirectories, 'glob');
     }
 
+    #[\Override]
     public function isRoutingCacheEnabled(): bool
     {
         return true;

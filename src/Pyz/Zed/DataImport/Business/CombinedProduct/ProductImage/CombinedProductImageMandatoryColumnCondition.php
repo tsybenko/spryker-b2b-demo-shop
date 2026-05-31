@@ -16,6 +16,7 @@ class CombinedProductImageMandatoryColumnCondition extends CombinedProductMandat
     /**
      * @return array<string>
      */
+    #[\Override]
     protected function getMandatoryColumns(): array
     {
         return [

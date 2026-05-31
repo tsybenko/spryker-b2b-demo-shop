@@ -23,6 +23,7 @@ class SynchronizationConfig extends SprykerSynchronizationConfig
      *
      * @deprecated Will be removed in the next major without replacement. Will be switched to normalized format.
      */
+    #[\Override]
     public function isSingleKeyFormatNormalized(): bool
     {
         return true;

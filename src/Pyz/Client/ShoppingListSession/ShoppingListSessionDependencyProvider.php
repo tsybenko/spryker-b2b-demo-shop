@@ -17,6 +17,7 @@ class ShoppingListSessionDependencyProvider extends SprykerShoppingListSessionDe
     /**
      * @return array<\Spryker\Client\ShoppingListSessionExtension\Dependency\Plugin\ShoppingListCollectionOutdatedPluginInterface>
      */
+    #[\Override]
     protected function getShoppingListCollectionOutdatedPlugins(): array
     {
         return [

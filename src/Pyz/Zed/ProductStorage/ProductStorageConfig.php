@@ -15,31 +15,37 @@ use Spryker\Zed\ProductStorage\ProductStorageConfig as SprykerProductStorageConf
 
 class ProductStorageConfig extends SprykerProductStorageConfig
 {
+    #[\Override]
     public function getProductConcreteSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductAbstractSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getProductConcreteEventQueueName(): ?string
     {
         return SprykerSharedProductStorageConfig::PUBLISH_PRODUCT_CONCRETE;
     }
 
+    #[\Override]
     public function getProductAbstractEventQueueName(): ?string
     {
         return SprykerSharedProductStorageConfig::PUBLISH_PRODUCT_ABSTRACT;
     }
 
+    #[\Override]
     public function isProductAttributesWithSingleValueIncluded(): bool
     {
         return false;
     }
 
+    #[\Override]
     public function isOptimizedAttributeVariantsMapEnabled(): bool
     {
         return true;

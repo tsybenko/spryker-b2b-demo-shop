@@ -14,6 +14,7 @@ use Spryker\Zed\AvailabilityStorage\AvailabilityStorageConfig as SprykerAvailabi
 
 class AvailabilityStorageConfig extends SprykerAvailabilityStorageConfig
 {
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return SprykerSharedAvailabilityStorageConfig::PUBLISH_AVAILABILITY;

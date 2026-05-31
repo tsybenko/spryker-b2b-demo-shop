@@ -23,6 +23,7 @@ class HealthCheckDependencyProvider extends SprykerHealthCheckDependencyProvider
     /**
      * @return array<\Spryker\Shared\HealthCheckExtension\Dependency\Plugin\HealthCheckPluginInterface>
      */
+    #[\Override]
     protected function getHealthCheckPlugins(): array
     {
         return [

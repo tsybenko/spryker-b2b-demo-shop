@@ -55,6 +55,7 @@ class ProductImageHydratorStep extends PublishAwareStep implements DataImportSte
 
     public const DATA_PRODUCT_IMAGE_TO_IMAGE_SET_RELATION_TRANSFER = 'DATA_PRODUCT_IMAGE_TO_IMAGE_SET_RELATION_TRANSFER';
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $this->importImageSet($dataSet);

@@ -16,6 +16,7 @@ class MultiFactorAuthConfig extends SprykerMultiFactorAuthConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getRestApiMultiFactorAuthProtectedResources(): array
     {
         return [
@@ -31,6 +32,7 @@ class MultiFactorAuthConfig extends SprykerMultiFactorAuthConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getMultiFactorAuthProtectedBackendResources(): array
     {
         return [
@@ -41,6 +43,7 @@ class MultiFactorAuthConfig extends SprykerMultiFactorAuthConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getMultiFactorAuthProtectedStorefrontResources(): array
     {
         return [];

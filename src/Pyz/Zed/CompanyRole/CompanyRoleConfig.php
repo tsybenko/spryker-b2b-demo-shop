@@ -34,6 +34,7 @@ class CompanyRoleConfig extends SprykerCompanyRoleConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getAdminRolePermissionKeys(): array
     {
         return [
@@ -70,6 +71,7 @@ class CompanyRoleConfig extends SprykerCompanyRoleConfig
     /**
      * @return array<\Generated\Shared\Transfer\CompanyRoleTransfer>
      */
+    #[\Override]
     public function getPredefinedCompanyRoles(): array
     {
         $companyRoleTransfers = parent::getPredefinedCompanyRoles();

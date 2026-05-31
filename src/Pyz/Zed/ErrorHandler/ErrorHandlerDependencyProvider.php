@@ -17,6 +17,7 @@ class ErrorHandlerDependencyProvider extends SprykerErrorHandlerDependencyProvid
     /**
      * @return array<\Spryker\Zed\ErrorHandlerExtension\Dependency\Plugin\ExceptionHandlerStrategyPluginInterface>
      */
+    #[\Override]
     protected function getExceptionHandlerStrategyPlugins(): array
     {
         return [

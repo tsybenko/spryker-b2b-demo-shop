@@ -19,6 +19,7 @@ class CartReorderPageDependencyProvider extends SprykerCartReorderPageDependency
     /**
      * @return list<\SprykerShop\Yves\CartReorderPageExtension\Dependency\Plugin\CartReorderItemCheckboxAttributeExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderItemCheckboxAttributeExpanderPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class CartReorderPageDependencyProvider extends SprykerCartReorderPageDependency
     /**
      * @return list<\SprykerShop\Yves\CartReorderPageExtension\Dependency\Plugin\CartReorderRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCartReorderRequestExpanderPlugins(): array
     {
         return [

@@ -26,6 +26,7 @@ class ContentProductGuiConfig extends SprykerContentProductGuiConfig
     /**
      * @return array<string, string>
      */
+    #[\Override]
     public function getContentWidgetTemplates(): array
     {
         $contentWidgetTemplates = parent::getContentWidgetTemplates();

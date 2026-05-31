@@ -21,6 +21,7 @@ class GlueBackendApiApplicationAuthorizationConnectorDependencyProvider extends 
     /**
      * @return list<\Spryker\Glue\GlueBackendApiApplicationAuthorizationConnectorExtension\Dependency\Plugin\AuthorizationRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getAuthorizationRequestExpanderPlugins(): array
     {
         return [
@@ -31,6 +32,7 @@ class GlueBackendApiApplicationAuthorizationConnectorDependencyProvider extends 
     /**
      * @return list<\Spryker\Glue\GlueBackendApiApplicationAuthorizationConnectorExtension\Dependency\Plugin\ProtectedRouteAuthorizationConfigProviderPluginInterface>
      */
+    #[\Override]
     protected function getProtectedRouteAuthorizationConfigProviderPlugins(): array
     {
         return [

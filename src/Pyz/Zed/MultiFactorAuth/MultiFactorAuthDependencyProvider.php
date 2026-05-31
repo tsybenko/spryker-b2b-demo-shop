@@ -20,6 +20,7 @@ class MultiFactorAuthDependencyProvider extends SprykerMultiFactorAuthDependency
     /**
      * @return array<\Spryker\Shared\MultiFactorAuthExtension\Dependency\Plugin\MultiFactorAuthPluginInterface>
      */
+    #[\Override]
     protected function getUserMultiFactorAuthPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class MultiFactorAuthDependencyProvider extends SprykerMultiFactorAuthDependency
     /**
      * @return array<\Spryker\Shared\MultiFactorAuthExtension\Dependency\Plugin\SendStrategyPluginInterface>
      */
+    #[\Override]
     protected function getCustomerSendStrategyPlugins(): array
     {
         return [
@@ -40,6 +42,7 @@ class MultiFactorAuthDependencyProvider extends SprykerMultiFactorAuthDependency
     /**
      * @return array<\Spryker\Shared\MultiFactorAuthExtension\Dependency\Plugin\SendStrategyPluginInterface>
      */
+    #[\Override]
     protected function getUserSendStrategyPlugins(): array
     {
         return [
@@ -50,6 +53,7 @@ class MultiFactorAuthDependencyProvider extends SprykerMultiFactorAuthDependency
     /**
      * @return array<\Spryker\Shared\MultiFactorAuthExtension\Dependency\Plugin\PostLoginMultiFactorAuthenticationPluginInterface>
      */
+    #[\Override]
     protected function getPostLoginMultiFactorAuthenticationPlugins(): array
     {
         return [

@@ -17,6 +17,7 @@ class PaymentAppDependencyProvider extends SprykerPaymentAppDependencyProvider
     /**
      * @return list<\Spryker\Zed\PaymentAppExtension\Dependency\Plugin\ExpressCheckoutPaymentRequestProcessorPluginInterface>
      */
+    #[\Override]
     protected function getExpressCheckoutPaymentRequestProcessorPlugins(): array
     {
         return [

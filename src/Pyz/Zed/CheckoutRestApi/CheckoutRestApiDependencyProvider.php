@@ -32,6 +32,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return array<\Spryker\Zed\CheckoutRestApiExtension\Dependency\Plugin\QuoteMapperPluginInterface>
      */
+    #[\Override]
     protected function getQuoteMapperPlugins(): array
     {
         return [
@@ -48,6 +49,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return array<\Spryker\Zed\CheckoutRestApiExtension\Dependency\Plugin\CheckoutDataValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutDataValidatorPlugins(): array
     {
         return [
@@ -62,6 +64,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return list<\Spryker\Zed\CheckoutRestApiExtension\Dependency\Plugin\CheckoutDataValidatorPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutDataValidatorPluginsForOrderAmendment(): array
     {
         return [
@@ -76,6 +79,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return array<\Spryker\Zed\CheckoutRestApiExtension\Dependency\Plugin\ReadCheckoutDataValidatorPluginInterface>
      */
+    #[\Override]
     protected function getReadCheckoutDataValidatorPlugins(): array
     {
         return [
@@ -87,6 +91,7 @@ class CheckoutRestApiDependencyProvider extends SprykerCheckoutRestApiDependency
     /**
      * @return array<\Spryker\Zed\CheckoutRestApiExtension\Dependency\Plugin\CheckoutDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCheckoutDataExpanderPlugins(): array
     {
         return [

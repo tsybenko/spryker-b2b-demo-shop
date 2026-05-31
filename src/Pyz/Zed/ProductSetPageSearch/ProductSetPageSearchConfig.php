@@ -15,11 +15,13 @@ use Spryker\Zed\ProductSetPageSearch\ProductSetPageSearchConfig as SprykerProduc
 
 class ProductSetPageSearchConfig extends SprykerProductSetPageSearchConfig
 {
+    #[\Override]
     public function getProductSetSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

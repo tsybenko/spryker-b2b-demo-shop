@@ -94,6 +94,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Yves\RouterExtension\Dependency\Plugin\RouterPluginInterface>
      */
+    #[\Override]
     protected function getRouterPlugins(): array
     {
         return [
@@ -107,6 +108,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Yves\RouterExtension\Dependency\Plugin\RouteProviderPluginInterface>
      */
+    #[\Override]
     protected function getRouteProvider(): array
     {
         return [
@@ -186,6 +188,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Yves\RouterExtension\Dependency\Plugin\PostAddRouteManipulatorPluginInterface>
      */
+    #[\Override]
     protected function getPostAddRouteManipulator(): array
     {
         return [
@@ -198,6 +201,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Yves\RouterExtension\Dependency\Plugin\RouterEnhancerPluginInterface>
      */
+    #[\Override]
     protected function getRouterEnhancerPlugins(): array
     {
         return [

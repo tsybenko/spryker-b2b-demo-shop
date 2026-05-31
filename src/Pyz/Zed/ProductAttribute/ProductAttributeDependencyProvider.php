@@ -17,6 +17,7 @@ class ProductAttributeDependencyProvider extends SprykerProductAttributeDependen
     /**
      * @return list<\Spryker\Zed\ProductAttributeExtension\Dependency\Plugin\ProductAttributeDataFormatterPluginInterface>
      */
+    #[\Override]
     protected function getProductAttributeDataFormatterPlugins(): array
     {
         return [

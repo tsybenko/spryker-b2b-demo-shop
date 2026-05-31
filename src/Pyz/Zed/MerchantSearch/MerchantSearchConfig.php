@@ -14,6 +14,7 @@ use Spryker\Zed\MerchantSearch\MerchantSearchConfig as SprykerMerchantSearchConf
 
 class MerchantSearchConfig extends SprykerMerchantSearchConfig
 {
+    #[\Override]
     public function getMerchantSearchSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;

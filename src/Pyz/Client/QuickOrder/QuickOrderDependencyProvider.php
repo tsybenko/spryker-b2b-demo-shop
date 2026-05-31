@@ -20,6 +20,7 @@ class QuickOrderDependencyProvider extends SprykerQuickOrderDependencyProvider
     /**
      * @return array<\Spryker\Client\QuickOrderExtension\Dependency\Plugin\ProductConcreteExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteExpanderPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class QuickOrderDependencyProvider extends SprykerQuickOrderDependencyProvider
     /**
      * @return array<\Spryker\Client\QuickOrderExtension\Dependency\Plugin\ItemValidatorPluginInterface>
      */
+    #[\Override]
     protected function getQuickOrderBuildItemValidatorPlugins(): array
     {
         return [

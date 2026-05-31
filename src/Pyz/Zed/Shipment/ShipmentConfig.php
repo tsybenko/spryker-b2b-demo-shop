@@ -13,6 +13,7 @@ use Spryker\Zed\Shipment\ShipmentConfig as SprykerShipmentConfig;
 
 class ShipmentConfig extends SprykerShipmentConfig
 {
+    #[\Override]
     public function shouldExecuteQuotePostRecalculationPlugins(): bool
     {
         return false;

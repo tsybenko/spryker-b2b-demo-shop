@@ -21,6 +21,7 @@ class SessionDependencyProvider extends SprykerSessionDependencyProvider
     /**
      * @return array<\Spryker\Shared\SessionExtension\Dependency\Plugin\SessionHandlerProviderPluginInterface>
      */
+    #[\Override]
     protected function getSessionHandlerPlugins(): array
     {
         return [
@@ -33,6 +34,7 @@ class SessionDependencyProvider extends SprykerSessionDependencyProvider
     /**
      * @return array<\Spryker\Zed\SessionExtension\Dependency\Plugin\SessionLockReleaserPluginInterface>
      */
+    #[\Override]
     protected function getYvesSessionLockReleaserPlugins(): array
     {
         return [
@@ -43,6 +45,7 @@ class SessionDependencyProvider extends SprykerSessionDependencyProvider
     /**
      * @return array<\Spryker\Zed\SessionExtension\Dependency\Plugin\SessionLockReleaserPluginInterface>
      */
+    #[\Override]
     protected function getZedSessionLockReleaserPlugins(): array
     {
         return [

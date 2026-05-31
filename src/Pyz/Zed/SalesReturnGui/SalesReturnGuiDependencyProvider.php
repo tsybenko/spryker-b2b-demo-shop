@@ -17,6 +17,7 @@ class SalesReturnGuiDependencyProvider extends SprykerSalesReturnGuiDependencyPr
     /**
      * @return array<\Spryker\Zed\SalesReturnGuiExtension\Dependency\Plugin\ReturnCreateFormHandlerPluginInterface>
      */
+    #[\Override]
     protected function getReturnCreateFormHandlerPlugins(): array
     {
         return [

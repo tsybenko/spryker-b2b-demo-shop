@@ -18,6 +18,7 @@ class ResourceShareDependencyProvider extends SprykerResourceShareDependencyProv
     /**
      * @return array<\Spryker\Client\ResourceShareExtension\Dependency\Plugin\ResourceShareClientActivatorStrategyPluginInterface>
      */
+    #[\Override]
     protected function getBeforeZedResourceShareActivatorStrategyPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class ResourceShareDependencyProvider extends SprykerResourceShareDependencyProv
     /**
      * @return array<\Spryker\Client\ResourceShareExtension\Dependency\Plugin\ResourceShareClientActivatorStrategyPluginInterface>
      */
+    #[\Override]
     protected function getAfterZedResourceShareActivatorStrategyPlugins(): array
     {
         return [

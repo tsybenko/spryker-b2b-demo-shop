@@ -24,6 +24,7 @@ class SearchDependencyProvider extends SprykerSearchDependencyProvider
     /**
      * @return array<\Spryker\Zed\Search\Dependency\Plugin\PageMapInterface>
      */
+    #[\Override]
     protected function getSearchPageMapPlugins(): array
     {
         return [
@@ -39,6 +40,7 @@ class SearchDependencyProvider extends SprykerSearchDependencyProvider
     /**
      * @return array<\Spryker\Zed\SearchExtension\Dependency\Plugin\InstallPluginInterface>
      */
+    #[\Override]
     protected function getSearchSourceInstallerPlugins(): array
     {
         return [
@@ -49,6 +51,7 @@ class SearchDependencyProvider extends SprykerSearchDependencyProvider
     /**
      * @return array<\Spryker\Zed\SearchExtension\Dependency\Plugin\InstallPluginInterface>
      */
+    #[\Override]
     protected function getSearchMapInstallerPlugins(): array
     {
         return [

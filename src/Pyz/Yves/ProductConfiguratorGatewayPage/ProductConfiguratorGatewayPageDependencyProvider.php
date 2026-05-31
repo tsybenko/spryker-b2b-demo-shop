@@ -25,6 +25,7 @@ class ProductConfiguratorGatewayPageDependencyProvider extends SprykerProductCon
     /**
      * @return array<\SprykerShop\Yves\ProductConfiguratorGatewayPageExtension\Dependency\Plugin\ProductConfiguratorRequestStrategyPluginInterface>
      */
+    #[\Override]
     protected function getProductConfiguratorRequestPlugins(): array
     {
         return [
@@ -37,6 +38,7 @@ class ProductConfiguratorGatewayPageDependencyProvider extends SprykerProductCon
     /**
      * @return array<\SprykerShop\Yves\ProductConfiguratorGatewayPageExtension\Dependency\Plugin\ProductConfiguratorResponseStrategyPluginInterface>
      */
+    #[\Override]
     protected function getProductConfiguratorResponsePlugins(): array
     {
         return [
@@ -49,6 +51,7 @@ class ProductConfiguratorGatewayPageDependencyProvider extends SprykerProductCon
     /**
      * @return array<\SprykerShop\Yves\ProductConfiguratorGatewayPageExtension\Dependency\Plugin\ProductConfiguratorRequestDataFormExpanderStrategyPluginInterface>
      */
+    #[\Override]
     protected function getProductConfiguratorRequestDataFormExpanderStrategyPlugins(): array
     {
         return [

@@ -22,6 +22,7 @@ class AgentPageConfig extends SprykerAgentPageConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isLocaleInLoginCheckPath(): bool
     {
         return true;

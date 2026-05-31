@@ -19,6 +19,7 @@ class ShipmentsRestApiDependencyProvider extends SprykerShipmentsRestApiDependen
     /**
      * @return array<\Spryker\Glue\ShipmentsRestApiExtension\Dependency\Plugin\AddressSourceCheckerPluginInterface>
      */
+    #[\Override]
     protected function getAddressSourceCheckerPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class ShipmentsRestApiDependencyProvider extends SprykerShipmentsRestApiDependen
     /**
      * @return list<\Spryker\Glue\ShipmentsRestApiExtension\Dependency\Plugin\RestAddressResponseMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestAddressResponseMapperPlugins(): array
     {
         return [

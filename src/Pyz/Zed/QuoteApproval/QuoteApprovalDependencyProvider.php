@@ -17,6 +17,7 @@ class QuoteApprovalDependencyProvider extends SprykerQuoteApprovalDependencyProv
     /**
      * @return array<\Spryker\Zed\QuoteApprovalExtension\Dependency\Plugin\QuoteApprovalUnlockPreCheckPluginInterface>
      */
+    #[\Override]
     protected function getQuoteApprovalUnlockPreCheckPlugins(): array
     {
         return [

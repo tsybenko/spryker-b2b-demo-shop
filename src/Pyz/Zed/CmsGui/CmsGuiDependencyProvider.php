@@ -22,6 +22,7 @@ class CmsGuiDependencyProvider extends SprykerCmsGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\CmsGui\Dependency\Plugin\CmsPageTableExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCmsPageTableExpanderPlugins(): array
     {
         return [
@@ -32,6 +33,7 @@ class CmsGuiDependencyProvider extends SprykerCmsGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\CmsGui\Dependency\Plugin\CreateGlossaryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCreateGlossaryExpanderPlugins(): array
     {
         return [
@@ -39,6 +41,7 @@ class CmsGuiDependencyProvider extends SprykerCmsGuiDependencyProvider
         ];
     }
 
+    #[\Override]
     protected function getStoreRelationFormTypePlugin(): FormTypeInterface
     {
         return new StoreRelationToggleFormTypePlugin();
@@ -47,6 +50,7 @@ class CmsGuiDependencyProvider extends SprykerCmsGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\CmsGuiExtension\Dependency\Plugin\CmsGlossaryAfterFindPluginInterface>
      */
+    #[\Override]
     protected function getCmsGlossaryAfterFindPlugins(): array
     {
         return [
@@ -57,6 +61,7 @@ class CmsGuiDependencyProvider extends SprykerCmsGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\CmsGuiExtension\Dependency\Plugin\CmsGlossaryBeforeSavePluginInterface>
      */
+    #[\Override]
     protected function getCmsGlossaryBeforeSavePlugins(): array
     {
         return [

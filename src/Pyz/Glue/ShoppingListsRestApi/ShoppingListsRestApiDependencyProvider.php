@@ -18,6 +18,7 @@ class ShoppingListsRestApiDependencyProvider extends SprykerShoppingListsRestApi
     /**
      * @return array<\Spryker\Glue\ShoppingListsRestApiExtension\Dependency\Plugin\RestShoppingListItemsAttributesMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestShoppingListItemsAttributesMapperPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class ShoppingListsRestApiDependencyProvider extends SprykerShoppingListsRestApi
     /**
      * @return array<\Spryker\Glue\ShoppingListsRestApiExtension\Dependency\Plugin\ShoppingListItemRequestMapperPluginInterface>
      */
+    #[\Override]
     protected function getShoppingListItemRequestMapperPlugins(): array
     {
         return [

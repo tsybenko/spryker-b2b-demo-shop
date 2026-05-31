@@ -17,6 +17,7 @@ class ShopPermissionDependencyProvider extends SprykerShopPermissionDependencyPr
     /**
      * @return array<\SprykerShop\Yves\ShopApplication\Plugin\AbstractTwigExtensionPlugin>
      */
+    #[\Override]
     protected function getPermissionTwigExtensionPlugins(): array
     {
         return [

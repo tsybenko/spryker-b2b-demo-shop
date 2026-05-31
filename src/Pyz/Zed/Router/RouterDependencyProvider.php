@@ -20,6 +20,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Zed\RouterExtension\Dependency\Plugin\RouterPluginInterface>
      */
+    #[\Override]
     protected function getBackofficeRouterPlugins(): array
     {
         return [
@@ -30,6 +31,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Zed\RouterExtension\Dependency\Plugin\RouterPluginInterface>
      */
+    #[\Override]
     protected function getBackendGatewayRouterPlugins(): array
     {
         return [
@@ -40,6 +42,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Zed\RouterExtension\Dependency\Plugin\RouterPluginInterface>
      */
+    #[\Override]
     protected function getBackendApiRouterPlugins(): array
     {
         return [];
@@ -48,6 +51,7 @@ class RouterDependencyProvider extends SprykerRouterDependencyProvider
     /**
      * @return array<\Spryker\Zed\RouterExtension\Dependency\Plugin\RouterPluginInterface>
      */
+    #[\Override]
     protected function getRouterPlugins(): array
     {
         return [

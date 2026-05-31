@@ -17,6 +17,7 @@ use Spryker\Zed\Kernel\Business\AbstractFacade;
  */
 class ExampleStateMachineFacade extends AbstractFacade implements ExampleStateMachineFacadeInterface
 {
+    #[\Override]
     public function updateItemState(StateMachineItemTransfer $stateMachineItemTransfer): bool
     {
         return $this->getFactory()->createStateMachineSaver()->itemStateUpdate($stateMachineItemTransfer);
@@ -27,6 +28,7 @@ class ExampleStateMachineFacade extends AbstractFacade implements ExampleStateMa
      *
      * @return array<\Generated\Shared\Transfer\StateMachineItemTransfer>
      */
+    #[\Override]
     public function getExampleStateMachineItemsByStateIds(array $stateIds = []): array
     {
         return $this->getFactory()->createExampleStateMachineItemReader()->getStateMachineItemTransferByItemStateIds($stateIds);
@@ -35,11 +37,13 @@ class ExampleStateMachineFacade extends AbstractFacade implements ExampleStateMa
     /**
      * @return array<\Generated\Shared\Transfer\StateMachineItemTransfer>
      */
+    #[\Override]
     public function getStateMachineItems(): array
     {
         return $this->getFactory()->createExampleStateMachineItemReader()->getStateMachineItems();
     }
 
+    #[\Override]
     public function createExampleItem(): bool
     {
         return $this->getFactory()->createStateMachineSaver()->createExampleItem();

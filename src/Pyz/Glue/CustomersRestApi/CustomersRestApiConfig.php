@@ -17,6 +17,7 @@ class CustomersRestApiConfig extends SprykerCustomersRestApiConfig
     /**
      * @return list<string>
      */
+    #[\Override]
     public function getBillingAddressFieldsToSkipValidation(): array
     {
         return array_merge(parent::getBillingAddressFieldsToSkipValidation(), [

@@ -20,6 +20,7 @@ class SeeCompanyMenuPermissionPlugin extends AbstractPlugin implements Permissio
 {
     public const KEY = 'SeeCompanyMenuPermissionPlugin';
 
+    #[\Override]
     public function getKey(): string
     {
         return static::KEY;

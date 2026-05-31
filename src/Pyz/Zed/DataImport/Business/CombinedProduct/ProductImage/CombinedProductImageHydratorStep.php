@@ -47,6 +47,7 @@ class CombinedProductImageHydratorStep extends ProductImageHydratorStep
         self::ASSIGNABLE_PRODUCT_TYPE_CONCRETE,
     ];
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $dataSet = $this->assignProductType($dataSet);

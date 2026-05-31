@@ -19,6 +19,7 @@ class DashboardDependencyProvider extends SprykerDashboardDependencyProvider
     /**
      * @return array<\Spryker\Shared\Dashboard\Dependency\Plugin\DashboardPluginInterface>
      */
+    #[\Override]
     protected function getDashboardPlugins(): array
     {
         return [

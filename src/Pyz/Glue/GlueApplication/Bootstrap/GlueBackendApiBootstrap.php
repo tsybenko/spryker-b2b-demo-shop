@@ -18,6 +18,7 @@ class GlueBackendApiBootstrap extends GlueBootstrap
     /**
      * @param array<string> $glueApplicationBootstrapPluginClassNames
      */
+    #[\Override]
     public function boot(array $glueApplicationBootstrapPluginClassNames = []): ApplicationInterface // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return parent::boot([BackendApiGlueApplicationBootstrapPlugin::class]);

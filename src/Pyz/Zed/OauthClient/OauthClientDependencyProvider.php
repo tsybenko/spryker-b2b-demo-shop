@@ -20,6 +20,7 @@ class OauthClientDependencyProvider extends SprykerOauthClientDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthClientExtension\Dependency\Plugin\OauthAccessTokenProviderPluginInterface>
      */
+    #[\Override]
     protected function getOauthAccessTokenProviderPlugins(): array
     {
         return [
@@ -31,6 +32,7 @@ class OauthClientDependencyProvider extends SprykerOauthClientDependencyProvider
     /**
      * @return array<\Spryker\Zed\OauthClientExtension\Dependency\Plugin\AccessTokenRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getAccessTokenRequestExpanderPlugins(): array
     {
         return [

@@ -16,6 +16,7 @@ class UserConfig extends SprykerUserConfig
     /**
      * @return array<array<string, mixed>>
      */
+    #[\Override]
     public function getInstallerUsers(): array
     {
         return [

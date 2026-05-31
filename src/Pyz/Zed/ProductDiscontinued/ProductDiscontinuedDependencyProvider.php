@@ -20,6 +20,7 @@ class ProductDiscontinuedDependencyProvider extends SprykerProductDiscontinuedDe
     /**
      * @return array<\Spryker\Zed\ProductDiscontinuedExtension\Dependency\Plugin\PostProductDiscontinuePluginInterface>
      */
+    #[\Override]
     protected function getPostProductDiscontinuePlugins(): array
     {
         return [
@@ -31,6 +32,7 @@ class ProductDiscontinuedDependencyProvider extends SprykerProductDiscontinuedDe
     /**
      * @return array<\Spryker\Zed\ProductDiscontinuedExtension\Dependency\Plugin\PostDeleteBulkProductDiscontinuedPluginInterface>
      */
+    #[\Override]
     protected function getPostDeleteBulkProductDiscontinuedPlugins(): array
     {
         return [
@@ -41,6 +43,7 @@ class ProductDiscontinuedDependencyProvider extends SprykerProductDiscontinuedDe
     /**
      * @return array<\Spryker\Zed\ProductDiscontinuedExtension\Dependency\Plugin\ProductDiscontinuedPreDeleteCheckPluginInterface>
      */
+    #[\Override]
     protected function getProductDiscontinuedPreDeleteCheckPlugins(): array
     {
         return [

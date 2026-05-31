@@ -22,6 +22,7 @@ class PriceProductDependencyProvider extends SprykerPriceProductDependencyProvid
      *
      * @return array<\Spryker\Service\PriceProductExtension\Dependency\Plugin\PriceProductFilterPluginInterface>
      */
+    #[\Override]
     protected function getPriceProductDecisionPlugins(): array
     {
         return array_merge([

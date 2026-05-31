@@ -16,6 +16,7 @@ use Generated\Shared\Transfer\TimeoutProcessorTimeoutResponseTransfer;
 
 class InitiationTimeoutCalculator implements TimeoutProcessorTimeoutCalculatorInterface
 {
+    #[\Override]
     public function calculateTimeout(TimeoutProcessorTimeoutRequestTransfer $timeoutProcessorTimeoutRequestTransfer): TimeoutProcessorTimeoutResponseTransfer
     {
         $omsEventTransfer = $timeoutProcessorTimeoutRequestTransfer->getOmsEvent();

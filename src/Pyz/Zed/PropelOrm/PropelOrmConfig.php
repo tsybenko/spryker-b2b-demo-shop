@@ -18,6 +18,7 @@ class PropelOrmConfig extends SprykerPropelOrmConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isBooleanCastingEnabled(): bool
     {
         return true;

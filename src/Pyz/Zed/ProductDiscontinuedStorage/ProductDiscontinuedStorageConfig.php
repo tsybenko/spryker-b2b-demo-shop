@@ -15,11 +15,13 @@ use Spryker\Zed\ProductDiscontinuedStorage\ProductDiscontinuedStorageConfig as S
 
 class ProductDiscontinuedStorageConfig extends SprykerProductDiscontinuedStorageConfig
 {
+    #[\Override]
     public function getProductDiscontinuedSynchronizationPoolName(): ?string
     {
         return SynchronizationConfig::DEFAULT_SYNCHRONIZATION_POOL_NAME;
     }
 
+    #[\Override]
     public function getEventQueueName(): ?string
     {
         return PublisherConfig::PUBLISH_QUEUE;

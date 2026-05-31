@@ -17,6 +17,7 @@ class GuiDependencyProvider extends SprykerGuiDependencyProvider
     /**
      * @return array<\Spryker\Shared\GuiExtension\Dependency\Plugin\NavigationPluginInterface>
      */
+    #[\Override]
     protected function getDropdownNavigationPlugins(): array
     {
         return [

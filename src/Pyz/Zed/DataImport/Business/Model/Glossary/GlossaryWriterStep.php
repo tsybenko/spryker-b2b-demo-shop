@@ -28,6 +28,7 @@ class GlossaryWriterStep extends PublishAwareStep implements DataImportStepInter
 
     public const KEY_LOCALE = 'locale';
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $glossaryKeyEntity = SpyGlossaryKeyQuery::create()

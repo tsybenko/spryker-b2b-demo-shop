@@ -25,6 +25,7 @@ class ExampleProductSalePageClient extends AbstractClient implements ExampleProd
      *
      * @return array<mixed>
      */
+    #[\Override]
     public function saleSearch(array $requestParameters = []): array
     {
         $searchQuery = $this->getFactory()->getSaleSearchQueryPlugin($requestParameters);

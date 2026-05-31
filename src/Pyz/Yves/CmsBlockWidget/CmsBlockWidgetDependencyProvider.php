@@ -18,6 +18,7 @@ class CmsBlockWidgetDependencyProvider extends SprykerCmsBlockWidgetDependencyPr
     /**
      * @return array<\Spryker\Shared\Twig\TwigExtensionInterface>
      */
+    #[\Override]
     protected function getTwigExtensionPlugins(): array
     {
         return [

@@ -18,6 +18,7 @@ class CompanyUnitAddressGuiDependencyProvider extends SprykerCompanyUnitAddressG
     /**
      * @return array<\Spryker\Zed\CompanyUnitAddressGuiExtension\Dependency\Plugin\CompanyUnitAddressEditFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUnitAddressFormPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class CompanyUnitAddressGuiDependencyProvider extends SprykerCompanyUnitAddressG
     /**
      * @return array<\Spryker\Zed\CompanyUnitAddressGuiExtension\Dependency\Plugin\CompanyUnitAddressTableConfigExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUnitAddressTableConfigExpanderPlugins(): array
     {
         return [
@@ -38,6 +40,7 @@ class CompanyUnitAddressGuiDependencyProvider extends SprykerCompanyUnitAddressG
     /**
      * @return array<\Spryker\Zed\CompanyUnitAddressGuiExtension\Dependency\Plugin\CompanyUnitAddressTableHeaderExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUnitAddressTableHeaderExpanderPlugins(): array
     {
         return [
@@ -48,6 +51,7 @@ class CompanyUnitAddressGuiDependencyProvider extends SprykerCompanyUnitAddressG
     /**
      * @return array<\Spryker\Zed\CompanyUnitAddressGuiExtension\Dependency\Plugin\CompanyUnitAddressTableDataExpanderPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUnitAddressTableDataExpanderPlugins(): array
     {
         return [

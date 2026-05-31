@@ -13,6 +13,7 @@ use Spryker\Shared\Price\PriceConfig as SprykerPriceConfig;
 
 class PriceConfig extends SprykerPriceConfig
 {
+    #[\Override]
     public function getDefaultPriceMode(): string
     {
         return static::PRICE_MODE_NET;
@@ -21,6 +22,7 @@ class PriceConfig extends SprykerPriceConfig
     /**
      * @return array<string, string>
      */
+    #[\Override]
     public function getPriceModes(): array
     {
         return [

@@ -18,11 +18,13 @@ class CustomerFullNameWidget extends AbstractWidget
 {
     protected const PARAMETER_CUSTOMER_FULL_NAME = 'customerFullName';
 
+    #[\Override]
     public static function getName(): string
     {
         return 'CustomerFullNameWidget';
     }
 
+    #[\Override]
     public static function getTemplate(): string
     {
         return '@CustomerFullNameWidget/views/customer-full-name-widget/customer-full-name-widget.twig';

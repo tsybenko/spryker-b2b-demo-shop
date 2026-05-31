@@ -58,6 +58,7 @@ class CombinedProductPriceHydratorStep extends ProductPriceHydratorStep
         parent::__construct($priceProductFacade, $utilEncodingService);
     }
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $dataSet = $this->assignProductType($dataSet);

@@ -19,6 +19,7 @@ class CmsSlotBlockGuiDependencyProvider extends SprykerCmsSlotBlockGuiDependency
     /**
      * @return array<\Spryker\Zed\CmsSlotBlockGuiExtension\Communication\Plugin\CmsSlotBlockGuiConditionFormPluginInterface>
      */
+    #[\Override]
     protected function getCmsSlotBlockFormPlugins(): array
     {
         return [

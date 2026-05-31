@@ -17,6 +17,7 @@ use Spryker\Zed\ShoppingListProductOptionConnector\Communication\Plugin\ProductO
 
 class ProductOptionDependencyProvider extends SprykerProductOptionDependencyProvider
 {
+    #[\Override]
     protected function createMoneyCollectionFormTypePlugin(Container $container): FormTypeInterface // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return new MoneyCollectionFormTypePlugin();
@@ -25,6 +26,7 @@ class ProductOptionDependencyProvider extends SprykerProductOptionDependencyProv
     /**
      * @return array<\Spryker\Zed\ProductOptionExtension\Dependency\Plugin\ProductOptionValuesPreRemovePluginInterface>
      */
+    #[\Override]
     protected function getProductOptionValuesPreRemovePlugins(): array
     {
         return [

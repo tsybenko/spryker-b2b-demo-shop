@@ -13,6 +13,7 @@ use Spryker\Zed\ShoppingList\ShoppingListConfig as SprykerShoppingListConfig;
 
 class ShoppingListConfig extends SprykerShoppingListConfig
 {
+    #[\Override]
     public function isShoppingListOverviewWithShoppingLists(): bool
     {
         return false;

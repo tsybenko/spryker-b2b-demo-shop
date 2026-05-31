@@ -18,6 +18,7 @@ class MessageBrokerAwsDependencyProvider extends SprykerMessageBrokerAwsDependen
     /**
      * @return list<\Spryker\Zed\MessageBrokerAwsExtension\Dependency\Plugin\HttpChannelMessageReceiverRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getHttpChannelMessageReceiverRequestExpanderPlugins(): array
     {
         return [

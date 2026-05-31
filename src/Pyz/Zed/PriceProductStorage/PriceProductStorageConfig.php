@@ -14,11 +14,13 @@ use Spryker\Zed\PriceProductStorage\PriceProductStorageConfig as SprykerPricePro
 
 class PriceProductStorageConfig extends SprykerPriceProductStorageConfig
 {
+    #[\Override]
     public function getPriceProductAbstractEventQueueName(): ?string
     {
         return SprykerSharedPriceProductStorageConfig::PUBLISH_PRICE_PRODUCT_ABSTRACT;
     }
 
+    #[\Override]
     public function getPriceProductConcreteEventQueueName(): ?string
     {
         return SprykerSharedPriceProductStorageConfig::PUBLISH_PRICE_PRODUCT_CONCRETE;

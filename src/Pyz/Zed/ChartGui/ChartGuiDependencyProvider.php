@@ -24,6 +24,7 @@ class ChartGuiDependencyProvider extends SprykerChartGuiDependencyProvider
     /**
      * @return array<\Spryker\Shared\Chart\Dependency\Plugin\ChartPluginInterface>
      */
+    #[\Override]
     protected function getChartPlugins(): array
     {
         return [
@@ -37,6 +38,7 @@ class ChartGuiDependencyProvider extends SprykerChartGuiDependencyProvider
     /**
      * @return array<\Spryker\Shared\Chart\Dependency\Plugin\TwigChartFunctionPluginInterface>
      */
+    #[\Override]
     protected function getTwigChartFunctionPlugins(): array
     {
         return [

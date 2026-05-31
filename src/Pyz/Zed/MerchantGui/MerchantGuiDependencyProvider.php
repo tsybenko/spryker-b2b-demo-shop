@@ -16,6 +16,7 @@ use Spryker\Zed\Store\Communication\Plugin\Form\StoreRelationToggleFormTypePlugi
 
 class MerchantGuiDependencyProvider extends SprykerMerchantGuiDependencyProvider
 {
+    #[\Override]
     protected function getStoreRelationFormTypePlugin(): FormTypeInterface
     {
         return new StoreRelationToggleFormTypePlugin();
@@ -24,6 +25,7 @@ class MerchantGuiDependencyProvider extends SprykerMerchantGuiDependencyProvider
     /**
      * @return array<\Spryker\Zed\MerchantGuiExtension\Dependency\Plugin\MerchantFormExpanderPluginInterface>
      */
+    #[\Override]
     protected function getMerchantFormExpanderPlugins(): array
     {
         return [

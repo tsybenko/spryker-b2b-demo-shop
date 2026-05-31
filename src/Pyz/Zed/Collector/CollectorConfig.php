@@ -13,6 +13,7 @@ use Spryker\Zed\Collector\CollectorConfig as SprykerCollectorConfig;
 
 class CollectorConfig extends SprykerCollectorConfig
 {
+    #[\Override]
     public function isCollectorEnabled(): bool
     {
         return false;

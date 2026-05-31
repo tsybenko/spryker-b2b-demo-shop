@@ -56,6 +56,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
      *
      * @return array<\Spryker\Zed\Product\Dependency\Plugin\ProductAbstractPluginCreateInterface>
      */
+    #[\Override]
     protected function getProductAbstractBeforeCreatePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [];
@@ -66,6 +67,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
      *
      * @return array<\Spryker\Zed\Product\Dependency\Plugin\ProductAbstractPluginCreateInterface>
      */
+    #[\Override]
     protected function getProductAbstractAfterCreatePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -80,6 +82,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
      *
      * @return array<\Spryker\Zed\Product\Dependency\Plugin\ProductAbstractPluginReadInterface>
      */
+    #[\Override]
     protected function getProductAbstractReadPlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -94,6 +97,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
      *
      * @return array<\Spryker\Zed\Product\Dependency\Plugin\ProductAbstractPluginUpdateInterface>
      */
+    #[\Override]
     protected function getProductAbstractBeforeUpdatePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [];
@@ -104,6 +108,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
      *
      * @return array<\Spryker\Zed\Product\Dependency\Plugin\ProductAbstractPluginUpdateInterface>
      */
+    #[\Override]
     protected function getProductAbstractAfterUpdatePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -118,6 +123,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
      *
      * @return array<\Spryker\Zed\ProductExtension\Dependency\Plugin\ProductConcreteCreatePluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteAfterCreatePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -136,6 +142,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
      *
      * @return array<\Spryker\Zed\Product\Dependency\Plugin\ProductConcretePluginUpdateInterface>
      */
+    #[\Override]
     protected function getProductConcreteBeforeUpdatePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -148,6 +155,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
      *
      * @return array<\Spryker\Zed\Product\Dependency\Plugin\ProductConcretePluginUpdateInterface>
      */
+    #[\Override]
     protected function getProductConcreteAfterUpdatePlugins(Container $container): array // phpcs:ignore SlevomatCodingStandard.Functions.UnusedParameter
     {
         return [
@@ -166,6 +174,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
     /**
      * @return array<\Spryker\Zed\ProductExtension\Dependency\Plugin\ProductConcreteExpanderPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteExpanderPlugins(): array
     {
         return [
@@ -184,6 +193,7 @@ class ProductDependencyProvider extends SprykerProductDependencyProvider
     /**
      * @return array<\Spryker\Zed\ProductExtension\Dependency\Plugin\ProductConcreteMergerPluginInterface>
      */
+    #[\Override]
     protected function getProductConcreteMergerPlugins(): array
     {
         return [

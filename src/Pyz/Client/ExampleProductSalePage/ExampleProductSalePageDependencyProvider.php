@@ -40,6 +40,7 @@ class ExampleProductSalePageDependencyProvider extends AbstractDependencyProvide
 
     public const CLIENT_STORE = 'CLIENT_STORE';
 
+    #[\Override]
     public function provideServiceLayerDependencies(Container $container): Container
     {
         $container = parent::provideServiceLayerDependencies($container);

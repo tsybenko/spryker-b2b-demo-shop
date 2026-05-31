@@ -18,6 +18,7 @@ class MerchantRelationRequestDependencyProvider extends SprykerMerchantRelationR
     /**
      * @return list<\Spryker\Zed\MerchantRelationRequestExtension\Dependency\Plugin\MerchantRelationRequestExpanderPluginInterface>
      */
+    #[\Override]
     protected function getMerchantRelationRequestExpanderPlugins(): array
     {
         return [

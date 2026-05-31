@@ -26,6 +26,7 @@ class DynamicEntityDependencyProvider extends SprykerDynamicEntityDependencyProv
     /**
      * @return array<\Spryker\Zed\DynamicEntityExtension\Dependency\Plugin\DynamicEntityPostUpdatePluginInterface>
      */
+    #[\Override]
     protected function getDynamicEntityPostUpdatePlugins(): array
     {
         return [
@@ -40,6 +41,7 @@ class DynamicEntityDependencyProvider extends SprykerDynamicEntityDependencyProv
     /**
      * @return array<\Spryker\Zed\DynamicEntityExtension\Dependency\Plugin\DynamicEntityPostCreatePluginInterface>
      */
+    #[\Override]
     protected function getDynamicEntityPostCreatePlugins(): array
     {
         return [

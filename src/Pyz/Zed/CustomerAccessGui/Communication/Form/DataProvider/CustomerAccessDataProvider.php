@@ -23,6 +23,7 @@ class CustomerAccessDataProvider extends SprykerCustomerAccessDataProvider
    /**
     * @return array<string, mixed>
     */
+    #[\Override]
     public function getOptions(): array
     {
         $allContentTypes = $this->customerAccessFacade->getAllContentTypes();

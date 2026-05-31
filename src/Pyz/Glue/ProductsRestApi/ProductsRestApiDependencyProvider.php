@@ -22,6 +22,7 @@ class ProductsRestApiDependencyProvider extends SprykerProductsRestApiDependency
     /**
      * @return array<\Spryker\Glue\ProductsRestApiExtension\Dependency\Plugin\ConcreteProductsResourceExpanderPluginInterface>
      */
+    #[\Override]
     protected function getConcreteProductsResourceExpanderPlugins(): array
     {
         return [
@@ -35,6 +36,7 @@ class ProductsRestApiDependencyProvider extends SprykerProductsRestApiDependency
     /**
      * @return array<\Spryker\Glue\ProductsRestApiExtension\Dependency\Plugin\AbstractProductsResourceExpanderPluginInterface>
      */
+    #[\Override]
     protected function getAbstractProductsResourceExpanderPlugins(): array
     {
         return [

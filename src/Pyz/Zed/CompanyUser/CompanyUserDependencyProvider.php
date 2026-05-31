@@ -30,6 +30,7 @@ class CompanyUserDependencyProvider extends SprykerCompanyUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyUserExtension\Dependency\Plugin\CompanyUserHydrationPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserHydrationPlugins(): array
     {
         return [
@@ -42,6 +43,7 @@ class CompanyUserDependencyProvider extends SprykerCompanyUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyUserExtension\Dependency\Plugin\CompanyUserPostCreatePluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserPostCreatePlugins(): array
     {
         return [
@@ -53,6 +55,7 @@ class CompanyUserDependencyProvider extends SprykerCompanyUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyUserExtension\Dependency\Plugin\CompanyUserPreSavePluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserPreSavePlugins(): array
     {
         return [
@@ -63,6 +66,7 @@ class CompanyUserDependencyProvider extends SprykerCompanyUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyUserExtension\Dependency\Plugin\CompanyUserPostSavePluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserPostSavePlugins(): array
     {
         return [
@@ -73,6 +77,7 @@ class CompanyUserDependencyProvider extends SprykerCompanyUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyUserExtension\Dependency\Plugin\CompanyUserPreDeletePluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserPreDeletePlugins(): array
     {
         return [
@@ -86,6 +91,7 @@ class CompanyUserDependencyProvider extends SprykerCompanyUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyUserExtension\Dependency\Plugin\CompanyUserSavePreCheckPluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserSavePreCheckPlugins(): array
     {
         return [
@@ -96,6 +102,7 @@ class CompanyUserDependencyProvider extends SprykerCompanyUserDependencyProvider
     /**
      * @return array<\Spryker\Zed\CompanyUserExtension\Dependency\Plugin\CompanyUserPostUpdatePluginInterface>
      */
+    #[\Override]
     protected function getCompanyUserPostUpdatePlugins(): array
     {
         return [

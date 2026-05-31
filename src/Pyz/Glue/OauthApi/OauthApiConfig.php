@@ -18,6 +18,7 @@ class OauthApiConfig extends SprykerOauthApiConfig
      *
      * @return bool
      */
+    #[\Override]
     public function isConventionalResponseCodeEnabled(): bool
     {
         return true;

@@ -18,6 +18,7 @@ class ProductConfigurationsRestApiDependencyProvider extends SprykerProductConfi
     /**
      * @return array<\Spryker\Glue\ProductConfigurationsRestApiExtension\Dependency\Plugin\ProductConfigurationPriceMapperPluginInterface>
      */
+    #[\Override]
     protected function getProductConfigurationPriceMapperPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class ProductConfigurationsRestApiDependencyProvider extends SprykerProductConfi
     /**
      * @return array<\Spryker\Glue\ProductConfigurationsRestApiExtension\Dependency\Plugin\RestProductConfigurationPriceMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestProductConfigurationPriceMapperPlugins(): array
     {
         return [

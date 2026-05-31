@@ -18,6 +18,7 @@ class ProductConfigurationShoppingListsRestApiDependencyProvider extends Spryker
     /**
      * @return array<\Spryker\Glue\ProductConfigurationShoppingListsRestApiExtension\Dependency\Plugin\ProductConfigurationPriceMapperPluginInterface>
      */
+    #[\Override]
     protected function getProductConfigurationPriceMapperPlugins(): array
     {
         return [
@@ -28,6 +29,7 @@ class ProductConfigurationShoppingListsRestApiDependencyProvider extends Spryker
     /**
      * @return array<\Spryker\Glue\ProductConfigurationShoppingListsRestApiExtension\Dependency\Plugin\RestProductConfigurationPriceMapperPluginInterface>
      */
+    #[\Override]
     protected function getRestProductConfigurationPriceMapperPlugins(): array
     {
         return [

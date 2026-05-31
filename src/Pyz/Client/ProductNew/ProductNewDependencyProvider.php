@@ -28,6 +28,7 @@ class ProductNewDependencyProvider extends SprykerProductNewDependencyProvider
     /**
      * @return array<\Spryker\Client\SearchExtension\Dependency\Plugin\QueryExpanderPluginInterface>|array<\Spryker\Client\Search\Dependency\Plugin\QueryExpanderPluginInterface>
      */
+    #[\Override]
     protected function getNewProductsQueryExpanderPlugins(): array
     {
         return [
@@ -50,6 +51,7 @@ class ProductNewDependencyProvider extends SprykerProductNewDependencyProvider
      *
      * @return array<\Spryker\Client\Search\Dependency\Plugin\ResultFormatterPluginInterface>|array<\Spryker\Client\SearchExtension\Dependency\Plugin\ResultFormatterPluginInterface>
      */
+    #[\Override]
     protected function getNewProductsResultFormatterPlugins(): array
     {
         return [

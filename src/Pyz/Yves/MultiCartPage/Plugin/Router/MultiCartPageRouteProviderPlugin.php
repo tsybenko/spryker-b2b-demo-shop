@@ -16,6 +16,7 @@ class MultiCartPageRouteProviderPlugin extends SprykerMultiCartPageRouteProvider
 {
     public const ROUTE_MULTI_CART_SET_DEFAULT_BACK = 'multi-cart/set-default-back';
 
+    #[\Override]
     public function addRoutes(RouteCollection $routeCollection): RouteCollection
     {
         $routeCollection = parent::addRoutes($routeCollection);

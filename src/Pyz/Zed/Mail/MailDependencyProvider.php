@@ -36,6 +36,7 @@ use Spryker\Zed\UserPasswordResetMail\Communication\Plugin\Mail\UserPasswordRese
 
 class MailDependencyProvider extends SprykerMailDependencyProvider
 {
+    #[\Override]
     public function provideBusinessLayerDependencies(Container $container): Container
     {
         $container = parent::provideBusinessLayerDependencies($container);
@@ -62,6 +63,7 @@ class MailDependencyProvider extends SprykerMailDependencyProvider
     /**
      * @return array<\Spryker\Zed\MailExtension\Dependency\Plugin\MailTypeBuilderPluginInterface>
      */
+    #[\Override]
     protected function getMailTypeBuilderPlugins(): array
     {
         return [

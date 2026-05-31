@@ -17,6 +17,7 @@ class StateMachineDependencyProvider extends SprykerStateMachineDependencyProvid
     /**
      * @return array<\Spryker\Zed\StateMachine\Dependency\Plugin\StateMachineHandlerInterface>
      */
+    #[\Override]
     protected function getStateMachineHandlers(): array
     {
         return [

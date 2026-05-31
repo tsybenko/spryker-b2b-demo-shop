@@ -17,6 +17,7 @@ class StorageRouterConfig extends SprykerStorageRouterConfig
     /**
      * @return array<string>
      */
+    #[\Override]
     public function getAllowedStores(): array
     {
         return (new Container())->getLocator()->storeStorage()->client()->getStoreNames();

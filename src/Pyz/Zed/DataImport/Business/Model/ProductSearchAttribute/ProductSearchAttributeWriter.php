@@ -33,6 +33,7 @@ class ProductSearchAttributeWriter extends PublishAwareStep implements DataImpor
         $this->glossaryKeyBuilder = $glossaryKeyBuilder;
     }
 
+    #[\Override]
     public function execute(DataSetInterface $dataSet): void
     {
         $productSearchAttributeEntity = SpyProductSearchAttributeQuery::create()

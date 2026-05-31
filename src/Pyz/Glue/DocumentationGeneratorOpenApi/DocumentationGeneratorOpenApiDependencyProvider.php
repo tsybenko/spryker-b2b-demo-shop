@@ -17,6 +17,7 @@ class DocumentationGeneratorOpenApiDependencyProvider extends SprykerDocumentati
     /**
      * @return array<\Spryker\Glue\DocumentationGeneratorOpenApiExtension\Dependency\Plugin\OpenApiSchemaFormatterPluginInterface>
      */
+    #[\Override]
     protected function getOpenApiSchemaFormatterPlugins(): array
     {
         return [

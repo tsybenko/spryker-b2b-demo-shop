@@ -17,11 +17,13 @@ use SprykerShop\Yves\SessionAgentValidationExtension\Dependency\Plugin\SessionAg
 
 class SessionAgentValidationDependencyProvider extends SprykerSessionAgentValidationDependencyProvider
 {
+    #[\Override]
     protected function getSessionAgentSaverPlugin(): SessionAgentSaverPluginInterface
     {
         return new SessionRedisSessionAgentSaverPlugin();
     }
 
+    #[\Override]
     protected function getSessionAgentValidatorPlugin(): SessionAgentValidatorPluginInterface
     {
         return new SessionRedisSessionAgentValidatorPlugin();

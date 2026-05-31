@@ -17,6 +17,7 @@ class AclConfig extends SprykerAclConfig
     /**
      * @return array<string, array<string, mixed>>
      */
+    #[\Override]
     public function getInstallerUsers(): array
     {
         return [
